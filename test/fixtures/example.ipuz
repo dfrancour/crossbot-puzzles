@@ -1,0 +1,149 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Example Mini",
+ "author": "Crossbot",
+ "date": "01/02/2026",
+ "difficulty": "Friday",
+ "explanation": "A small puzzle for the tests.",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 5,
+  "height": 5
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   8,
+   0,
+   0,
+   0,
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "A",
+   "C",
+   "T",
+   "S"
+  ],
+  [
+   "F",
+   "L",
+   "O",
+   "R",
+   "A"
+  ],
+  [
+   "L",
+   "I",
+   "M",
+   "O",
+   "S"
+  ],
+  [
+   "O",
+   "B",
+   "I",
+   "T",
+   "S"
+  ],
+  [
+   "P",
+   "I",
+   "C",
+   "S",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Play parts",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Plant life",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Prom night rides",
+    "enumeration": "5"
+   },
+   {
+    "number": 7,
+    "clue": "Newspaper notices",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Snapshots",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "It puts you elsewhere",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Stand-up performer",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Moves like a horse",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Back talk",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Box-office bomb",
+    "enumeration": "4"
+   }
+  ]
+ }
+}

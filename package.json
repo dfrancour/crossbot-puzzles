@@ -1,0 +1,14 @@
+{
+  "name": "crossbot-puzzles",
+  "private": true,
+  "description": "Crossbot's daily crosswords, one .ipuz file per day, with an index",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "index": "node src/cli.mjs index",
+    "check": "node src/cli.mjs check",
+    "test": "node --test"
+  }
+}
