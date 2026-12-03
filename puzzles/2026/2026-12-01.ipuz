@@ -1,0 +1,943 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Tue, Dec 1, 2026 - \"ROUND TRIPS\"",
+ "author": "Crossbot",
+ "date": "12/01/2026",
+ "difficulty": "Tuesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12,
+   "#"
+  ],
+  [
+   13,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   0,
+   15,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   16,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   18,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   0,
+   21
+  ],
+  [
+   22,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   23,
+   0,
+   24,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   25,
+   0,
+   0,
+   26,
+   27,
+   28,
+   29,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   31,
+   0,
+   0,
+   0
+  ],
+  [
+   32,
+   33,
+   34,
+   "#",
+   35,
+   0,
+   0,
+   0,
+   0,
+   36,
+   37,
+   "#",
+   38,
+   0,
+   0
+  ],
+  [
+   39,
+   0,
+   0,
+   40,
+   "#",
+   "#",
+   41,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   42,
+   0,
+   0,
+   0,
+   43,
+   44,
+   0,
+   0,
+   0,
+   0,
+   0,
+   45,
+   46,
+   "#",
+   "#"
+  ],
+  [
+   47,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   48,
+   0,
+   0,
+   49,
+   50
+  ],
+  [
+   51,
+   0,
+   0,
+   "#",
+   52,
+   0,
+   53,
+   54,
+   "#",
+   55,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   56,
+   0,
+   57,
+   0,
+   0,
+   0,
+   0,
+   58,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0
+  ],
+  [
+   "#",
+   61,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "C",
+   "T",
+   "#",
+   "C",
+   "L",
+   "E",
+   "A",
+   "R",
+   "#",
+   "G",
+   "A",
+   "G",
+   "S",
+   "#"
+  ],
+  [
+   "R",
+   "O",
+   "E",
+   "#",
+   "H",
+   "O",
+   "N",
+   "D",
+   "A",
+   "P",
+   "I",
+   "L",
+   "O",
+   "T",
+   "#"
+  ],
+  [
+   "B",
+   "U",
+   "M",
+   "P",
+   "E",
+   "R",
+   "T",
+   "O",
+   "B",
+   "U",
+   "M",
+   "P",
+   "E",
+   "R",
+   "#"
+  ],
+  [
+   "O",
+   "P",
+   "P",
+   "O",
+   "S",
+   "E",
+   "#",
+   "S",
+   "E",
+   "L",
+   "L",
+   "#",
+   "S",
+   "E",
+   "O"
+  ],
+  [
+   "R",
+   "E",
+   "E",
+   "L",
+   "S",
+   "#",
+   "#",
+   "#",
+   "#",
+   "S",
+   "E",
+   "E",
+   "S",
+   "A",
+   "W"
+  ],
+  [
+   "#",
+   "#",
+   "H",
+   "O",
+   "M",
+   "E",
+   "S",
+   "W",
+   "E",
+   "E",
+   "T",
+   "H",
+   "O",
+   "M",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "A",
+   "S",
+   "Y",
+   "E",
+   "T",
+   "#",
+   "#",
+   "S",
+   "L",
+   "I",
+   "T"
+  ],
+  [
+   "P",
+   "S",
+   "L",
+   "#",
+   "N",
+   "O",
+   "R",
+   "T",
+   "H",
+   "E",
+   "R",
+   "#",
+   "O",
+   "N",
+   "O"
+  ],
+  [
+   "A",
+   "P",
+   "O",
+   "P",
+   "#",
+   "#",
+   "I",
+   "R",
+   "A",
+   "T",
+   "E",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "N",
+   "E",
+   "V",
+   "E",
+   "R",
+   "S",
+   "A",
+   "Y",
+   "N",
+   "E",
+   "V",
+   "E",
+   "R",
+   "#",
+   "#"
+  ],
+  [
+   "K",
+   "E",
+   "E",
+   "N",
+   "O",
+   "N",
+   "#",
+   "#",
+   "#",
+   "#",
+   "I",
+   "M",
+   "E",
+   "A",
+   "N"
+  ],
+  [
+   "O",
+   "D",
+   "D",
+   "#",
+   "M",
+   "A",
+   "S",
+   "A",
+   "#",
+   "A",
+   "S",
+   "I",
+   "A",
+   "G",
+   "O"
+  ],
+  [
+   "#",
+   "C",
+   "O",
+   "M",
+   "E",
+   "F",
+   "U",
+   "L",
+   "L",
+   "C",
+   "I",
+   "R",
+   "C",
+   "L",
+   "E"
+  ],
+  [
+   "#",
+   "O",
+   "N",
+   "Y",
+   "O",
+   "U",
+   "R",
+   "F",
+   "E",
+   "E",
+   "T",
+   "#",
+   "T",
+   "E",
+   "L"
+  ],
+  [
+   "#",
+   "P",
+   "E",
+   "A",
+   "S",
+   "#",
+   "F",
+   "A",
+   "I",
+   "R",
+   "S",
+   "#",
+   "S",
+   "T",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "One of five in \"Hamlet\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Sail over",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Pies in the face and such",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Fish eggs",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Odyssey's showroom sibling",
+    "enumeration": "5 5"
+   },
+   {
+    "number": 16,
+    "clue": "Like gridlock, or a new car's broadest warranty",
+    "enumeration": "6-2-6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 56
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 42
+     }
+    ]
+   },
+   {
+    "number": 18,
+    "clue": "Vote against",
+    "enumeration": "6"
+   },
+   {
+    "number": 19,
+    "clue": "Unload at a yard sale",
+    "enumeration": "4"
+   },
+   {
+    "number": 20,
+    "clue": "Search-ranking strategy, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 22,
+    "clue": "Short Instagram videos",
+    "enumeration": "5"
+   },
+   {
+    "number": 23,
+    "clue": "Playground plank for two",
+    "enumeration": "6"
+   },
+   {
+    "number": 25,
+    "clue": "Sentiment on many a cross-stitch",
+    "enumeration": "4 5 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 56
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 42
+     }
+    ]
+   },
+   {
+    "number": 30,
+    "clue": "Thus far",
+    "enumeration": "5"
+   },
+   {
+    "number": 31,
+    "clue": "Letter opener's cut",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "Fall Starbucks order, in brief",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Cold wind, in Texas",
+    "enumeration": "7"
+   },
+   {
+    "number": 38,
+    "clue": "Lennon's Yoko",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "\"Tickets are $20 ___\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Fuming",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "Advice that breaks its own rule",
+    "enumeration": "5 3 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 56
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     }
+    ]
+   },
+   {
+    "number": 47,
+    "clue": "Enthusiastic about",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 48,
+    "clue": "\"Let me rephrase...\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Like 1, 3 and 5",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "Tamale dough",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Cheese on some bagels",
+    "enumeration": "6"
+   },
+   {
+    "number": 56,
+    "clue": "End up where one started, as 16-, 25- and 42-Across each do",
+    "enumeration": "4 4 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 42
+     }
+    ]
+   },
+   {
+    "number": 59,
+    "clue": "\"Everybody up!\"",
+    "enumeration": "2 4 4"
+   },
+   {
+    "number": 60,
+    "clue": "Business card abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Green veggies in a pod",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "County events with Ferris wheels",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Main and Elm: Abbr.",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Garden archway",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Two-door car",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Fermented soy cake",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Board member?",
+    "enumeration": "8"
+   },
+   {
+    "number": 5,
+    "clue": "Campfire legends, collectively",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Tonsil doc",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Fusses",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Broccoli ___",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Boring tool, or a gin cocktail",
+    "enumeration": "6"
+   },
+   {
+    "number": 10,
+    "clue": "Matterhorn, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Leaves the band, perhaps",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 12,
+    "clue": "Arrive steadily, like fans at the gates",
+    "enumeration": "6 2"
+   },
+   {
+    "number": 15,
+    "clue": "It's taken at the wrist",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Game with mallets on horseback",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Have as a creditor",
+    "enumeration": "5"
+   },
+   {
+    "number": 24,
+    "clue": "Verbal shrugs",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "That, in Toledo",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Damascus is its capital",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Avis's \"___ harder\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "Hawke of \"Before Sunrise\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Crispy Japanese bread crumbs",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "Highway officer with a radar gun",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 34,
+    "clue": "Person dear to you",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 36,
+    "clue": "Summer in Nice",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Takes another look at",
+    "enumeration": "8"
+   },
+   {
+    "number": 40,
+    "clue": "Big house",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "Ladies' men, after Juliet's beau",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Major mix-up",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Gulf state ruler",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "Responds",
+    "enumeration": "6"
+   },
+   {
+    "number": 49,
+    "clue": "Shoelace tip",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Carols sung in December",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Channel-hop",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "NATO alphabet's A",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Maker of Predator gaming laptops",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "\"Case of the Ex\" singer",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Hawaiian welcome gift",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "BUMPERTOBUMPER",
+   "HOMESWEETHOME",
+   "NEVERSAYNEVER"
+  ],
+  "revealer": "COMEFULLCIRCLE",
+  "mechanism": "Letters and sounds: a repeated letter string (the same word at both ends)"
+ }
+}
