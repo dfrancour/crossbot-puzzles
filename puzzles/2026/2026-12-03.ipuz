@@ -1,0 +1,973 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Thu, Dec 3, 2026 - \"GROWING PAINS\"",
+ "author": "Crossbot",
+ "date": "12/03/2026",
+ "difficulty": "Thursday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12
+  ],
+  [
+   "#",
+   13,
+   0,
+   0,
+   0,
+   14,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0
+  ],
+  [
+   16,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   17,
+   0,
+   0,
+   0
+  ],
+  [
+   18,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   19,
+   20,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   21,
+   0,
+   0,
+   "#",
+   "#",
+   22,
+   0,
+   23,
+   24,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   25,
+   26,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   27,
+   28,
+   29
+  ],
+  [
+   30,
+   31,
+   32,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   34,
+   0,
+   0
+  ],
+  [
+   35,
+   0,
+   0,
+   0,
+   0,
+   36,
+   "#",
+   "#",
+   "#",
+   37,
+   0,
+   38,
+   0,
+   0,
+   0
+  ],
+  [
+   39,
+   0,
+   0,
+   "#",
+   40,
+   0,
+   41,
+   42,
+   43,
+   "#",
+   44,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   45,
+   0,
+   0,
+   46,
+   0,
+   0,
+   0,
+   0,
+   0,
+   47,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   48,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   49,
+   50,
+   51
+  ],
+  [
+   52,
+   53,
+   54,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   55,
+   0,
+   56,
+   57,
+   0,
+   0,
+   0
+  ],
+  [
+   58,
+   0,
+   0,
+   0,
+   "#",
+   59,
+   60,
+   61,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   62,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   64,
+   0,
+   0,
+   0,
+   "#",
+   65,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0,
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "A",
+   "B",
+   "I",
+   "T",
+   "#",
+   "C",
+   "A",
+   "R",
+   "R",
+   "#",
+   "I",
+   "A",
+   "M",
+   "B"
+  ],
+  [
+   "#",
+   "D",
+   "E",
+   "M",
+   "I",
+   "M",
+   "O",
+   "N",
+   "D",
+   "E",
+   "#",
+   "T",
+   "H",
+   "E",
+   "O"
+  ],
+  [
+   "K",
+   "A",
+   "R",
+   "A",
+   "T",
+   "E",
+   "G",
+   "O",
+   "A",
+   "T",
+   "#",
+   "G",
+   "A",
+   "R",
+   "B"
+  ],
+  [
+   "E",
+   "G",
+   "G",
+   "C",
+   "O",
+   "R",
+   "N",
+   "#",
+   "#",
+   "A",
+   "R",
+   "I",
+   "S",
+   "E",
+   "S"
+  ],
+  [
+   "Y",
+   "E",
+   "S",
+   "#",
+   "#",
+   "C",
+   "A",
+   "S",
+   "H",
+   "I",
+   "E",
+   "R",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "C",
+   "H",
+   "I",
+   "C",
+   "K",
+   "E",
+   "N",
+   "F",
+   "L",
+   "I",
+   "C",
+   "K"
+  ],
+  [
+   "S",
+   "T",
+   "A",
+   "R",
+   "E",
+   "#",
+   "S",
+   "I",
+   "X",
+   "E",
+   "R",
+   "#",
+   "S",
+   "E",
+   "E"
+  ],
+  [
+   "C",
+   "Y",
+   "B",
+   "O",
+   "R",
+   "G",
+   "#",
+   "#",
+   "#",
+   "R",
+   "A",
+   "C",
+   "I",
+   "N",
+   "G"
+  ],
+  [
+   "A",
+   "P",
+   "R",
+   "#",
+   "B",
+   "O",
+   "A",
+   "R",
+   "D",
+   "#",
+   "M",
+   "U",
+   "T",
+   "T",
+   "S"
+  ],
+  [
+   "B",
+   "E",
+   "A",
+   "R",
+   "R",
+   "E",
+   "P",
+   "O",
+   "R",
+   "T",
+   "E",
+   "R",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "A",
+   "U",
+   "S",
+   "S",
+   "I",
+   "E",
+   "S",
+   "#",
+   "#",
+   "G",
+   "E",
+   "M"
+  ],
+  [
+   "M",
+   "R",
+   "P",
+   "I",
+   "B",
+   "B",
+   "#",
+   "#",
+   "D",
+   "A",
+   "R",
+   "T",
+   "E",
+   "R",
+   "S"
+  ],
+  [
+   "I",
+   "O",
+   "U",
+   "S",
+   "#",
+   "A",
+   "L",
+   "L",
+   "G",
+   "R",
+   "O",
+   "W",
+   "N",
+   "U",
+   "P"
+  ],
+  [
+   "R",
+   "A",
+   "R",
+   "E",
+   "#",
+   "L",
+   "O",
+   "S",
+   "E",
+   "S",
+   "L",
+   "E",
+   "E",
+   "P",
+   "#"
+  ],
+  [
+   "E",
+   "R",
+   "E",
+   "S",
+   "#",
+   "D",
+   "O",
+   "U",
+   "R",
+   "#",
+   "L",
+   "E",
+   "S",
+   "T",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Somewhat",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Derek who quarterbacked the Raiders",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "One of five in a sonnet line",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Racy fringe of 19th-century society",
+    "enumeration": "9"
+   },
+   {
+    "number": 15,
+    "clue": "Van Gogh's supportive brother",
+    "enumeration": "4"
+   },
+   {
+    "number": 16,
+    "clue": "Greatest ever at the dojo?",
+    "enumeration": "10",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 59
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     }
+    ]
+   },
+   {
+    "number": 17,
+    "clue": "Habit, for one",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "\"For all intensive purposes,\" e.g.",
+    "enumeration": "7"
+   },
+   {
+    "number": 19,
+    "clue": "Crops up",
+    "enumeration": "6"
+   },
+   {
+    "number": 21,
+    "clue": "\"Roundabout\" band",
+    "enumeration": "3"
+   },
+   {
+    "number": 22,
+    "clue": "Change agent?",
+    "enumeration": "7"
+   },
+   {
+    "number": 25,
+    "clue": "Movie about a henhouse?",
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 59
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     }
+    ]
+   },
+   {
+    "number": 30,
+    "clue": "Fixed gaze",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "Joel Embiid, informally",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Date",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Darth Vader, technically",
+    "enumeration": "6"
+   },
+   {
+    "number": 37,
+    "clue": "Like a pulse after a sprint",
+    "enumeration": "6"
+   },
+   {
+    "number": 39,
+    "clue": "Credit card fig.",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Get on, as a ferry",
+    "enumeration": "5"
+   },
+   {
+    "number": 44,
+    "clue": "Many shelter dogs",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Pessimist on the business desk?",
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 59
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     }
+    ]
+   },
+   {
+    "number": 48,
+    "clue": "Sydneysiders, e.g.",
+    "enumeration": "7"
+   },
+   {
+    "number": 49,
+    "clue": "Pearl, for one",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "Coca-Cola's onetime Dr Pepper rival",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 55,
+    "clue": "Small, quick stream fish",
+    "enumeration": "7"
+   },
+   {
+    "number": 58,
+    "clue": "Markers",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "Mature, like the animals in 16-, 25- and 45-Across",
+    "enumeration": "3 5 2",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     }
+    ]
+   },
+   {
+    "number": 62,
+    "clue": "Far from well done?",
+    "enumeration": "4"
+   },
+   {
+    "number": 63,
+    "clue": "\"Don't ___ over it\"",
+    "enumeration": "4 5"
+   },
+   {
+    "number": 64,
+    "clue": "Are, in Acapulco",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Like a sourpuss",
+    "enumeration": "4"
+   },
+   {
+    "number": 66,
+    "clue": "For fear that",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "\"Look before you leap,\" e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Titanic hazards, for short",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Apple all-in-one",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Yugoslav leader Josip Broz",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Hennessy and Courvoisier",
+    "enumeration": "7"
+   },
+   {
+    "number": 6,
+    "clue": "Feliz ___ Nuevo",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Vitamin guideline: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 8,
+    "clue": "Lawyer's fee, or orthodontist's follow-up",
+    "enumeration": "8"
+   },
+   {
+    "number": 9,
+    "clue": "Clara Bow, famously",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 10,
+    "clue": "Lightbulb moments",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "Nothing more than",
+    "enumeration": "4"
+   },
+   {
+    "number": 12,
+    "clue": "Short cuts?",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "___ beaucoup",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "One of 88",
+    "enumeration": "3"
+   },
+   {
+    "number": 20,
+    "clue": "Present in a new light",
+    "enumeration": "7"
+   },
+   {
+    "number": 23,
+    "clue": "Hit the slopes",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Bad spell?",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "___-Magnon",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "Rosemary-garlic coating",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 27,
+    "clue": "\"___ just me, or ...?\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Coin the U.S. stopped minting for circulation in 2025",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Tapped barrels",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "One crossing a picket line",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "A or B, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "Start of a magician's word",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Wears smooth, as a tire",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 38,
+    "clue": "Scoundrel",
+    "enumeration": "3"
+   },
+   {
+    "number": 41,
+    "clue": "Some high school courses, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 42,
+    "clue": "Payback metric, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "Harbor-deepening vessel",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Brings up",
+    "enumeration": "6"
+   },
+   {
+    "number": 47,
+    "clue": "Peter and Nicholas, for two",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Kelly and Wilder",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Blow one's top",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Twin Cities hub, on tags",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "Bog down",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Touchdown sound from the stands",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Like driven snow",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Kaiser, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Overly precious",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "Where a Brit spends a penny",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Tigers' sch. in Baton Rouge",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "KARATEGOAT",
+   "CHICKENFLICK",
+   "BEARREPORTER"
+  ],
+  "revealer": "ALLGROWNUP",
+  "mechanism": "Wacky changes: replace a word with what it becomes"
+ }
+}
