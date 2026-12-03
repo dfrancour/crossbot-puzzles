@@ -1,0 +1,983 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Wed, Dec 2, 2026 - \"WORKING TITLES\"",
+ "author": "Crossbot",
+ "date": "12/02/2026",
+ "difficulty": "Wednesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   "#",
+   9,
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   16,
+   0,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   18,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   21,
+   0,
+   0,
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   0,
+   "#",
+   23,
+   0,
+   0
+  ],
+  [
+   24,
+   25,
+   0,
+   0,
+   0,
+   26,
+   27,
+   0,
+   0,
+   0,
+   0,
+   28,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   29,
+   0,
+   0,
+   "#",
+   30,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   31,
+   32,
+   33,
+   34
+  ],
+  [
+   35,
+   0,
+   0,
+   36,
+   0,
+   0,
+   0,
+   "#",
+   37,
+   38,
+   39,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   41,
+   0,
+   0,
+   0,
+   "#",
+   42,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   43,
+   44,
+   45,
+   46,
+   0,
+   0,
+   0,
+   0,
+   47,
+   0,
+   0,
+   0
+  ],
+  [
+   48,
+   49,
+   50,
+   "#",
+   51,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   52,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   53,
+   0,
+   0,
+   54,
+   0,
+   0,
+   0,
+   "#",
+   55,
+   56,
+   0,
+   0,
+   0,
+   57,
+   58
+  ],
+  [
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   60,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   61,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0
+  ],
+  [
+   64,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   65,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "M",
+   "I",
+   "N",
+   "I",
+   "#",
+   "S",
+   "O",
+   "L",
+   "E",
+   "#",
+   "#",
+   "S",
+   "K",
+   "I",
+   "S"
+  ],
+  [
+   "I",
+   "C",
+   "O",
+   "N",
+   "#",
+   "A",
+   "R",
+   "A",
+   "L",
+   "#",
+   "C",
+   "A",
+   "I",
+   "R",
+   "O"
+  ],
+  [
+   "C",
+   "A",
+   "S",
+   "T",
+   "I",
+   "N",
+   "G",
+   "D",
+   "I",
+   "R",
+   "E",
+   "C",
+   "T",
+   "O",
+   "R"
+  ],
+  [
+   "A",
+   "L",
+   "M",
+   "O",
+   "N",
+   "D",
+   "S",
+   "#",
+   "C",
+   "O",
+   "N",
+   "S",
+   "E",
+   "N",
+   "T"
+  ],
+  [
+   "#",
+   "#",
+   "O",
+   "N",
+   "S",
+   "#",
+   "#",
+   "M",
+   "I",
+   "T",
+   "T",
+   "#",
+   "S",
+   "S",
+   "A"
+  ],
+  [
+   "M",
+   "A",
+   "K",
+   "E",
+   "U",
+   "P",
+   "A",
+   "R",
+   "T",
+   "I",
+   "S",
+   "T",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "Q",
+   "I",
+   "#",
+   "R",
+   "O",
+   "D",
+   "S",
+   "#",
+   "#",
+   "#",
+   "A",
+   "C",
+   "A",
+   "I"
+  ],
+  [
+   "S",
+   "U",
+   "N",
+   "S",
+   "E",
+   "T",
+   "S",
+   "#",
+   "H",
+   "I",
+   "T",
+   "S",
+   "O",
+   "N",
+   "G"
+  ],
+  [
+   "S",
+   "A",
+   "G",
+   "E",
+   "#",
+   "#",
+   "#",
+   "R",
+   "I",
+   "L",
+   "E",
+   "#",
+   "U",
+   "N",
+   "O"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "P",
+   "A",
+   "R",
+   "T",
+   "Y",
+   "P",
+   "L",
+   "A",
+   "N",
+   "N",
+   "E",
+   "R"
+  ],
+  [
+   "H",
+   "A",
+   "D",
+   "#",
+   "C",
+   "A",
+   "R",
+   "E",
+   "#",
+   "#",
+   "P",
+   "A",
+   "T",
+   "#",
+   "#"
+  ],
+  [
+   "I",
+   "H",
+   "E",
+   "A",
+   "R",
+   "Y",
+   "A",
+   "#",
+   "D",
+   "O",
+   "O",
+   "R",
+   "D",
+   "I",
+   "E"
+  ],
+  [
+   "J",
+   "O",
+   "B",
+   "D",
+   "E",
+   "S",
+   "C",
+   "R",
+   "I",
+   "P",
+   "T",
+   "I",
+   "O",
+   "N",
+   "S"
+  ],
+  [
+   "A",
+   "R",
+   "I",
+   "E",
+   "S",
+   "#",
+   "E",
+   "A",
+   "S",
+   "T",
+   "#",
+   "T",
+   "W",
+   "I",
+   "T"
+  ],
+  [
+   "B",
+   "A",
+   "T",
+   "S",
+   "#",
+   "#",
+   "D",
+   "O",
+   "C",
+   "S",
+   "#",
+   "A",
+   "N",
+   "T",
+   "E"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Like a five-by-five crossword",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "It hits the ground running?",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Pair on a chairlift",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Trash can on a desktop, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Shrunken Central Asian sea",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "City across the Nile from Giza",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "*Fly-fishing instructor?",
+    "enumeration": "7 8",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 43
+     },
+     {
+      "direction": "Across",
+      "number": 59
+     }
+    ]
+   },
+   {
+    "number": 19,
+    "clue": "Marzipan makings",
+    "enumeration": "7"
+   },
+   {
+    "number": 20,
+    "clue": "What a cookie banner asks for",
+    "enumeration": "7"
+   },
+   {
+    "number": 21,
+    "clue": "Hangers-___",
+    "enumeration": "3"
+   },
+   {
+    "number": 22,
+    "clue": "Catcher's glove",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Issuer of nine-digit IDs: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "*Couples counselor?",
+    "enumeration": "6 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 43
+     },
+     {
+      "direction": "Across",
+      "number": 59
+     }
+    ]
+   },
+   {
+    "number": 29,
+    "clue": "Smoggy-day stat, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Curtain supports",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Smoothie-bowl berry",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Expires, as a law",
+    "enumeration": "7"
+   },
+   {
+    "number": 37,
+    "clue": "\"Flowers,\" for Miley Cyrus",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 40,
+    "clue": "Herb in Thanksgiving stuffing",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Get a rise out of",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "It has Skip and Reverse cards",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "*Political strategist?",
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 59
+     }
+    ]
+   },
+   {
+    "number": 48,
+    "clue": "Duped",
+    "enumeration": "3"
+   },
+   {
+    "number": 51,
+    "clue": "Handle with ___",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Bit of butter",
+    "enumeration": "3"
+   },
+   {
+    "number": 53,
+    "clue": "\"Point taken\"",
+    "enumeration": "1 4 2"
+   },
+   {
+    "number": 55,
+    "clue": "Like a Game 7",
+    "enumeration": "2 2 3"
+   },
+   {
+    "number": 59,
+    "clue": "Hiring-page write-ups, or what the starred answers are, literally",
+    "enumeration": "3 12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 43
+     }
+    ]
+   },
+   {
+    "number": 61,
+    "clue": "Ram of the zodiac",
+    "enumeration": "5"
+   },
+   {
+    "number": 62,
+    "clue": "Right side of a map",
+    "enumeration": "4"
+   },
+   {
+    "number": 63,
+    "clue": "Featherbrain",
+    "enumeration": "4"
+   },
+   {
+    "number": 64,
+    "clue": "Flutters, as lashes",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "M.D.s, informally",
+    "enumeration": "4"
+   },
+   {
+    "number": 66,
+    "clue": "Chip in before the deal",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Mineral that splits into thin sheets",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Ending for whims or music",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Cabin sign that's always lit",
+    "enumeration": "2 7"
+   },
+   {
+    "number": 4,
+    "clue": "Chant, as a prayer",
+    "enumeration": "6"
+   },
+   {
+    "number": 5,
+    "clue": "Hourglass filler",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Red Cross and UNICEF: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 7,
+    "clue": "Chap",
+    "enumeration": "3"
+   },
+   {
+    "number": 8,
+    "clue": "Draw out, as a laugh",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Ink holders in squid",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "They come with strings attached?",
+    "enumeration": "5"
+   },
+   {
+    "number": 11,
+    "clue": "Fives and sevens, in golf",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "\"Kinda\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 15,
+    "clue": "Hundredths of a dollar",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Take out a policy on",
+    "enumeration": "6"
+   },
+   {
+    "number": 18,
+    "clue": "Flatbread at a curry house",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Title for Doubtfire or Maisel",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "It's measured in kilograms",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Swimming-pool blue",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Kettle's accuser, in a saying",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "YouTube interruptions",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Graders on campus, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "It ends at liftoff",
+    "enumeration": "9"
+   },
+   {
+    "number": 33,
+    "clue": "Green Gables heroine",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Mel Brooks's hunchbacked lab assistant",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Labor Day's mo.",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Word said twice ahead of \"hooray\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 38,
+    "clue": "Under the weather",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "\"Short and stout\" narrator of a rhyme",
+    "enumeration": "6"
+   },
+   {
+    "number": 41,
+    "clue": "Bread for a Reuben",
+    "enumeration": "3"
+   },
+   {
+    "number": 44,
+    "clue": "Ranch measurements",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Tampa Bay ballclub",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "Tracked down, as a call",
+    "enumeration": "6"
+   },
+   {
+    "number": 47,
+    "clue": "Tokyo airport in Chiba",
+    "enumeration": "6"
+   },
+   {
+    "number": 48,
+    "clue": "Muslim head scarf",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Now, in Nogales",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Card that draws on checking",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Summer coolers",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Ultimate equipment",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Picks, with \"for\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "\"What's ___ for me?\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Uruguay's Punta del ___",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "___'s (pricey pasta sauce)",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "CASTINGDIRECTOR",
+   "MAKEUPARTIST",
+   "PARTYPLANNER"
+  ],
+  "revealer": "JOBDESCRIPTIONS",
+  "mechanism": "Reinterpretation: the answer acts out the phrase"
+ }
+}

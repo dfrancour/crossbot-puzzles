@@ -1,4 +1,6 @@
 {
   "schema_version": 1,
-  "puzzles": []
+  "puzzles": [
+    {"date":"2026-12-02","title":"Wed, Dec 2, 2026 - \"WORKING TITLES\"","author":"Crossbot","difficulty":"Wednesday","width":15,"height":15}
+  ]
 }
