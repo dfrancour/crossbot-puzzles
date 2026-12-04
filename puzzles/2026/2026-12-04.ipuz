@@ -1,0 +1,897 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Fri, Dec 4, 2026 - \"SHORT STORIES\"",
+ "author": "Crossbot",
+ "date": "12/04/2026",
+ "difficulty": "Friday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   "#",
+   "#",
+   1,
+   2,
+   3,
+   "#",
+   "#",
+   "#",
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  [
+   10,
+   11,
+   12,
+   0,
+   0,
+   0,
+   13,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   20,
+   0,
+   21,
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   "#",
+   "#",
+   23,
+   0,
+   0,
+   0
+  ],
+  [
+   24,
+   0,
+   0,
+   0,
+   25,
+   26,
+   0,
+   0,
+   0,
+   27,
+   28,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   29,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   31,
+   32,
+   33
+  ],
+  [
+   34,
+   0,
+   0,
+   "#",
+   35,
+   0,
+   36,
+   "#",
+   37,
+   0,
+   0,
+   "#",
+   38,
+   0,
+   0
+  ],
+  [
+   39,
+   0,
+   0,
+   40,
+   0,
+   0,
+   0,
+   41,
+   "#",
+   42,
+   0,
+   43,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   44,
+   0,
+   0,
+   0,
+   0,
+   45,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   46,
+   47,
+   48,
+   0,
+   "#",
+   "#",
+   49,
+   0,
+   0,
+   "#",
+   "#",
+   50,
+   0,
+   0,
+   "#"
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   52,
+   53,
+   0,
+   0,
+   0,
+   54,
+   55,
+   "#",
+   56,
+   0,
+   57
+  ],
+  [
+   58,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   59,
+   0,
+   0,
+   60,
+   0,
+   0,
+   0
+  ],
+  [
+   61,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   63,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   64,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "#",
+   "#",
+   "P",
+   "A",
+   "N",
+   "#",
+   "#",
+   "#",
+   "F",
+   "L",
+   "E",
+   "E",
+   "C",
+   "E"
+  ],
+  [
+   "I",
+   "M",
+   "N",
+   "O",
+   "T",
+   "O",
+   "K",
+   "#",
+   "C",
+   "O",
+   "U",
+   "G",
+   "A",
+   "R",
+   "S"
+  ],
+  [
+   "R",
+   "E",
+   "A",
+   "L",
+   "O",
+   "N",
+   "E",
+   "#",
+   "R",
+   "I",
+   "N",
+   "G",
+   "S",
+   "U",
+   "P"
+  ],
+  [
+   "L",
+   "A",
+   "V",
+   "#",
+   "M",
+   "O",
+   "R",
+   "T",
+   "A",
+   "L",
+   "E",
+   "N",
+   "E",
+   "M",
+   "Y"
+  ],
+  [
+   "#",
+   "L",
+   "Y",
+   "E",
+   "#",
+   "#",
+   "R",
+   "E",
+   "C",
+   "#",
+   "#",
+   "O",
+   "R",
+   "B",
+   "S"
+  ],
+  [
+   "A",
+   "P",
+   "P",
+   "L",
+   "E",
+   "P",
+   "I",
+   "C",
+   "K",
+   "I",
+   "N",
+   "G",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "B",
+   "R",
+   "I",
+   "L",
+   "L",
+   "O",
+   "#",
+   "H",
+   "E",
+   "R",
+   "E",
+   "S",
+   "I",
+   "E",
+   "S"
+  ],
+  [
+   "C",
+   "E",
+   "E",
+   "#",
+   "G",
+   "U",
+   "S",
+   "#",
+   "R",
+   "O",
+   "W",
+   "#",
+   "N",
+   "N",
+   "E"
+  ],
+  [
+   "S",
+   "P",
+   "R",
+   "A",
+   "I",
+   "N",
+   "E",
+   "D",
+   "#",
+   "N",
+   "A",
+   "S",
+   "C",
+   "A",
+   "R"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "U",
+   "N",
+   "D",
+   "E",
+   "R",
+   "M",
+   "Y",
+   "T",
+   "H",
+   "U",
+   "M",
+   "B"
+  ],
+  [
+   "L",
+   "E",
+   "A",
+   "D",
+   "#",
+   "#",
+   "M",
+   "A",
+   "O",
+   "#",
+   "#",
+   "H",
+   "B",
+   "O",
+   "#"
+  ],
+  [
+   "I",
+   "N",
+   "S",
+   "I",
+   "D",
+   "E",
+   "S",
+   "T",
+   "O",
+   "R",
+   "Y",
+   "#",
+   "A",
+   "R",
+   "C"
+  ],
+  [
+   "N",
+   "E",
+   "A",
+   "T",
+   "E",
+   "S",
+   "T",
+   "#",
+   "D",
+   "O",
+   "U",
+   "B",
+   "T",
+   "E",
+   "D"
+  ],
+  [
+   "E",
+   "R",
+   "N",
+   "E",
+   "S",
+   "T",
+   "O",
+   "#",
+   "S",
+   "C",
+   "R",
+   "E",
+   "E",
+   "D",
+   "S"
+  ],
+  [
+   "R",
+   "O",
+   "A",
+   "D",
+   "I",
+   "E",
+   "#",
+   "#",
+   "#",
+   "K",
+   "I",
+   "T",
+   "#",
+   "#",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Savage in print",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Rip off",
+    "enumeration": "6"
+   },
+   {
+    "number": 10,
+    "clue": "Candid reply to \"How are you?\"",
+    "enumeration": "2 3 2"
+   },
+   {
+    "number": 14,
+    "clue": "Big cats on campus?",
+    "enumeration": "7"
+   },
+   {
+    "number": 15,
+    "clue": "Ride-or-die friend, in slang",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 16,
+    "clue": "Totals at the register",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 17,
+    "clue": "Head on a plane, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 18,
+    "clue": "Moriarty, to Holmes",
+    "enumeration": "6 5"
+   },
+   {
+    "number": 20,
+    "clue": "Pretzel bath ingredient",
+    "enumeration": "3"
+   },
+   {
+    "number": 22,
+    "clue": "Parks and ___",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Crystal balls, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Frost poem \"After ___\"",
+    "enumeration": "5 7"
+   },
+   {
+    "number": 29,
+    "clue": "Warhol box brand",
+    "enumeration": "6"
+   },
+   {
+    "number": 30,
+    "clue": "What Galileo had to abjure in 1633",
+    "enumeration": "8"
+   },
+   {
+    "number": 34,
+    "clue": "Grade between B and D",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Fring of \"Breaking Bad\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Spat",
+    "enumeration": "3"
+   },
+   {
+    "number": 38,
+    "clue": "Dir. from Boston to Portland, Me.",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "Like a rolled ankle",
+    "enumeration": "8"
+   },
+   {
+    "number": 42,
+    "clue": "Org. with a Cup Series",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Stones song with a marimba hook",
+    "enumeration": "5 2 5"
+   },
+   {
+    "number": 46,
+    "clue": "Tip for a reporter",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "Little Red Book author",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "\"The Last of Us\" network",
+    "enumeration": "3"
+   },
+   {
+    "number": 51,
+    "clue": "Behind-the-scenes account",
+    "enumeration": "6 5"
+   },
+   {
+    "number": 56,
+    "clue": "Path of a free throw",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Most shipshape",
+    "enumeration": "7"
+   },
+   {
+    "number": 59,
+    "clue": "Questioned, like Thomas",
+    "enumeration": "7"
+   },
+   {
+    "number": 61,
+    "clue": "Guevara's given name",
+    "enumeration": "7"
+   },
+   {
+    "number": 62,
+    "clue": "Angry diatribes",
+    "enumeration": "7"
+   },
+   {
+    "number": 63,
+    "clue": "Amp hauler on tour",
+    "enumeration": "6"
+   },
+   {
+    "number": 64,
+    "clue": "Young fox",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Stump speaker, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Unit that may be split",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Double negative?",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Leftovers wrap",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Crescent, in geometry",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Nutmeg-topped holiday drinks",
+    "enumeration": "7"
+   },
+   {
+    "number": 7,
+    "clue": "Tension reliever",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Trail marker the birds ate",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "ESPN's awards show",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Offline, in chat-speak",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Week's worth of batch cooking",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 12,
+    "clue": "Chicago lakefront draw",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 13,
+    "clue": "Strug of 1996 gymnastics",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Graham, for one",
+    "enumeration": "7"
+   },
+   {
+    "number": 19,
+    "clue": "Silicon Valley's industry",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Wing at a right angle",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Kindergarten basics",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Lord who shipped the Parthenon Marbles to Britain",
+    "enumeration": "5"
+   },
+   {
+    "number": 26,
+    "clue": "Tic-tac-toe-shaped key",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Fire station burning down, e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "\"Sorry, I'm ___ this\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 31,
+    "clue": "Brood",
+    "enumeration": "8"
+   },
+   {
+    "number": 32,
+    "clue": "Smitten (with)",
+    "enumeration": "8"
+   },
+   {
+    "number": 33,
+    "clue": "Djokovic, for one",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Appears to",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 40,
+    "clue": "Took for no credit",
+    "enumeration": "7"
+   },
+   {
+    "number": 41,
+    "clue": "\"Curses!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Library request",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "They may swing",
+    "enumeration": "5"
+   },
+   {
+    "number": 46,
+    "clue": "Trash can insert",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "Start of el año",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Downward dog, e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 52,
+    "clue": "Ricky Ricardo, offscreen",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Ferrara's ruling house",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Granite or basalt",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "First name in space?",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Some bank holdings, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "\"Deal!\"",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "MORTALENEMY",
+   "APPLEPICKING",
+   "UNDERMYTHUMB"
+  ],
+  "revealer": "INSIDESTORY",
+  "mechanism": "Hidden letters: hidden across a word break"
+ }
+}

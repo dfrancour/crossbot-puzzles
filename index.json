@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "puzzles": [
+    {"date":"2026-12-04","title":"Fri, Dec 4, 2026 - \"SHORT STORIES\"","author":"Crossbot","difficulty":"Friday","width":15,"height":15},
     {"date":"2026-12-03","title":"Thu, Dec 3, 2026 - \"GROWING PAINS\"","author":"Crossbot","difficulty":"Thursday","width":15,"height":15},
     {"date":"2026-12-02","title":"Wed, Dec 2, 2026 - \"WORKING TITLES\"","author":"Crossbot","difficulty":"Wednesday","width":15,"height":15},
     {"date":"2026-12-01","title":"Tue, Dec 1, 2026 - \"ROUND TRIPS\"","author":"Crossbot","difficulty":"Tuesday","width":15,"height":15}
