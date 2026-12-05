@@ -1,0 +1,909 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Sat, Dec 5, 2026 - \"BACK TALK\"",
+ "author": "Crossbot",
+ "date": "12/05/2026",
+ "difficulty": "Saturday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   "#",
+   "#",
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   7,
+   "#",
+   8,
+   9,
+   10
+  ],
+  [
+   "#",
+   11,
+   12,
+   0,
+   0,
+   0,
+   "#",
+   13,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0
+  ],
+  [
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   16,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   17,
+   0,
+   0
+  ],
+  [
+   18,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   0,
+   21,
+   0,
+   0,
+   0
+  ],
+  [
+   22,
+   0,
+   0,
+   23,
+   "#",
+   24,
+   0,
+   0,
+   25,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   26,
+   0,
+   0,
+   0,
+   27,
+   0,
+   0,
+   "#",
+   28,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   29,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   30,
+   0,
+   0,
+   "#",
+   31,
+   32,
+   33,
+   "#"
+  ],
+  [
+   "#",
+   34,
+   0,
+   0,
+   0,
+   35,
+   36,
+   0,
+   0,
+   0,
+   37,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   "#",
+   38,
+   0,
+   0,
+   "#",
+   39,
+   0,
+   0,
+   "#",
+   "#",
+   40,
+   0,
+   0,
+   0,
+   41
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   42,
+   43,
+   0,
+   0,
+   "#",
+   44,
+   45,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   46,
+   47,
+   48,
+   0,
+   0,
+   0,
+   0,
+   49,
+   0,
+   0,
+   "#",
+   50,
+   0,
+   0,
+   0
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   52,
+   0,
+   0,
+   53,
+   "#",
+   54,
+   0,
+   0
+  ],
+  [
+   55,
+   0,
+   0,
+   "#",
+   56,
+   0,
+   57,
+   0,
+   0,
+   0,
+   0,
+   58,
+   0,
+   0,
+   0
+  ],
+  [
+   59,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0,
+   0,
+   "#",
+   61,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   62,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "#",
+   "#",
+   "F",
+   "D",
+   "R",
+   "#",
+   "P",
+   "I",
+   "S",
+   "A",
+   "#",
+   "C",
+   "C",
+   "S"
+  ],
+  [
+   "#",
+   "S",
+   "C",
+   "O",
+   "R",
+   "E",
+   "#",
+   "R",
+   "A",
+   "N",
+   "D",
+   "#",
+   "A",
+   "A",
+   "H"
+  ],
+  [
+   "S",
+   "T",
+   "R",
+   "E",
+   "A",
+   "M",
+   "L",
+   "I",
+   "N",
+   "E",
+   "D",
+   "#",
+   "C",
+   "L",
+   "E"
+  ],
+  [
+   "H",
+   "O",
+   "E",
+   "#",
+   "M",
+   "A",
+   "A",
+   "M",
+   "#",
+   "A",
+   "S",
+   "S",
+   "A",
+   "I",
+   "L"
+  ],
+  [
+   "A",
+   "R",
+   "A",
+   "B",
+   "#",
+   "K",
+   "N",
+   "O",
+   "C",
+   "K",
+   "I",
+   "T",
+   "O",
+   "F",
+   "F"
+  ],
+  [
+   "R",
+   "E",
+   "T",
+   "U",
+   "N",
+   "E",
+   "D",
+   "#",
+   "L",
+   "E",
+   "N",
+   "A",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "I",
+   "D",
+   "I",
+   "N",
+   "A",
+   "#",
+   "#",
+   "F",
+   "U",
+   "R",
+   "#",
+   "T",
+   "B",
+   "T",
+   "#"
+  ],
+  [
+   "#",
+   "U",
+   "N",
+   "D",
+   "E",
+   "R",
+   "P",
+   "R",
+   "E",
+   "S",
+   "S",
+   "U",
+   "R",
+   "E",
+   "#"
+  ],
+  [
+   "#",
+   "P",
+   "E",
+   "T",
+   "#",
+   "O",
+   "U",
+   "I",
+   "#",
+   "#",
+   "S",
+   "T",
+   "A",
+   "N",
+   "D"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "P",
+   "I",
+   "A",
+   "F",
+   "#",
+   "J",
+   "A",
+   "D",
+   "E",
+   "I",
+   "T",
+   "E"
+  ],
+  [
+   "E",
+   "B",
+   "B",
+   "A",
+   "N",
+   "D",
+   "F",
+   "L",
+   "O",
+   "W",
+   "#",
+   "S",
+   "N",
+   "O",
+   "B"
+  ],
+  [
+   "P",
+   "L",
+   "A",
+   "N",
+   "A",
+   "R",
+   "#",
+   "A",
+   "L",
+   "G",
+   "A",
+   "#",
+   "R",
+   "O",
+   "I"
+  ],
+  [
+   "E",
+   "A",
+   "R",
+   "#",
+   "B",
+   "A",
+   "C",
+   "K",
+   "T",
+   "O",
+   "F",
+   "R",
+   "O",
+   "N",
+   "T"
+  ],
+  [
+   "E",
+   "M",
+   "O",
+   "#",
+   "I",
+   "S",
+   "E",
+   "E",
+   "#",
+   "O",
+   "R",
+   "A",
+   "T",
+   "E",
+   "#"
+  ],
+  [
+   "S",
+   "E",
+   "N",
+   "#",
+   "T",
+   "H",
+   "O",
+   "R",
+   "#",
+   "N",
+   "O",
+   "D",
+   "#",
+   "#",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Fireside chatter, initially",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Galileo's birthplace",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Loops in on an email",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Twenty, or a film's music",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Money with Mandela on it",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Spa sound",
+    "enumeration": "3"
+   },
+   {
+    "number": 15,
+    "clue": "Keels",
+    "enumeration": "11"
+   },
+   {
+    "number": 17,
+    "clue": "Browns' home, on a ticker",
+    "enumeration": "3"
+   },
+   {
+    "number": 18,
+    "clue": "Row tool?",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Royal address after \"Your Majesty\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 20,
+    "clue": "Pepper with questions",
+    "enumeration": "6"
+   },
+   {
+    "number": 22,
+    "clue": "2011's ___ Spring",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Pots",
+    "enumeration": "5 2 3"
+   },
+   {
+    "number": 26,
+    "clue": "Fixed a flat?",
+    "enumeration": "7"
+   },
+   {
+    "number": 28,
+    "clue": "Dunham of \"Girls\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Menzel who voiced Elsa",
+    "enumeration": "5"
+   },
+   {
+    "number": 30,
+    "clue": "Parka hood trim",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Old-photo hashtag",
+    "enumeration": "3"
+   },
+   {
+    "number": 34,
+    "clue": "Desserts",
+    "enumeration": "5 8"
+   },
+   {
+    "number": 38,
+    "clue": "Goldfish or gerbil",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "Agreement in Nice",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Lemonade seller's setup",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "\"The Little Sparrow\" of French song",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Gem mineral mined chiefly in Myanmar",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Edit",
+    "enumeration": "3 3 4"
+   },
+   {
+    "number": 50,
+    "clue": "Sneerer at boxed wine",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "Like a tabletop, to a geometer",
+    "enumeration": "6"
+   },
+   {
+    "number": 52,
+    "clue": "Kelp, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Louis XIV, to his subjects",
+    "enumeration": "3"
+   },
+   {
+    "number": 55,
+    "clue": "It has a drum and a hammer",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Reversed, as four hints here should be read",
+    "enumeration": "4 2 5"
+   },
+   {
+    "number": 59,
+    "clue": "My Chemical Romance genre",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "\"That makes sense\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 61,
+    "clue": "Speechify",
+    "enumeration": "5"
+   },
+   {
+    "number": 62,
+    "clue": "Hill title: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Thursday's namesake",
+    "enumeration": "4"
+   },
+   {
+    "number": 64,
+    "clue": "Oscar nomination, informally",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Nemesis",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Scottish shot",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "2019's \"The Lion King,\" e.g.",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Top-notch, in slang",
+    "enumeration": "5"
+   },
+   {
+    "number": 5,
+    "clue": "McKellen who played Gandalf",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Kicks",
+    "enumeration": "8"
+   },
+   {
+    "number": 7,
+    "clue": "Tosses into the mix",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 8,
+    "clue": "Bean behind a chocolate bar",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Sacramento's state: Abbr.",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Mantel, e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 11,
+    "clue": "Squirreled away",
+    "enumeration": "6 2"
+   },
+   {
+    "number": 12,
+    "clue": "Strength-training supplement",
+    "enumeration": "8"
+   },
+   {
+    "number": 15,
+    "clue": "Lamb Chop's puppeteer Lewis",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "Touch down",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Acts on the books",
+    "enumeration": "8"
+   },
+   {
+    "number": 23,
+    "clue": "Ring maker in a kitchen",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 25,
+    "clue": "Board game with a candlestick",
+    "enumeration": "4"
+   },
+   {
+    "number": 27,
+    "clue": "Scot's \"no\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Casual-dress day: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Oxford's 2024 Word of the Year",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 33,
+    "clue": "Long odds, or a safe bet",
+    "enumeration": "3 2 3"
+   },
+   {
+    "number": 35,
+    "clue": "Cyclist's scrape from a spill",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 36,
+    "clue": "Magic dragon in a 1963 hit",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "Laptop storage, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 41,
+    "clue": "Left-column ledger entry",
+    "enumeration": "5"
+   },
+   {
+    "number": 43,
+    "clue": "Shortly",
+    "enumeration": "2 1 3"
+   },
+   {
+    "number": 44,
+    "clue": "Espresso's effect",
+    "enumeration": "4"
+   },
+   {
+    "number": 45,
+    "clue": "Reply to a flatterer",
+    "enumeration": "2 2 2"
+   },
+   {
+    "number": 46,
+    "clue": "Point makers?",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "What a scapegoat takes",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Robber ___",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Kobe Bryant, for 20 seasons",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Do shaped with a pick",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Corner office occupant",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Gnarly",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "STREAMLINED",
+   "KNOCKITOFF",
+   "UNDERPRESSURE",
+   "EBBANDFLOW"
+  ],
+  "revealer": "BACKTOFRONT",
+  "mechanism": "Tricks in the clues: the clue is reversed",
+  "tier": 4
+ }
+}
