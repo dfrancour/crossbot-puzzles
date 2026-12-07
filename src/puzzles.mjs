@@ -6,6 +6,10 @@ import path from 'node:path';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const MAX_SIZE = 50; // the crossword player's limit
+const MAX_TITLE = 40;
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// The old form, which put the date before the title: Mon, Dec 7, 2026 - "...".
+const DATED = new RegExp(`^(${DAYS.map((d) => d.slice(0, 3)).join('|')}), (${MONTHS.join('|')}) \\d{1,2}, \\d{4}\\b`);
 
 // Where a date's puzzle lives, relative to the repository. Readers work this
 // out from the date, so it can't change.
@@ -62,11 +66,33 @@ export function checkPuzzle(p, date, now = new Date()) {
   // author and origin.
   if (p.author !== 'Crossbot') errors.push(`author is ${JSON.stringify(p.author)}, expected "Crossbot"`);
   if (!String(p.origin ?? '').startsWith('crossword-constructor')) errors.push('origin is not crossword-constructor');
-  if (typeof p.title !== 'string' || !p.title.trim()) errors.push('no title');
-  else if (/[<>]|&#?\w+;/.test(p.title)) errors.push('title is not plain text');
+  errors.push(...checkTitle(p.title, date));
   if (!DAYS.includes(p.difficulty)) errors.push(`difficulty is ${JSON.stringify(p.difficulty)}, expected a day of the week`);
   return [...errors, ...checkGrid(p)];
 }
+
+// A title names the puzzle: plain text with curly quotes, and never its date,
+// which readers show from date.
+function checkTitle(t, date) {
+  if (typeof t !== 'string' || !t.trim()) return ['no title'];
+  const [y, m, d] = date.split('-');
+  const errors = [];
+  if (/[<>]|&#?\w+;/.test(t)) errors.push('title is not plain text');
+  if (/['"]/.test(t)) errors.push('title has straight quotes; use ’ ‘ “ ”');
+  if (DATED.test(t) || t.includes(date) || t.includes(`${m}/${d}/${y}`)) errors.push('title repeats the date; readers show date themselves');
+  if (t !== t.trim() || /[\r\n]/.test(t)) errors.push('title has spaces at its ends, or a line break');
+  if (t.length > MAX_TITLE) errors.push(`title is longer than ${MAX_TITLE} characters`);
+  return errors;
+}
+
+// The grid's shape, row by row: # for a block, . for a square. It gives
+// nothing away, so the index carries it for readers to draw.
+export function blocks(p) {
+  const block = String(p.block ?? '#');
+  return p.solution.map((row) => row.map((v) => (value(v) === block ? '#' : '.')).join('')).join('');
+}
+
+const value = (v) => String(v && typeof v === 'object' ? v.cell ?? v.value : v);
 
 // The grid, its numbering, and that every answer has exactly one clue.
 function checkGrid(p) {
@@ -77,7 +103,6 @@ function checkGrid(p) {
   if (!fits(p.puzzle) || !fits(p.solution)) return [`puzzle and solution must be ${w}x${h}`];
 
   const block = String(p.block ?? '#'), empty = String(p.empty ?? 0);
-  const value = (v) => String(v && typeof v === 'object' ? v.cell ?? v.value : v);
   const open = p.solution.map((row) => row.map((v) => value(v) !== block));
   const errors = [];
   for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) {
@@ -115,7 +140,7 @@ function checkGrid(p) {
 export function indexText(puzzles) {
   const lines = [...puzzles].sort((a, b) => b.date.localeCompare(a.date)).map(({ date, ipuz }) => `    ${JSON.stringify({
     date, title: ipuz.title, author: ipuz.author, difficulty: ipuz.difficulty,
-    width: ipuz.dimensions.width, height: ipuz.dimensions.height,
+    width: ipuz.dimensions.width, height: ipuz.dimensions.height, blocks: blocks(ipuz),
   })}`);
   return `{\n  "schema_version": 1,\n  "puzzles": [${lines.length ? `\n${lines.join(',\n')}\n  ` : ''}]\n}\n`;
 }

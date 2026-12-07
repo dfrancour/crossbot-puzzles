@@ -31,14 +31,15 @@ Read the index, then fetch a puzzle by its date, always at `puzzles/YYYY/YYYY-MM
 {
   "schema_version": 1,
   "puzzles": [
-    {"date":"2026-01-02","title":"Example Mini","author":"Crossbot","difficulty":"Friday","width":5,"height":5}
+    {"date":"2026-01-02","title":"Example Mini","author":"Crossbot","difficulty":"Friday","width":5,"height":5,"blocks":"#.......................#"}
   ]
 }
 ```
 
 - `date`: the day it was published, in New York. At most one puzzle a day, and a day may have none.
 - `difficulty`: the day of the week it plays like, Monday the easiest to Saturday the hardest. It need not be the weekday of `date`.
-- `title`: plain text.
+- `title`: the puzzle's name, in plain text with curly quotes (’ “ ”), at most 40 characters. It never carries the date: readers show `date` themselves.
+- `blocks`: the grid's shape, row by row from the top left: `#` for a block, `.` for a square. `width` × `height` characters, for drawing a small picture of the grid.
 
 New fields may be added. `schema_version` goes up if a field is removed or changes meaning.
 
@@ -48,7 +49,7 @@ An ipuz v2 crossword, as Crossbot's constructor exports it. `npm run check` requ
 
 - `author` is `Crossbot` and `origin` starts with `crossword-constructor`: nobody else's puzzles belong here;
 - `date` (`MM/DD/YYYY`) matches the file's name and isn't in the future;
-- a plain-text `title`, and a `difficulty` that is a day of the week;
+- a `title` as the index describes it, and a `difficulty` that is a day of the week;
 - a grid and solution of the same shape, standard numbering, and exactly one clue for each answer.
 
 `explanation` is the constructor's note, to show after solving.

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { checkAll, checkPuzzle, indexText, puzzlePath, readPuzzles, today } from '../src/puzzles.mjs';
+import { blocks, checkAll, checkPuzzle, indexText, puzzlePath, readPuzzles, today } from '../src/puzzles.mjs';
 
 const EXAMPLE = readFileSync(new URL('fixtures/example.ipuz', import.meta.url), 'utf8');
 const NOW = new Date('2026-01-10T17:00:00Z');
@@ -34,6 +34,18 @@ test('only Crossbot puzzles, on their own date', () => {
   assert.match(check((p) => { p.difficulty = 'Hard'; })[0], /difficulty/);
 });
 
+test('a title names the puzzle, not its date, with curly quotes', () => {
+  assert.deepEqual(check((p) => { p.title = 'Don’t “Stop”'; }), []);
+  assert.deepEqual(check((p) => { p.title = 'So Long, 2026'; }), []);
+  assert.match(check((p) => { p.title = "Don't Stop"; })[0], /straight quotes/);
+  assert.match(check((p) => { p.title = 'Fri, Jan 2, 2026 - “EXAMPLE”'; })[0], /repeats the date/);
+  assert.match(check((p) => { p.title = 'Example 2026-01-02'; })[0], /repeats the date/);
+  assert.match(check((p) => { p.title = 'Example 01/02/2026'; })[0], /repeats the date/);
+  assert.match(check((p) => { p.title = 'x'.repeat(41); })[0], /longer than 40/);
+  assert.match(check((p) => { p.title = ' Example'; })[0], /spaces at its ends/);
+  assert.match(check((p) => { p.title = ''; })[0], /no title/);
+});
+
 test('a broken grid, numbering or clue list fails', () => {
   assert.match(check((p) => { p.solution[0][1] = ''; })[0], /r0c1: bad answer/);
   assert.match(check((p) => { p.solution[0][1] = '#'; })[0], /r0c1: a block in only one/);
@@ -59,7 +71,12 @@ test('the index lists puzzles newest first, without spoilers', (t) => {
   assert.deepEqual(index.puzzles.map((p) => p.date), ['2026-01-05', '2026-01-02']);
   assert.deepEqual(index.puzzles[1], {
     date: '2026-01-02', title: 'Example Mini', author: 'Crossbot', difficulty: 'Friday', width: 5, height: 5,
+    blocks: blocks(example()),
   });
+  const shape = blocks(example());
+  assert.equal(shape.length, 25);
+  assert.match(shape, /^[#.]+$/);
+  assert.equal(shape, example().solution.flat().map((v) => (v === '#' ? '#' : '.')).join(''));
 });
 
 test('files in the wrong place, or that are not JSON, are reported', (t) => {
