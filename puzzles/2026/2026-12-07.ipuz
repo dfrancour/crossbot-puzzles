@@ -1,0 +1,1030 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Mon, Dec 7, 2026 - \"SHALL WE?\"",
+ "author": "Crossbot",
+ "date": "12/07/2026",
+ "difficulty": "Monday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12,
+   "#"
+  ],
+  [
+   13,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   16
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   20,
+   0,
+   21,
+   0,
+   "#",
+   22,
+   0,
+   0,
+   "#",
+   "#",
+   23,
+   0,
+   0
+  ],
+  [
+   24,
+   25,
+   0,
+   "#",
+   26,
+   0,
+   27,
+   0,
+   0,
+   0,
+   28,
+   29,
+   0,
+   0,
+   0
+  ],
+  [
+   30,
+   0,
+   0,
+   31,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   32,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   33,
+   0,
+   0,
+   0,
+   "#",
+   34,
+   0,
+   35,
+   36,
+   "#",
+   37,
+   0,
+   38,
+   39,
+   40
+  ],
+  [
+   41,
+   0,
+   0,
+   0,
+   42,
+   0,
+   0,
+   0,
+   0,
+   43,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   45,
+   0,
+   0,
+   0,
+   "#",
+   46,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   47,
+   0,
+   48,
+   "#",
+   "#",
+   49,
+   0,
+   50,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   51,
+   52,
+   53,
+   0,
+   0,
+   0,
+   54,
+   55,
+   0,
+   0,
+   0,
+   "#",
+   56,
+   0,
+   0
+  ],
+  [
+   57,
+   0,
+   0,
+   "#",
+   "#",
+   58,
+   0,
+   0,
+   "#",
+   59,
+   0,
+   60,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   61,
+   0,
+   0,
+   62,
+   63,
+   0,
+   0,
+   0,
+   64,
+   0,
+   "#",
+   65,
+   0,
+   66,
+   67
+  ],
+  [
+   68,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   69,
+   0,
+   0,
+   0,
+   "#",
+   70,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   71,
+   0,
+   0,
+   0,
+   "#",
+   72,
+   0,
+   0,
+   0,
+   "#",
+   73,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "T",
+   "A",
+   "N",
+   "S",
+   "#",
+   "I",
+   "D",
+   "O",
+   "L",
+   "#",
+   "P",
+   "O",
+   "P",
+   "E",
+   "#"
+  ],
+  [
+   "B",
+   "L",
+   "O",
+   "T",
+   "#",
+   "T",
+   "E",
+   "R",
+   "A",
+   "#",
+   "C",
+   "A",
+   "R",
+   "A",
+   "T"
+  ],
+  [
+   "H",
+   "A",
+   "T",
+   "E",
+   "#",
+   "S",
+   "W",
+   "I",
+   "N",
+   "G",
+   "S",
+   "T",
+   "A",
+   "T",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "S",
+   "W",
+   "A",
+   "N",
+   "#",
+   "N",
+   "A",
+   "H",
+   "#",
+   "#",
+   "D",
+   "E",
+   "N"
+  ],
+  [
+   "S",
+   "E",
+   "O",
+   "#",
+   "B",
+   "O",
+   "O",
+   "G",
+   "I",
+   "E",
+   "B",
+   "O",
+   "A",
+   "R",
+   "D"
+  ],
+  [
+   "I",
+   "N",
+   "F",
+   "O",
+   "C",
+   "U",
+   "S",
+   "#",
+   "#",
+   "E",
+   "L",
+   "L",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "G",
+   "N",
+   "A",
+   "T",
+   "#",
+   "S",
+   "K",
+   "E",
+   "E",
+   "#",
+   "E",
+   "D",
+   "I",
+   "C",
+   "T"
+  ],
+  [
+   "H",
+   "U",
+   "S",
+   "T",
+   "L",
+   "E",
+   "A",
+   "N",
+   "D",
+   "B",
+   "U",
+   "S",
+   "T",
+   "L",
+   "E"
+  ],
+  [
+   "S",
+   "I",
+   "T",
+   "E",
+   "S",
+   "#",
+   "R",
+   "E",
+   "E",
+   "L",
+   "#",
+   "A",
+   "S",
+   "A",
+   "P"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "R",
+   "A",
+   "M",
+   "#",
+   "#",
+   "M",
+   "A",
+   "L",
+   "W",
+   "A",
+   "R",
+   "E"
+  ],
+  [
+   "T",
+   "W",
+   "I",
+   "S",
+   "T",
+   "O",
+   "F",
+   "F",
+   "A",
+   "T",
+   "E",
+   "#",
+   "P",
+   "O",
+   "E"
+  ],
+  [
+   "O",
+   "R",
+   "D",
+   "#",
+   "#",
+   "O",
+   "L",
+   "E",
+   "#",
+   "H",
+   "O",
+   "W",
+   "L",
+   "#",
+   "#"
+  ],
+  [
+   "F",
+   "I",
+   "R",
+   "S",
+   "T",
+   "D",
+   "A",
+   "N",
+   "C",
+   "E",
+   "#",
+   "H",
+   "A",
+   "I",
+   "R"
+  ],
+  [
+   "U",
+   "T",
+   "I",
+   "C",
+   "A",
+   "#",
+   "S",
+   "C",
+   "A",
+   "R",
+   "#",
+   "I",
+   "N",
+   "R",
+   "E"
+  ],
+  [
+   "#",
+   "E",
+   "S",
+   "I",
+   "M",
+   "#",
+   "K",
+   "E",
+   "Y",
+   "S",
+   "#",
+   "T",
+   "E",
+   "E",
+   "D"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Results of beach days",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Golden calf, e.g.",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Title a Chicago native took in 2025",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Dab at, as a spill",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Trillion: Prefix",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "Diamond weight",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Can't stand",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Wisconsin or Arizona, on election night",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 26
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 20,
+    "clue": "Ugly duckling, grown up",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "\"I'll pass\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Cub Scout group",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Blogger's traffic-boosting tactic, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "Foam surf toy ridden on the stomach",
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 30,
+    "clue": "Sharp, as a photo",
+    "enumeration": "2 5"
+   },
+   {
+    "number": 32,
+    "clue": "Plumber's elbow",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Tiny biter at a picnic",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Arcade's ___-Ball",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "Royal decree",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Holiday-shopping commotion",
+    "enumeration": "6 3 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 26
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 44,
+    "clue": "Campground spots",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Fishing rod attachment",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "\"Pronto!\" on a memo",
+    "enumeration": "4"
+   },
+   {
+    "number": 47,
+    "clue": "Male sheep with curled horns",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Trojan horse, for one",
+    "enumeration": "7"
+   },
+   {
+    "number": 51,
+    "clue": "Lottery win or lightning strike",
+    "enumeration": "5 2 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 26
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     }
+    ]
+   },
+   {
+    "number": 56,
+    "clue": "Author of \"The Raven\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "O'Hare's bag-tag code",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Bullring cheer",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Wolf's moonlit call",
+    "enumeration": "4"
+   },
+   {
+    "number": 61,
+    "clue": "Newlyweds' turn on the floor, or a hint to the opening words of 18-, 26-, 41- and 51-Across",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 26
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 65,
+    "clue": "Musical with the song \"Aquarius\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 68,
+    "clue": "Erie Canal city in upstate New York",
+    "enumeration": "5"
+   },
+   {
+    "number": 69,
+    "clue": "Harry Potter's forehead mark",
+    "enumeration": "4"
+   },
+   {
+    "number": 70,
+    "clue": "Regarding, in legal-speak",
+    "enumeration": "4"
+   },
+   {
+    "number": 71,
+    "clue": "Card-free phone chip",
+    "enumeration": "4"
+   },
+   {
+    "number": 72,
+    "clue": "Piano's 88",
+    "enumeration": "4"
+   },
+   {
+    "number": 73,
+    "clue": "Set up for a drive",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Texter's \"honestly\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Pie ___ mode",
+    "enumeration": "3"
+   },
+   {
+    "number": 3,
+    "clue": "\"Wait just a minute!\"",
+    "enumeration": "3 2 4"
+   },
+   {
+    "number": 4,
+    "clue": "Hearty pot of beef and carrots",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "\"I give up\"",
+    "enumeration": "3 2 3"
+   },
+   {
+    "number": 6,
+    "clue": "Dawn moisture on the lawn",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Rubber seal in a faucet",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Hawaiian porch",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Dell desktops, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Granola grain",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "\"The Devil Wears ___ 2\" (2026 film)",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Picky ___",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "Watch over, as a garden",
+    "enumeration": "4"
+   },
+   {
+    "number": 19,
+    "clue": "Clarified butter in Indian cooking",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "\"Good Morning America\" network",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Sounds of relief",
+    "enumeration": "5"
+   },
+   {
+    "number": 25,
+    "clue": "Listless boredom",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Schindler of \"Schindler's List\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Cordon ___",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "\"Look before you leap,\" e.g.",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 31,
+    "clue": "Sea mammals that may nap holding paws",
+    "enumeration": "6"
+   },
+   {
+    "number": 35,
+    "clue": "Compass point opposite WSW",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "Swelling from excess fluid",
+    "enumeration": "5"
+   },
+   {
+    "number": 38,
+    "clue": "Guess between \"a bird\" and \"Superman\"",
+    "enumeration": "3 1 5"
+   },
+   {
+    "number": 39,
+    "clue": "\"Of course!\" in Madrid",
+    "enumeration": "5"
+   },
+   {
+    "number": 40,
+    "clue": "Cone-shaped tent of the Plains",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "Law school entrance exam: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Rambles on and on",
+    "enumeration": "8"
+   },
+   {
+    "number": 48,
+    "clue": "Frame of mind",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "Zodiac lion",
+    "enumeration": "3"
+   },
+   {
+    "number": 51,
+    "clue": "Soy block in a stir-fry",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Put pen to paper",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Elba of \"Luther\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Hip-pocket bottle",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "Picket line?",
+    "enumeration": "5"
+   },
+   {
+    "number": 60,
+    "clue": "Smallest bit",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "___-fi",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Scottish cap",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Low, sandy islet",
+    "enumeration": "3"
+   },
+   {
+    "number": 66,
+    "clue": "Wrath",
+    "enumeration": "3"
+   },
+   {
+    "number": 67,
+    "clue": "Like a ripe tomato",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "SWINGSTATE",
+   "BOOGIEBOARD",
+   "HUSTLEANDBUSTLE",
+   "TWISTOFFATE",
+   "FIRSTDANCE"
+  ],
+  "revealer": "FIRSTDANCE",
+  "mechanism": "Words in a position: category member at the start or end",
+  "tier": 1
+ }
+}

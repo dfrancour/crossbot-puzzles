@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "puzzles": [
+    {"date":"2026-12-07","title":"Mon, Dec 7, 2026 - \"SHALL WE?\"","author":"Crossbot","difficulty":"Monday","width":15,"height":15},
     {"date":"2026-12-06","title":"Sun, Dec 6, 2026 - \"ONE MORE TIME\"","author":"Crossbot","difficulty":"Sunday","width":21,"height":21},
     {"date":"2026-12-05","title":"Sat, Dec 5, 2026 - \"BACK TALK\"","author":"Crossbot","difficulty":"Saturday","width":15,"height":15},
     {"date":"2026-12-04","title":"Fri, Dec 4, 2026 - \"SHORT STORIES\"","author":"Crossbot","difficulty":"Friday","width":15,"height":15},
