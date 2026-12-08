@@ -1,0 +1,1020 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Well-Heeled",
+ "author": "Crossbot",
+ "date": "12/08/2026",
+ "difficulty": "Tuesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   7,
+   "#",
+   "#",
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   16,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   21,
+   0,
+   0,
+   "#",
+   22,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   23,
+   0,
+   0,
+   24,
+   "#",
+   25,
+   0,
+   0,
+   26,
+   0,
+   0,
+   0
+  ],
+  [
+   27,
+   28,
+   29,
+   "#",
+   30,
+   0,
+   0,
+   "#",
+   31,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   32,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0,
+   34,
+   0,
+   0,
+   "#",
+   35,
+   0,
+   36,
+   37
+  ],
+  [
+   38,
+   0,
+   0,
+   39,
+   "#",
+   40,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   41,
+   0,
+   0,
+   0
+  ],
+  [
+   42,
+   0,
+   0,
+   0,
+   "#",
+   43,
+   0,
+   0,
+   0,
+   0,
+   44,
+   "#",
+   45,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   46,
+   0,
+   47,
+   0,
+   0,
+   "#",
+   48,
+   0,
+   0,
+   "#",
+   49,
+   0,
+   0
+  ],
+  [
+   50,
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   52,
+   0,
+   0,
+   53,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   54,
+   0,
+   0,
+   "#",
+   55,
+   0,
+   0,
+   56,
+   "#",
+   57,
+   0,
+   0,
+   58,
+   59,
+   60
+  ],
+  [
+   61,
+   0,
+   0,
+   62,
+   0,
+   0,
+   "#",
+   63,
+   64,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   65,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   66,
+   0,
+   0,
+   0,
+   "#",
+   67,
+   0,
+   0
+  ],
+  [
+   68,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   69,
+   0,
+   0,
+   0,
+   "#",
+   70,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "T",
+   "A",
+   "N",
+   "#",
+   "O",
+   "W",
+   "E",
+   "D",
+   "#",
+   "#",
+   "S",
+   "A",
+   "C",
+   "K",
+   "S"
+  ],
+  [
+   "A",
+   "C",
+   "E",
+   "#",
+   "M",
+   "A",
+   "R",
+   "A",
+   "#",
+   "#",
+   "H",
+   "I",
+   "H",
+   "A",
+   "T"
+  ],
+  [
+   "G",
+   "R",
+   "A",
+   "V",
+   "I",
+   "T",
+   "A",
+   "S",
+   "#",
+   "T",
+   "E",
+   "R",
+   "E",
+   "S",
+   "A"
+  ],
+  [
+   "S",
+   "E",
+   "R",
+   "E",
+   "N",
+   "E",
+   "#",
+   "H",
+   "E",
+   "R",
+   "A",
+   "#",
+   "A",
+   "H",
+   "I"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "T",
+   "O",
+   "R",
+   "N",
+   "#",
+   "S",
+   "A",
+   "V",
+   "E",
+   "P",
+   "A",
+   "R"
+  ],
+  [
+   "N",
+   "B",
+   "D",
+   "#",
+   "U",
+   "M",
+   "A",
+   "#",
+   "T",
+   "I",
+   "E",
+   "R",
+   "S",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "R",
+   "E",
+   "#",
+   "S",
+   "O",
+   "R",
+   "K",
+   "I",
+   "N",
+   "#",
+   "I",
+   "K",
+   "A",
+   "T"
+  ],
+  [
+   "R",
+   "E",
+   "N",
+   "D",
+   "#",
+   "C",
+   "R",
+   "I",
+   "M",
+   "P",
+   "#",
+   "C",
+   "A",
+   "S",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "V",
+   "E",
+   "#",
+   "C",
+   "A",
+   "N",
+   "A",
+   "L",
+   "S",
+   "#",
+   "T",
+   "I",
+   "M"
+  ],
+  [
+   "#",
+   "#",
+   "E",
+   "F",
+   "L",
+   "A",
+   "T",
+   "#",
+   "T",
+   "A",
+   "O",
+   "#",
+   "E",
+   "S",
+   "P"
+  ],
+  [
+   "M",
+   "O",
+   "R",
+   "T",
+   "I",
+   "S",
+   "E",
+   "#",
+   "E",
+   "T",
+   "N",
+   "A",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "P",
+   "B",
+   "#",
+   "V",
+   "I",
+   "S",
+   "A",
+   "#",
+   "F",
+   "A",
+   "W",
+   "N",
+   "E",
+   "D"
+  ],
+  [
+   "R",
+   "E",
+   "O",
+   "P",
+   "E",
+   "N",
+   "#",
+   "F",
+   "O",
+   "O",
+   "T",
+   "W",
+   "E",
+   "A",
+   "R"
+  ],
+  [
+   "T",
+   "R",
+   "O",
+   "L",
+   "L",
+   "#",
+   "#",
+   "A",
+   "U",
+   "R",
+   "A",
+   "#",
+   "O",
+   "V",
+   "A"
+  ],
+  [
+   "S",
+   "A",
+   "T",
+   "A",
+   "Y",
+   "#",
+   "#",
+   "R",
+   "I",
+   "M",
+   "S",
+   "#",
+   "N",
+   "E",
+   "W"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Souvenir of a beach week",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Had an IOU out",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Fires",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Serve that can't be touched",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Rooney or Kate of Hollywood",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "Cymbal pair worked by a pedal",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "Roman virtue, literally \"heaviness\"",
+    "enumeration": "8"
+   },
+   {
+    "number": 18,
+    "clue": "Calcutta's Mother ___",
+    "enumeration": "6"
+   },
+   {
+    "number": 19,
+    "clue": "Calm as a windless lake",
+    "enumeration": "6"
+   },
+   {
+    "number": 20,
+    "clue": "Queen of Olympus",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Tuna in a poke bowl",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Of two minds",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Avoid a bogey",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 27,
+    "clue": "Texter's \"it's fine\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Thurman of \"Kill Bill\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Wedding cake layers",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "\"You ___ here\" (map label)",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "\"The West Wing\" creator Aaron",
+    "enumeration": "6"
+   },
+   {
+    "number": 35,
+    "clue": "Fabric with threads dyed before weaving",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Rip to shreds",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Pinch, as a pie crust",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Home in Havana",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "Give in",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Venice's \"streets\"",
+    "enumeration": "6"
+   },
+   {
+    "number": 45,
+    "clue": "Director Burton",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Note between D and E",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "\"The ___ of Pooh\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Sixth sense, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "Recess chiseled for a door lock",
+    "enumeration": "7"
+   },
+   {
+    "number": 52,
+    "clue": "Sicily's smoking giant",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Manhunt bulletin, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 55,
+    "clue": "Entry card?",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Gushed (over)",
+    "enumeration": "6"
+   },
+   {
+    "number": 61,
+    "clue": "Revisit, as a cold case",
+    "enumeration": "6"
+   },
+   {
+    "number": 63,
+    "clue": "Sandals and slippers, e.g. ... or what's at the bottom of 5-, 10-, 18- and 29-Down",
+    "enumeration": "8",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 5
+     },
+     {
+      "direction": "Down",
+      "number": 10
+     },
+     {
+      "direction": "Down",
+      "number": 18
+     },
+     {
+      "direction": "Down",
+      "number": 29
+     }
+    ]
+   },
+   {
+    "number": 65,
+    "clue": "Online provocateur",
+    "enumeration": "5"
+   },
+   {
+    "number": 66,
+    "clue": "Distinctive vibe",
+    "enumeration": "4"
+   },
+   {
+    "number": 67,
+    "clue": "Eggs in a lab",
+    "enumeration": "3"
+   },
+   {
+    "number": 68,
+    "clue": "Skewered dish with peanut sauce",
+    "enumeration": "5"
+   },
+   {
+    "number": 69,
+    "clue": "Margarita glass edges, often salted",
+    "enumeration": "4"
+   },
+   {
+    "number": 70,
+    "clue": "Fresh out of the box",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Graffiti signatures",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "43,560 square feet",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Close at hand",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Like gathering storm clouds",
+    "enumeration": "7"
+   },
+   {
+    "number": 5,
+    "clue": "*Swamp snake also called a cottonmouth",
+    "enumeration": "5 8",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 10
+     },
+     {
+      "direction": "Down",
+      "number": 18
+     },
+     {
+      "direction": "Down",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 63
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "clue": "Jazz Age, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Bit of Morse code",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Grooved wheel in a pulley",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "What balloons and lungs hold",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "*Scrooge type",
+    "enumeration": "10",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 5
+     },
+     {
+      "direction": "Down",
+      "number": 18
+     },
+     {
+      "direction": "Down",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 63
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "clue": "Buckwheat porridge",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Flight segment",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Check out, as a job candidate",
+    "enumeration": "3"
+   },
+   {
+    "number": 18,
+    "clue": "*Where to \"mind the gap\"",
+    "enumeration": "5 8",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 5
+     },
+     {
+      "direction": "Down",
+      "number": 10
+     },
+     {
+      "direction": "Down",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 63
+     }
+    ]
+   },
+   {
+    "number": 21,
+    "clue": "Contractor's ballpark figure",
+    "enumeration": "8"
+   },
+   {
+    "number": 24,
+    "clue": "Voices an audiobook",
+    "enumeration": "8"
+   },
+   {
+    "number": 26,
+    "clue": "Clapton who sang \"Layla\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 27,
+    "clue": "Undercover drug agent",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "La ___ Tar Pits",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "*Clamp for a scofflaw's tire",
+    "enumeration": "6 4",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 5
+     },
+     {
+      "direction": "Down",
+      "number": 10
+     },
+     {
+      "direction": "Down",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 63
+     }
+    ]
+   },
+   {
+    "number": 34,
+    "clue": "Next of ___",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "How a fixer-upper may be sold",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "Pack down, as espresso grounds",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Nimble-fingered",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Beethoven's \"Moonlight\" and \"Pathétique\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 47,
+    "clue": "Full of pep",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "Trading centers",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "\"Carmen\" or \"Tosca\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Reaction to a puppy video",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "From a distance",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Light gas?",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "Where icicles hang",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "Stalemate, in chess",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "3D printer filament, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Yes, in Quebec",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "WATERMOCCASIN",
+   "CHEAPSKATE",
+   "TRAINPLATFORM",
+   "DENVERBOOT",
+   "FOOTWEAR"
+  ],
+  "revealer": "FOOTWEAR",
+  "mechanism": "Grid structure: down-only themes",
+  "tier": 2
+ }
+}
