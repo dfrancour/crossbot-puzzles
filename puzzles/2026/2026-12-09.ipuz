@@ -1,0 +1,939 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Cool Customer",
+ "author": "Crossbot",
+ "date": "12/09/2026",
+ "difficulty": "Wednesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   21,
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   "#",
+   "#",
+   23,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   24,
+   0,
+   0,
+   25,
+   26,
+   0,
+   0,
+   0,
+   27,
+   28,
+   0,
+   0,
+   "#"
+  ],
+  [
+   29,
+   30,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   31,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   32,
+   0,
+   0,
+   "#",
+   "#",
+   33,
+   0,
+   34,
+   "#",
+   "#",
+   35,
+   0,
+   36,
+   37,
+   38
+  ],
+  [
+   39,
+   0,
+   0,
+   40,
+   41,
+   0,
+   0,
+   0,
+   42,
+   43,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   45,
+   0,
+   0,
+   "#",
+   "#",
+   46,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   47,
+   0,
+   48,
+   49,
+   "#",
+   50,
+   0,
+   51,
+   52,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   53,
+   54,
+   0,
+   0,
+   0,
+   0,
+   55,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   56,
+   0,
+   0,
+   "#",
+   "#",
+   57,
+   0,
+   0,
+   "#",
+   "#",
+   58,
+   0,
+   0,
+   59,
+   60
+  ],
+  [
+   61,
+   0,
+   0,
+   62,
+   63,
+   0,
+   0,
+   0,
+   64,
+   65,
+   "#",
+   66,
+   0,
+   0,
+   0
+  ],
+  [
+   67,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   68,
+   0,
+   0,
+   0,
+   "#",
+   69,
+   0,
+   0,
+   0
+  ],
+  [
+   70,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   71,
+   0,
+   0,
+   0,
+   "#",
+   72,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "S",
+   "P",
+   "S",
+   "#",
+   "P",
+   "I",
+   "N",
+   "K",
+   "#",
+   "C",
+   "R",
+   "O",
+   "S",
+   "S"
+  ],
+  [
+   "C",
+   "H",
+   "A",
+   "I",
+   "#",
+   "H",
+   "O",
+   "U",
+   "R",
+   "#",
+   "A",
+   "C",
+   "U",
+   "T",
+   "E"
+  ],
+  [
+   "T",
+   "I",
+   "N",
+   "T",
+   "#",
+   "I",
+   "N",
+   "H",
+   "O",
+   "T",
+   "W",
+   "A",
+   "T",
+   "E",
+   "R"
+  ],
+  [
+   "S",
+   "P",
+   "I",
+   "C",
+   "E",
+   "#",
+   "#",
+   "U",
+   "N",
+   "O",
+   "#",
+   "#",
+   "R",
+   "E",
+   "F"
+  ],
+  [
+   "#",
+   "#",
+   "C",
+   "O",
+   "L",
+   "D",
+   "S",
+   "H",
+   "O",
+   "U",
+   "L",
+   "D",
+   "E",
+   "R",
+   "#"
+  ],
+  [
+   "H",
+   "A",
+   "R",
+   "M",
+   "F",
+   "U",
+   "L",
+   "#",
+   "S",
+   "T",
+   "I",
+   "R",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "E",
+   "G",
+   "O",
+   "#",
+   "#",
+   "L",
+   "U",
+   "X",
+   "#",
+   "#",
+   "M",
+   "A",
+   "A",
+   "M",
+   "S"
+  ],
+  [
+   "F",
+   "R",
+   "O",
+   "S",
+   "T",
+   "Y",
+   "R",
+   "E",
+   "C",
+   "E",
+   "P",
+   "T",
+   "I",
+   "O",
+   "N"
+  ],
+  [
+   "T",
+   "A",
+   "M",
+   "E",
+   "R",
+   "#",
+   "#",
+   "D",
+   "A",
+   "L",
+   "#",
+   "#",
+   "R",
+   "N",
+   "A"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "L",
+   "O",
+   "F",
+   "I",
+   "#",
+   "M",
+   "I",
+   "L",
+   "K",
+   "S",
+   "O",
+   "P"
+  ],
+  [
+   "#",
+   "M",
+   "E",
+   "L",
+   "T",
+   "I",
+   "N",
+   "G",
+   "P",
+   "O",
+   "I",
+   "N",
+   "T",
+   "#",
+   "#"
+  ],
+  [
+   "S",
+   "A",
+   "L",
+   "#",
+   "#",
+   "L",
+   "I",
+   "L",
+   "#",
+   "#",
+   "P",
+   "O",
+   "R",
+   "C",
+   "H"
+  ],
+  [
+   "C",
+   "H",
+   "I",
+   "L",
+   "L",
+   "E",
+   "D",
+   "O",
+   "U",
+   "T",
+   "#",
+   "T",
+   "E",
+   "L",
+   "E"
+  ],
+  [
+   "A",
+   "E",
+   "S",
+   "O",
+   "P",
+   "#",
+   "L",
+   "A",
+   "S",
+   "H",
+   "#",
+   "T",
+   "A",
+   "I",
+   "L"
+  ],
+  [
+   "T",
+   "R",
+   "A",
+   "P",
+   "S",
+   "#",
+   "E",
+   "T",
+   "S",
+   "Y",
+   "#",
+   "S",
+   "M",
+   "O",
+   "L"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Snakes of Cleopatra's legend",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Flamingo shade",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Ticked off",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Tea with cardamom and cloves",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "The witching ___",
+    "enumeration": "4"
+   },
+   {
+    "number": 16,
+    "clue": "Like a 45-degree angle",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Car window darkening",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Snowman's predicament?",
+    "enumeration": "2 3 5"
+   },
+   {
+    "number": 20,
+    "clue": "Ginger, for one",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Start of a Spanish count",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Whistle-blower?",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Snowman's snub?",
+    "enumeration": "4 8"
+   },
+   {
+    "number": 29,
+    "clue": "Like secondhand smoke",
+    "enumeration": "7"
+   },
+   {
+    "number": 31,
+    "clue": "Risotto instruction",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "It mediates between id and superego",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Unit of illumination",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Respectful addresses to ladies",
+    "enumeration": "5"
+   },
+   {
+    "number": 39,
+    "clue": "Snowman's welcome?",
+    "enumeration": "6 9"
+   },
+   {
+    "number": 44,
+    "clue": "Circus whip-cracker",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Lentil dish served with naan",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Messenger molecule",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "Like fuzzy \"beats to study to\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "Spineless sort",
+    "enumeration": "7"
+   },
+   {
+    "number": 53,
+    "clue": "Snowman's limit?",
+    "enumeration": "7 5"
+   },
+   {
+    "number": 56,
+    "clue": "Khan who founded Khan Academy",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "___ Nas X",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Where a rocking chair sits",
+    "enumeration": "5"
+   },
+   {
+    "number": 61,
+    "clue": "Snowman's mood?",
+    "enumeration": "7 3"
+   },
+   {
+    "number": 66,
+    "clue": "___prompter",
+    "enumeration": "4"
+   },
+   {
+    "number": 67,
+    "clue": "Fabulist behind \"The Fox and the Grapes\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 68,
+    "clue": "Mascara coats it",
+    "enumeration": "4"
+   },
+   {
+    "number": 69,
+    "clue": "Shadow",
+    "enumeration": "4"
+   },
+   {
+    "number": 70,
+    "clue": "Mice catchers",
+    "enumeration": "5"
+   },
+   {
+    "number": 71,
+    "clue": "Handmade-goods marketplace",
+    "enumeration": "4"
+   },
+   {
+    "number": 72,
+    "clue": "Tiny, adorably, in memes",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "\"Hamlet\" has five",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Root for as a couple, in fan-speak",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Safe space?",
+    "enumeration": "5 4"
+   },
+   {
+    "number": 4,
+    "clue": "\"Abbott Elementary,\" for one",
+    "enumeration": "6"
+   },
+   {
+    "number": 5,
+    "clue": "___ Beta Kappa",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Charged particle",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Playground denial",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Zeus's father, in Greek myth",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Crow's call",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Early color TV maker",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Far out",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Work the wheel",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Medieval field worker",
+    "enumeration": "4"
+   },
+   {
+    "number": 19,
+    "clue": "Talk up",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "North Pole toymaker",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "___ noted",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Run words together",
+    "enumeration": "4"
+   },
+   {
+    "number": 27,
+    "clue": "Like overcooked asparagus",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "\"Darn it!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Weight felt in the hand",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Taj Mahal's city",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Struck (out)",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "Bullet-shaped silver trailer",
+    "enumeration": "9"
+   },
+   {
+    "number": 37,
+    "clue": "Illness spread by kissing",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Piece of cake",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Hawk",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Gait faster than a walk",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "Met Gala theme of 2019",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Pixar's 2025 alien-contact film",
+    "enumeration": "4"
+   },
+   {
+    "number": 48,
+    "clue": "Nail tool",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "Running but going nowhere",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 51,
+    "clue": "Sass",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "___ Berry Farm",
+    "enumeration": "6"
+   },
+   {
+    "number": 53,
+    "clue": "Bill of HBO's \"Real Time\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Lab test for antibodies: Abbr.",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "Rub it in",
+    "enumeration": "5"
+   },
+   {
+    "number": 56,
+    "clue": "Ella Fitzgerald specialty",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "Advertising award",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "Sartre's \"other people\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "Trim, as a tree limb",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Vinyl records, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Enterprise prefix",
+    "enumeration": "3"
+   },
+   {
+    "number": 65,
+    "clue": "\"Hallowed be ___ name\"",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "INHOTWATER",
+   "COLDSHOULDER",
+   "FROSTYRECEPTION",
+   "MELTINGPOINT",
+   "CHILLEDOUT"
+  ],
+  "mechanism": "Reinterpretation: shared clue frame",
+  "tier": 2
+ }
+}
