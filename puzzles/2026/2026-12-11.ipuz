@@ -1,0 +1,919 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Hold the Y",
+ "author": "Crossbot",
+ "date": "12/11/2026",
+ "difficulty": "Friday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   "#",
+   7,
+   8,
+   9,
+   "#",
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   "#",
+   21,
+   22,
+   0,
+   0,
+   0,
+   23,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   24,
+   25,
+   0,
+   0,
+   "#",
+   26,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   27,
+   28,
+   29,
+   0,
+   0,
+   0,
+   0,
+   30,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   31,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   32,
+   0,
+   0,
+   0,
+   0,
+   33,
+   34,
+   "#"
+  ],
+  [
+   35,
+   0,
+   0,
+   "#",
+   "#",
+   36,
+   37,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   38,
+   0,
+   39
+  ],
+  [
+   "#",
+   40,
+   0,
+   41,
+   42,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   43,
+   44,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   45,
+   0,
+   0,
+   0,
+   0,
+   46,
+   47,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   48,
+   49,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   50,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   52,
+   0,
+   0,
+   "#",
+   53,
+   54,
+   55,
+   56
+  ],
+  [
+   57,
+   0,
+   0,
+   0,
+   "#",
+   58,
+   0,
+   0,
+   "#",
+   59,
+   60,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   61,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   64,
+   0,
+   0,
+   0,
+   "#",
+   65,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "L",
+   "A",
+   "N",
+   "I",
+   "S",
+   "#",
+   "P",
+   "T",
+   "S",
+   "#",
+   "B",
+   "R",
+   "O",
+   "W"
+  ],
+  [
+   "R",
+   "E",
+   "S",
+   "O",
+   "L",
+   "E",
+   "#",
+   "O",
+   "R",
+   "E",
+   "#",
+   "R",
+   "U",
+   "M",
+   "I"
+  ],
+  [
+   "E",
+   "A",
+   "S",
+   "T",
+   "L",
+   "A",
+   "#",
+   "M",
+   "A",
+   "D",
+   "#",
+   "O",
+   "N",
+   "E",
+   "S"
+  ],
+  [
+   "A",
+   "N",
+   "T",
+   "I",
+   "#",
+   "C",
+   "O",
+   "P",
+   "M",
+   "A",
+   "C",
+   "H",
+   "I",
+   "N",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "N",
+   "O",
+   "O",
+   "N",
+   "#",
+   "S",
+   "T",
+   "O",
+   "U",
+   "T",
+   "S",
+   "#"
+  ],
+  [
+   "L",
+   "A",
+   "D",
+   "I",
+   "N",
+   "W",
+   "A",
+   "I",
+   "T",
+   "I",
+   "N",
+   "G",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "B",
+   "U",
+   "T",
+   "S",
+   "#",
+   "#",
+   "M",
+   "O",
+   "V",
+   "E",
+   "S",
+   "I",
+   "N",
+   "#"
+  ],
+  [
+   "W",
+   "E",
+   "D",
+   "#",
+   "#",
+   "L",
+   "O",
+   "U",
+   "P",
+   "E",
+   "#",
+   "#",
+   "B",
+   "O",
+   "Y"
+  ],
+  [
+   "#",
+   "L",
+   "E",
+   "A",
+   "D",
+   "I",
+   "N",
+   "S",
+   "#",
+   "#",
+   "S",
+   "N",
+   "A",
+   "R",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "T",
+   "R",
+   "E",
+   "A",
+   "T",
+   "O",
+   "F",
+   "P",
+   "A",
+   "R",
+   "I",
+   "S"
+  ],
+  [
+   "#",
+   "L",
+   "O",
+   "S",
+   "E",
+   "I",
+   "T",
+   "#",
+   "L",
+   "E",
+   "A",
+   "K",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "P",
+   "A",
+   "R",
+   "T",
+   "A",
+   "N",
+   "I",
+   "M",
+   "A",
+   "L",
+   "#",
+   "E",
+   "E",
+   "L",
+   "S"
+  ],
+  [
+   "R",
+   "I",
+   "N",
+   "A",
+   "#",
+   "B",
+   "M",
+   "I",
+   "#",
+   "L",
+   "O",
+   "D",
+   "G",
+   "E",
+   "S"
+  ],
+  [
+   "O",
+   "K",
+   "O",
+   "K",
+   "#",
+   "E",
+   "E",
+   "K",
+   "#",
+   "O",
+   "O",
+   "L",
+   "O",
+   "N",
+   "G"
+  ],
+  [
+   "S",
+   "A",
+   "T",
+   "E",
+   "#",
+   "D",
+   "R",
+   "E",
+   "#",
+   "W",
+   "H",
+   "Y",
+   "N",
+   "O",
+   "T"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "\"Jagged Little Pill\" singer",
+    "enumeration": "6"
+   },
+   {
+    "number": 7,
+    "clue": "Box score column: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "It may be knitted",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Put new bottoms on, as boots",
+    "enumeration": "6"
+   },
+   {
+    "number": 15,
+    "clue": "Vein contents",
+    "enumeration": "3"
+   },
+   {
+    "number": 16,
+    "clue": "Persian poet of the 1200s",
+    "enumeration": "4"
+   },
+   {
+    "number": 17,
+    "clue": "Cheech Marin's \"Born in ___\"",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 18,
+    "clue": "Steamed",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Bills in a tip jar",
+    "enumeration": "4"
+   },
+   {
+    "number": 20,
+    "clue": "Dead set against",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Robot on the beat?",
+    "enumeration": "10"
+   },
+   {
+    "number": 24,
+    "clue": "Peak hour?",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Guinness and Murphy's",
+    "enumeration": "6"
+   },
+   {
+    "number": 27,
+    "clue": "Young groom at the altar?",
+    "enumeration": "12"
+   },
+   {
+    "number": 31,
+    "clue": "Borders on",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Unpacks at a new address",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 35,
+    "clue": "Hump day: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "Watchmaker's glass",
+    "enumeration": "5"
+   },
+   {
+    "number": 38,
+    "clue": "Peter Pan, eternally",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Anchors' intros",
+    "enumeration": "4-3"
+   },
+   {
+    "number": 43,
+    "clue": "Piece of a trap set",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Macaron, perhaps?",
+    "enumeration": "12"
+   },
+   {
+    "number": 48,
+    "clue": "Snap",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 50,
+    "clue": "Source of a scoop, maybe",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "Mermaid or centaur?",
+    "enumeration": "4 6"
+   },
+   {
+    "number": 53,
+    "clue": "Morays and congers",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Sawayama of \"John Wick: Chapter 4\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Stat from height and weight",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Files",
+    "enumeration": "6"
+   },
+   {
+    "number": 61,
+    "clue": "\"Fine, you win\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "Cartoon shriek",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Tea between green and black",
+    "enumeration": "6"
+   },
+   {
+    "number": 64,
+    "clue": "Stuff",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Dr. ___, a 2022 Super Bowl halftime headliner",
+    "enumeration": "3"
+   },
+   {
+    "number": 66,
+    "clue": "\"I'm game!\" ... or, heard another way, the rule for this puzzle's longest answers",
+    "enumeration": "3 3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Square footage",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "List",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Exec's right hand: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Missing from the cast",
+    "enumeration": "3 2 2"
+   },
+   {
+    "number": 5,
+    "clue": "Home with the flu",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Manatee, informally",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 7,
+    "clue": "Coronation display",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Melbourne commuter's waiting spot",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 9,
+    "clue": "It might put you out",
+    "enumeration": "8"
+   },
+   {
+    "number": 10,
+    "clue": "Backslapping greetings",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 11,
+    "clue": "Be the boss",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Broken mirrors, to some",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Like owls, in fables",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "\"I'm ___ roll!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Pine product",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Add-___ at checkout",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Bar study",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Genesis victim",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "City slicker at a ranch",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "\"I really should\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "Construction beam with flanges",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Maki wrapper",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Stay under the covers",
+    "enumeration": "3 2 3"
+   },
+   {
+    "number": 37,
+    "clue": "Like many porch lights and sprinklers",
+    "enumeration": "2 1 5"
+   },
+   {
+    "number": 39,
+    "clue": "Nod's meaning",
+    "enumeration": "3"
+   },
+   {
+    "number": 41,
+    "clue": "On the line",
+    "enumeration": "2 5"
+   },
+   {
+    "number": 42,
+    "clue": "De Matteo of \"The Sopranos\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Mud bath site",
+    "enumeration": "3"
+   },
+   {
+    "number": 44,
+    "clue": "In a barefaced way",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Rio greeting",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "MacArthur grantee",
+    "enumeration": "6"
+   },
+   {
+    "number": 48,
+    "clue": "First dog in orbit",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "\"Ready ___, here I come!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Ones who play for pay",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Letter after Lima",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Spengler of \"Ghostbusters\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Late-night host before Fallon",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Marine NCO: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "\"Fancy!\"",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "COPMACHINE",
+   "LADINWAITING",
+   "TREATOFPARIS",
+   "PARTANIMAL"
+  ],
+  "revealer": "WHYNOT",
+  "mechanism": "Wacky changes: drop one",
+  "tier": 3
+ }
+}
