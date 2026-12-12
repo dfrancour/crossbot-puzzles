@@ -1,0 +1,909 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Boxed Out",
+ "author": "Crossbot",
+ "date": "12/12/2026",
+ "difficulty": "Saturday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "#",
+   "#",
+   6,
+   7,
+   8,
+   9,
+   "#",
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   0,
+   15,
+   0,
+   0,
+   0
+  ],
+  [
+   16,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   18,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   21,
+   0,
+   0,
+   0,
+   22,
+   23,
+   24
+  ],
+  [
+   "#",
+   25,
+   0,
+   0,
+   "#",
+   26,
+   0,
+   27,
+   0,
+   "#",
+   "#",
+   28,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   29,
+   30,
+   0,
+   "#",
+   31,
+   0,
+   32,
+   33,
+   "#",
+   34,
+   0,
+   0
+  ],
+  [
+   "#",
+   35,
+   36,
+   0,
+   0,
+   0,
+   37,
+   0,
+   0,
+   0,
+   0,
+   38,
+   0,
+   0,
+   "#"
+  ],
+  [
+   39,
+   0,
+   0,
+   "#",
+   40,
+   0,
+   0,
+   0,
+   "#",
+   41,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   42,
+   0,
+   0,
+   43,
+   "#",
+   "#",
+   44,
+   0,
+   45,
+   0,
+   "#",
+   46,
+   47,
+   48,
+   "#"
+  ],
+  [
+   49,
+   0,
+   0,
+   0,
+   50,
+   51,
+   0,
+   "#",
+   52,
+   0,
+   53,
+   0,
+   0,
+   0,
+   54
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   55,
+   0,
+   0,
+   0,
+   56,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   57,
+   58,
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   61,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "S",
+   "S",
+   "A",
+   "M",
+   "#",
+   "#",
+   "R",
+   "A",
+   "J",
+   "A",
+   "#",
+   "H",
+   "E",
+   "Y"
+  ],
+  [
+   "B",
+   "E",
+   "L",
+   "L",
+   "A",
+   "#",
+   "C",
+   "A",
+   "R",
+   "D",
+   "B",
+   "O",
+   "A",
+   "R",
+   "D"
+  ],
+  [
+   "B",
+   "A",
+   "I",
+   "L",
+   "S",
+   "#",
+   "H",
+   "I",
+   "M",
+   "A",
+   "L",
+   "A",
+   "Y",
+   "A",
+   "S"
+  ],
+  [
+   "O",
+   "F",
+   "C",
+   "H",
+   "O",
+   "C",
+   "O",
+   "L",
+   "A",
+   "T",
+   "E",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "T",
+   "A",
+   "K",
+   "E",
+   "N",
+   "U",
+   "P",
+   "#",
+   "M",
+   "E",
+   "R",
+   "I",
+   "T",
+   "E",
+   "D"
+  ],
+  [
+   "#",
+   "N",
+   "S",
+   "A",
+   "#",
+   "E",
+   "S",
+   "M",
+   "E",
+   "#",
+   "#",
+   "S",
+   "O",
+   "A",
+   "R"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "R",
+   "P",
+   "S",
+   "#",
+   "E",
+   "N",
+   "T",
+   "S",
+   "#",
+   "G",
+   "U",
+   "Y"
+  ],
+  [
+   "#",
+   "O",
+   "U",
+   "T",
+   "S",
+   "I",
+   "D",
+   "E",
+   "T",
+   "H",
+   "E",
+   "B",
+   "O",
+   "X",
+   "#"
+  ],
+  [
+   "T",
+   "B",
+   "T",
+   "#",
+   "I",
+   "N",
+   "E",
+   "S",
+   "#",
+   "R",
+   "O",
+   "E",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "E",
+   "V",
+   "E",
+   "S",
+   "#",
+   "#",
+   "P",
+   "E",
+   "S",
+   "O",
+   "#",
+   "N",
+   "A",
+   "P",
+   "#"
+  ],
+  [
+   "D",
+   "I",
+   "S",
+   "P",
+   "O",
+   "S",
+   "E",
+   "#",
+   "T",
+   "W",
+   "I",
+   "D",
+   "D",
+   "L",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "O",
+   "P",
+   "E",
+   "N",
+   "P",
+   "A",
+   "N",
+   "D",
+   "O",
+   "R",
+   "A",
+   "S"
+  ],
+  [
+   "M",
+   "I",
+   "N",
+   "O",
+   "R",
+   "E",
+   "D",
+   "I",
+   "N",
+   "#",
+   "E",
+   "V",
+   "A",
+   "N",
+   "S"
+  ],
+  [
+   "O",
+   "F",
+   "C",
+   "R",
+   "A",
+   "Y",
+   "O",
+   "N",
+   "S",
+   "#",
+   "S",
+   "E",
+   "T",
+   "T",
+   "E"
+  ],
+  [
+   "I",
+   "S",
+   "O",
+   "#",
+   "H",
+   "A",
+   "N",
+   "G",
+   "#",
+   "#",
+   "T",
+   "R",
+   "E",
+   "S",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Malty black tea",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Prince of old India",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "\"You there!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "Ramsey of \"The Last of Us\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "It gets broken down after the move",
+    "enumeration": "9"
+   },
+   {
+    "number": 16,
+    "clue": "Empties a leaky dinghy",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Range topped by Everest",
+    "enumeration": "9"
+   },
+   {
+    "number": 18,
+    "clue": "Life was like one, per Forrest Gump's mama",
+    "enumeration": "12"
+   },
+   {
+    "number": 20,
+    "clue": "Like a hem or a hobby",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 21,
+    "clue": "Had coming",
+    "enumeration": "7"
+   },
+   {
+    "number": 25,
+    "clue": "\"Puzzle Palace\" org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "Mrs. Cullen in \"Twilight\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Climb steeply",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Best-of-three hand game, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Tolkien's tree herders",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Tent line",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Creatively, or where four answers' missing words can be found",
+    "enumeration": "7 3 3"
+   },
+   {
+    "number": 39,
+    "clue": "Thursday throwback tag, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Isabel Allende's \"___ of My Soul\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Tobiko, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 42,
+    "clue": "December 24 and 31",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Change in Mexico?",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "Pile on velvet",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "\"Man proposes, God ___\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 52,
+    "clue": "Twirl idly, as thumbs",
+    "enumeration": "7"
+   },
+   {
+    "number": 55,
+    "clue": "Let loose a world of trouble",
+    "enumeration": "12"
+   },
+   {
+    "number": 57,
+    "clue": "Had as a second field",
+    "enumeration": "7 2"
+   },
+   {
+    "number": 60,
+    "clue": "Captain America portrayer Chris",
+    "enumeration": "5"
+   },
+   {
+    "number": 61,
+    "clue": "Pack of 64 with a built-in sharpener",
+    "enumeration": "9"
+   },
+   {
+    "number": 62,
+    "clue": "Number of Rome's hills, to a Roman",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Film speed standard",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Put up, as a painting",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Lock",
+    "enumeration": "5"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Brother's keeper?",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Lacy reef coral",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 3,
+    "clue": "Treadless racing tires",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Kind through and through",
+    "enumeration": "3 5"
+   },
+   {
+    "number": 5,
+    "clue": "Jar with a two-piece lid",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Banister",
+    "enumeration": "4"
+   },
+   {
+    "number": 7,
+    "clue": "Weapons and ammunition",
+    "enumeration": "8"
+   },
+   {
+    "number": 8,
+    "clue": "Online matchmaker for Jewish singles",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Handier",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Bales in a loft",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Ace's low number, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 12,
+    "clue": "Football gains: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Karate blows, or a guitarist's skill",
+    "enumeration": "5"
+   },
+   {
+    "number": 15,
+    "clue": "Britpop band that reunited in 2025",
+    "enumeration": "5"
+   },
+   {
+    "number": 19,
+    "clue": "Signals to start playing",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 22,
+    "clue": "Benin's western neighbor",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Perrier and Evian, in France",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Like a martini with barely any vermouth",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Ed of Reagan's cabinet",
+    "enumeration": "5"
+   },
+   {
+    "number": 30,
+    "clue": "Trident-shaped Greek letter",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Like pots and punches",
+    "enumeration": "6"
+   },
+   {
+    "number": 33,
+    "clue": "It aims for Google's first page: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "\"Duh,\" in slang",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Utah athletes",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "Count on",
+    "enumeration": "6 2"
+   },
+   {
+    "number": 38,
+    "clue": "Touch one's toes, say",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 39,
+    "clue": "Coach Lasso",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "Track left by a deer",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Devotees, after an Eminem song",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "Spot price?",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 48,
+    "clue": "Moles, e.g.",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "Book club founder of 1996",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "\"Catch you later!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "That is, in Latin",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Slalom curves",
+    "enumeration": "5"
+   },
+   {
+    "number": 56,
+    "clue": "Sonar blip",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Miss Piggy's pronoun",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Hypotheticals",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Sgt., e.g.",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "CARDBOARDBOX",
+   "BOXOFCHOCOLATES",
+   "OPENPANDORASBOX",
+   "BOXOFCRAYONS"
+  ],
+  "revealer": "OUTSIDETHEBOX",
+  "mechanism": "Grid structure: letters off the grid",
+  "tier": 4
+ }
+}
