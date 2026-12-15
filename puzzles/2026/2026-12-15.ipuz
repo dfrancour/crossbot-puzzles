@@ -1,0 +1,999 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Sweet Kickoffs",
+ "author": "Crossbot",
+ "date": "12/15/2026",
+ "difficulty": "Tuesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   "#",
+   "#",
+   8,
+   9,
+   10,
+   11,
+   "#"
+  ],
+  [
+   12,
+   0,
+   0,
+   0,
+   "#",
+   13,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   15,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   18
+  ],
+  [
+   19,
+   0,
+   0,
+   0,
+   20,
+   "#",
+   "#",
+   21,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   22,
+   0,
+   0,
+   0,
+   0,
+   23,
+   24,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   25,
+   0,
+   0
+  ],
+  [
+   26,
+   0,
+   0,
+   "#",
+   27,
+   0,
+   0,
+   "#",
+   28,
+   0,
+   0,
+   29,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   30,
+   0,
+   0,
+   0,
+   31,
+   "#",
+   "#",
+   "#",
+   32,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   33,
+   0,
+   0,
+   0,
+   0,
+   0,
+   34,
+   35,
+   36,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   37,
+   38,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   39,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   41,
+   42,
+   43,
+   "#",
+   44,
+   0,
+   0,
+   "#",
+   45,
+   46,
+   47
+  ],
+  [
+   48,
+   0,
+   0,
+   "#",
+   49,
+   0,
+   0,
+   50,
+   0,
+   0,
+   0,
+   51,
+   0,
+   0,
+   0
+  ],
+  [
+   52,
+   0,
+   0,
+   53,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   54,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   55,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   56,
+   57,
+   "#",
+   58,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   59,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0,
+   "#",
+   61,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   62,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "R",
+   "C",
+   "S",
+   "#",
+   "A",
+   "H",
+   "I",
+   "#",
+   "#",
+   "R",
+   "I",
+   "F",
+   "T",
+   "#"
+  ],
+  [
+   "S",
+   "A",
+   "L",
+   "E",
+   "#",
+   "M",
+   "U",
+   "D",
+   "#",
+   "C",
+   "A",
+   "C",
+   "A",
+   "O",
+   "#"
+  ],
+  [
+   "S",
+   "N",
+   "A",
+   "P",
+   "#",
+   "P",
+   "E",
+   "A",
+   "C",
+   "H",
+   "M",
+   "E",
+   "L",
+   "B",
+   "A"
+  ],
+  [
+   "I",
+   "O",
+   "N",
+   "I",
+   "C",
+   "#",
+   "#",
+   "H",
+   "O",
+   "R",
+   "S",
+   "E",
+   "C",
+   "A",
+   "R"
+  ],
+  [
+   "S",
+   "U",
+   "G",
+   "A",
+   "R",
+   "C",
+   "O",
+   "O",
+   "K",
+   "I",
+   "E",
+   "#",
+   "O",
+   "C",
+   "D"
+  ],
+  [
+   "I",
+   "T",
+   "S",
+   "#",
+   "O",
+   "A",
+   "K",
+   "#",
+   "E",
+   "S",
+   "S",
+   "E",
+   "N",
+   "C",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "B",
+   "A",
+   "S",
+   "S",
+   "O",
+   "#",
+   "#",
+   "#",
+   "T",
+   "R",
+   "O",
+   "N"
+  ],
+  [
+   "#",
+   "#",
+   "C",
+   "O",
+   "T",
+   "T",
+   "O",
+   "N",
+   "C",
+   "A",
+   "N",
+   "D",
+   "Y",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "C",
+   "L",
+   "S",
+   "#",
+   "#",
+   "#",
+   "T",
+   "R",
+   "O",
+   "I",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "C",
+   "O",
+   "A",
+   "C",
+   "H",
+   "E",
+   "D",
+   "#",
+   "A",
+   "N",
+   "N",
+   "#",
+   "C",
+   "O",
+   "M"
+  ],
+  [
+   "E",
+   "M",
+   "S",
+   "#",
+   "O",
+   "R",
+   "A",
+   "N",
+   "G",
+   "E",
+   "J",
+   "U",
+   "I",
+   "C",
+   "E"
+  ],
+  [
+   "R",
+   "E",
+   "S",
+   "O",
+   "U",
+   "R",
+   "C",
+   "E",
+   "#",
+   "#",
+   "A",
+   "N",
+   "N",
+   "U",
+   "L"
+  ],
+  [
+   "B",
+   "O",
+   "W",
+   "L",
+   "S",
+   "E",
+   "A",
+   "S",
+   "O",
+   "N",
+   "#",
+   "C",
+   "E",
+   "L",
+   "L"
+  ],
+  [
+   "#",
+   "F",
+   "A",
+   "D",
+   "E",
+   "D",
+   "#",
+   "T",
+   "B",
+   "A",
+   "#",
+   "L",
+   "M",
+   "A",
+   "O"
+  ],
+  [
+   "#",
+   "F",
+   "R",
+   "E",
+   "D",
+   "#",
+   "#",
+   "S",
+   "I",
+   "P",
+   "#",
+   "E",
+   "A",
+   "R",
+   "N"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Paths of free throws",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Seared fish served rare",
+    "enumeration": "3"
+   },
+   {
+    "number": 8,
+    "clue": "Africa's Great ___ Valley",
+    "enumeration": "4"
+   },
+   {
+    "number": 12,
+    "clue": "Realtor's goal",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Spa bath filling",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Tropical tree with football-shaped pods",
+    "enumeration": "5"
+   },
+   {
+    "number": 15,
+    "clue": "Onesie fastener",
+    "enumeration": "4"
+   },
+   {
+    "number": 16,
+    "clue": "Dessert that Escoffier named for a soprano",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 19,
+    "clue": "Like scroll-topped columns",
+    "enumeration": "5"
+   },
+   {
+    "number": 21,
+    "clue": "Trolley's predecessor",
+    "enumeration": "8"
+   },
+   {
+    "number": 22,
+    "clue": "Holiday treat cut into stars and trees",
+    "enumeration": "5 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 25,
+    "clue": "TV detective Monk's diagnosis: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "Possessive often misspelled with an apostrophe",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Acorn producer",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Heart of the matter",
+    "enumeration": "7"
+   },
+   {
+    "number": 30,
+    "clue": "Opera's low voice",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Sci-fi film with the 2025 sequel \"Ares\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 33,
+    "clue": "Carnival fluff on a paper cone",
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 37,
+    "clue": "Oft-torn knee parts: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "French number in a Dumas title",
+    "enumeration": "5"
+   },
+   {
+    "number": 40,
+    "clue": "Did Ted Lasso's job",
+    "enumeration": "7"
+   },
+   {
+    "number": 44,
+    "clue": "___ Arbor, Michigan",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "Dot follower",
+    "enumeration": "3"
+   },
+   {
+    "number": 48,
+    "clue": "Ambulance crew's letters",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "It turns champagne into a mimosa",
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     }
+    ]
+   },
+   {
+    "number": 52,
+    "clue": "Timber or natural gas",
+    "enumeration": "8"
+   },
+   {
+    "number": 54,
+    "clue": "Cancel, as a marriage",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "College football's winter stretch, whose games include the first words of 16-, 22-, 33- and 49-Across",
+    "enumeration": "4 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 58,
+    "clue": "Honeycomb unit",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "Lost color in the wash",
+    "enumeration": "5"
+   },
+   {
+    "number": 60,
+    "clue": "Lineup placeholder: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Texter's \"That's hilarious!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "Wilma Flintstone's husband",
+    "enumeration": "4"
+   },
+   {
+    "number": 63,
+    "clue": "Bit of hot tea",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Get, as a merit badge",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Hometown of St. Francis",
+    "enumeration": "6"
+   },
+   {
+    "number": 2,
+    "clue": "Expired, as a parking meter",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 3,
+    "clue": "Blacksmith shop sounds",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Tint of early photographs",
+    "enumeration": "5"
+   },
+   {
+    "number": 5,
+    "clue": "Electric guitarist's need",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Cerulean or crimson",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "\"Famous Potatoes\" state",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Name of 11 pharaohs",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Slush brand with a polar bear mascot",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "Sport with hooded hunters",
+    "enumeration": "8"
+   },
+   {
+    "number": 11,
+    "clue": "Colonial Virginia's cash crop",
+    "enumeration": "7"
+   },
+   {
+    "number": 14,
+    "clue": "Evans, Hemsworth or Pratt",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Soda first sold at an Atlanta pharmacy",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Forest in \"As You Like It\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 20,
+    "clue": "Native of Split or Dubrovnik",
+    "enumeration": "5"
+   },
+   {
+    "number": 23,
+    "clue": "Break cover?",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "\"Right, here's the thing ...\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Airport gate guesses: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Long-necked pear",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Toronto's prov.",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Rich-versus-poor conflict",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 34,
+    "clue": "Rugged rock face",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Top-notch",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Stealthy warrior",
+    "enumeration": "5"
+   },
+   {
+    "number": 37,
+    "clue": "Biting, as wit",
+    "enumeration": "5"
+   },
+   {
+    "number": 38,
+    "clue": "Fall from a shirt, as a button",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 41,
+    "clue": "Put a roof over",
+    "enumeration": "6"
+   },
+   {
+    "number": 42,
+    "clue": "Booted a grounder, say",
+    "enumeration": "5"
+   },
+   {
+    "number": 43,
+    "clue": "Dreamers' program begun in 2012: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 45,
+    "clue": "Place to see the big picture?",
+    "enumeration": "6"
+   },
+   {
+    "number": 46,
+    "clue": "Like the microscope lens you look through",
+    "enumeration": "6"
+   },
+   {
+    "number": 47,
+    "clue": "Name after Carnegie on a Pittsburgh campus",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "They may be out on a limb",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Cry from someone who's pinned",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "\"Ye ___ Shoppe\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Kimono sash",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "Twenty minutes on the couch, say",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "PEACHMELBA",
+   "SUGARCOOKIE",
+   "COTTONCANDY",
+   "ORANGEJUICE"
+  ],
+  "revealer": "BOWLSEASON",
+  "mechanism": "Words in a position: category member at the start or end",
+  "tier": 1
+ }
+}
