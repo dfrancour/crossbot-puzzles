@@ -564,7 +564,25 @@
    {
     "number": 15,
     "clue": "Keels",
-    "enumeration": "11"
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
    },
    {
     "number": 17,
@@ -594,7 +612,25 @@
    {
     "number": 24,
     "clue": "Pots",
-    "enumeration": "5 2 3"
+    "enumeration": "5 2 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
    },
    {
     "number": 26,
@@ -624,7 +660,25 @@
    {
     "number": 34,
     "clue": "Desserts",
-    "enumeration": "5 8"
+    "enumeration": "5 8",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
    },
    {
     "number": 38,
@@ -654,7 +708,25 @@
    {
     "number": 46,
     "clue": "Edit",
-    "enumeration": "3 3 4"
+    "enumeration": "3 3 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
    },
    {
     "number": 50,
@@ -684,7 +756,25 @@
    {
     "number": 56,
     "clue": "Reversed, as four hints here should be read",
-    "enumeration": "4 2 5"
+    "enumeration": "4 2 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     }
+    ]
    },
    {
     "number": 59,

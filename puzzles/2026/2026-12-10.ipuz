@@ -821,12 +821,48 @@
    {
     "number": 3,
     "clue": "Long-distance cyclist's complaint",
-    "enumeration": "6 4"
+    "enumeration": "6 4",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 4
+     },
+     {
+      "direction": "Down",
+      "number": 8
+     },
+     {
+      "direction": "Down",
+      "number": 28
+     },
+     {
+      "direction": "Down",
+      "number": 20
+     }
+    ]
    },
    {
     "number": 4,
     "clue": "Grilling gone way too far?",
-    "enumeration": "5-6 4"
+    "enumeration": "5-6 4",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 3
+     },
+     {
+      "direction": "Down",
+      "number": 8
+     },
+     {
+      "direction": "Down",
+      "number": 28
+     },
+     {
+      "direction": "Down",
+      "number": 20
+     }
+    ]
    },
    {
     "number": 5,
@@ -846,7 +882,25 @@
    {
     "number": 8,
     "clue": "City below Pikes Peak",
-    "enumeration": "8 7"
+    "enumeration": "8 7",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 3
+     },
+     {
+      "direction": "Down",
+      "number": 4
+     },
+     {
+      "direction": "Down",
+      "number": 28
+     },
+     {
+      "direction": "Down",
+      "number": 20
+     }
+    ]
    },
    {
     "number": 9,
@@ -881,7 +935,25 @@
    {
     "number": 20,
     "clue": "Toast, or a tip for reading the circled letters",
-    "enumeration": "7 2"
+    "enumeration": "7 2",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 3
+     },
+     {
+      "direction": "Down",
+      "number": 4
+     },
+     {
+      "direction": "Down",
+      "number": 8
+     },
+     {
+      "direction": "Down",
+      "number": 28
+     }
+    ]
    },
    {
     "number": 24,
@@ -901,7 +973,25 @@
    {
     "number": 28,
     "clue": "What a bouncer unhooks for VIPs",
-    "enumeration": "6 4"
+    "enumeration": "6 4",
+    "references": [
+     {
+      "direction": "Down",
+      "number": 3
+     },
+     {
+      "direction": "Down",
+      "number": 4
+     },
+     {
+      "direction": "Down",
+      "number": 8
+     },
+     {
+      "direction": "Down",
+      "number": 20
+     }
+    ]
    },
    {
     "number": 29,

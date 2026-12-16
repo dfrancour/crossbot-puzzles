@@ -569,7 +569,21 @@
    {
     "number": 18,
     "clue": "Moriarty, to Holmes",
-    "enumeration": "6 5"
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
    },
    {
     "number": 20,
@@ -589,7 +603,21 @@
    {
     "number": 24,
     "clue": "Frost poem \"After ___\"",
-    "enumeration": "5 7"
+    "enumeration": "5 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
    },
    {
     "number": 29,
@@ -634,7 +662,21 @@
    {
     "number": 44,
     "clue": "Stones song with a marimba hook",
-    "enumeration": "5 2 5"
+    "enumeration": "5 2 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
    },
    {
     "number": 46,
@@ -654,7 +696,21 @@
    {
     "number": 51,
     "clue": "Behind-the-scenes account",
-    "enumeration": "6 5"
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     }
+    ]
    },
    {
     "number": 56,

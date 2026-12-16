@@ -584,7 +584,25 @@
    {
     "number": 21,
     "clue": "Robot on the beat?",
-    "enumeration": "10"
+    "enumeration": "10",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 66
+     }
+    ]
    },
    {
     "number": 24,
@@ -599,7 +617,25 @@
    {
     "number": 27,
     "clue": "Young groom at the altar?",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 66
+     }
+    ]
    },
    {
     "number": 31,
@@ -639,7 +675,25 @@
    {
     "number": 45,
     "clue": "Macaron, perhaps?",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 66
+     }
+    ]
    },
    {
     "number": 48,
@@ -654,7 +708,25 @@
    {
     "number": 51,
     "clue": "Mermaid or centaur?",
-    "enumeration": "4 6"
+    "enumeration": "4 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 66
+     }
+    ]
    },
    {
     "number": 53,
@@ -704,7 +776,25 @@
    {
     "number": 66,
     "clue": "\"I'm game!\" ... or, heard another way, the rule for this puzzle's longest answers",
-    "enumeration": "3 3"
+    "enumeration": "3 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
    }
   ],
   "Down": [

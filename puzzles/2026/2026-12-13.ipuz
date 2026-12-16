@@ -1030,7 +1030,33 @@
    {
     "number": 23,
     "clue": "Blizzard of sprinkles?",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 25,
@@ -1060,7 +1086,33 @@
    {
     "number": 30,
     "clue": "Movements beneath a Nebraska river?",
-    "enumeration": "15"
+    "enumeration": "15",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 33,
@@ -1105,7 +1157,33 @@
    {
     "number": 48,
     "clue": "Rotten news for a borscht maker?",
-    "enumeration": "14"
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 52,
@@ -1145,7 +1223,33 @@
    {
     "number": 62,
     "clue": "Tights and toe shoes?",
-    "enumeration": "19"
+    "enumeration": "19",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 68,
@@ -1185,7 +1289,33 @@
    {
     "number": 79,
     "clue": "Advice for avoiding bitter tea?",
-    "enumeration": "14"
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 83,
@@ -1230,7 +1360,33 @@
    {
     "number": 94,
     "clue": "Film session during a blackout?",
-    "enumeration": "15"
+    "enumeration": "15",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 108
+     }
+    ]
    },
    {
     "number": 99,
@@ -1260,7 +1416,33 @@
    {
     "number": 108,
     "clue": "Pigeonholing ... or, as two words, a hint to the extra letters in six long answers, from top to bottom",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 62
+     },
+     {
+      "direction": "Across",
+      "number": 79
+     },
+     {
+      "direction": "Across",
+      "number": 94
+     }
+    ]
    },
    {
     "number": 110,

@@ -554,7 +554,25 @@
    {
     "number": 14,
     "clue": "It gets broken down after the move",
-    "enumeration": "9"
+    "enumeration": "9",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     }
+    ]
    },
    {
     "number": 16,
@@ -569,7 +587,25 @@
    {
     "number": 18,
     "clue": "Life was like one, per Forrest Gump's mama",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     }
+    ]
    },
    {
     "number": 20,
@@ -614,7 +650,25 @@
    {
     "number": 35,
     "clue": "Creatively, or where four answers' missing words can be found",
-    "enumeration": "7 3 3"
+    "enumeration": "7 3 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     }
+    ]
    },
    {
     "number": 39,
@@ -659,7 +713,25 @@
    {
     "number": 55,
     "clue": "Let loose a world of trouble",
-    "enumeration": "12"
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     }
+    ]
    },
    {
     "number": 57,
@@ -674,7 +746,25 @@
    {
     "number": 61,
     "clue": "Pack of 64 with a built-in sharpener",
-    "enumeration": "9"
+    "enumeration": "9",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     }
+    ]
    },
    {
     "number": 62,

@@ -569,7 +569,25 @@
    {
     "number": 18,
     "clue": "Snowman's predicament?",
-    "enumeration": "2 3 5"
+    "enumeration": "2 3 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     }
+    ]
    },
    {
     "number": 20,
@@ -589,7 +607,25 @@
    {
     "number": 24,
     "clue": "Snowman's snub?",
-    "enumeration": "4 8"
+    "enumeration": "4 8",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     }
+    ]
    },
    {
     "number": 29,
@@ -619,7 +655,25 @@
    {
     "number": 39,
     "clue": "Snowman's welcome?",
-    "enumeration": "6 9"
+    "enumeration": "6 9",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     }
+    ]
    },
    {
     "number": 44,
@@ -649,7 +703,25 @@
    {
     "number": 53,
     "clue": "Snowman's limit?",
-    "enumeration": "7 5"
+    "enumeration": "7 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 61
+     }
+    ]
    },
    {
     "number": 56,
@@ -669,7 +741,25 @@
    {
     "number": 61,
     "clue": "Snowman's mood?",
-    "enumeration": "7 3"
+    "enumeration": "7 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     }
+    ]
    },
    {
     "number": 66,
