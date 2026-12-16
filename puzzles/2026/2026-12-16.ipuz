@@ -1,0 +1,999 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "A Word of Advice",
+ "author": "Crossbot",
+ "date": "12/16/2026",
+ "difficulty": "Wednesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  [
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   21,
+   22,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   23,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   24,
+   0,
+   0,
+   "#",
+   25,
+   26,
+   27,
+   28,
+   0,
+   0,
+   0,
+   0,
+   29,
+   30,
+   31
+  ],
+  [
+   32,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   34,
+   0,
+   0,
+   0
+  ],
+  [
+   35,
+   0,
+   0,
+   "#",
+   36,
+   0,
+   0,
+   0,
+   37,
+   38,
+   39,
+   "#",
+   40,
+   0,
+   0
+  ],
+  [
+   41,
+   0,
+   0,
+   42,
+   "#",
+   "#",
+   "#",
+   43,
+   0,
+   0,
+   0,
+   "#",
+   44,
+   0,
+   0
+  ],
+  [
+   45,
+   0,
+   0,
+   0,
+   46,
+   47,
+   48,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   49,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   50,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   51,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   52,
+   53,
+   0,
+   0,
+   0,
+   0,
+   54,
+   55,
+   56,
+   57,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   58,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   60,
+   61
+  ],
+  [
+   62,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   64,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "C",
+   "O",
+   "K",
+   "E",
+   "Z",
+   "E",
+   "R",
+   "O",
+   "#",
+   "M",
+   "I",
+   "L",
+   "D",
+   "E",
+   "R"
+  ],
+  [
+   "T",
+   "R",
+   "I",
+   "P",
+   "O",
+   "V",
+   "E",
+   "R",
+   "#",
+   "I",
+   "D",
+   "O",
+   "I",
+   "D",
+   "O"
+  ],
+  [
+   "R",
+   "A",
+   "C",
+   "C",
+   "O",
+   "O",
+   "N",
+   "S",
+   "#",
+   "T",
+   "E",
+   "N",
+   "D",
+   "E",
+   "D"
+  ],
+  [
+   "#",
+   "#",
+   "K",
+   "O",
+   "M",
+   "O",
+   "D",
+   "O",
+   "D",
+   "R",
+   "A",
+   "G",
+   "O",
+   "N",
+   "#"
+  ],
+  [
+   "S",
+   "T",
+   "A",
+   "T",
+   "#",
+   "#",
+   "#",
+   "#",
+   "I",
+   "A",
+   "T",
+   "E",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "E",
+   "R",
+   "R",
+   "#",
+   "P",
+   "I",
+   "A",
+   "N",
+   "O",
+   "L",
+   "E",
+   "S",
+   "S",
+   "O",
+   "N"
+  ],
+  [
+   "R",
+   "I",
+   "O",
+   "#",
+   "A",
+   "M",
+   "M",
+   "O",
+   "#",
+   "#",
+   "#",
+   "T",
+   "O",
+   "R",
+   "E"
+  ],
+  [
+   "I",
+   "C",
+   "U",
+   "#",
+   "R",
+   "O",
+   "A",
+   "D",
+   "M",
+   "A",
+   "P",
+   "#",
+   "W",
+   "E",
+   "T"
+  ],
+  [
+   "A",
+   "I",
+   "N",
+   "T",
+   "#",
+   "#",
+   "#",
+   "A",
+   "R",
+   "C",
+   "O",
+   "#",
+   "H",
+   "I",
+   "P"
+  ],
+  [
+   "L",
+   "A",
+   "D",
+   "Y",
+   "J",
+   "U",
+   "S",
+   "T",
+   "I",
+   "C",
+   "E",
+   "#",
+   "A",
+   "D",
+   "A"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "M",
+   "I",
+   "S",
+   "T",
+   "#",
+   "#",
+   "#",
+   "#",
+   "S",
+   "T",
+   "A",
+   "Y"
+  ],
+  [
+   "#",
+   "T",
+   "I",
+   "P",
+   "T",
+   "H",
+   "E",
+   "S",
+   "C",
+   "A",
+   "L",
+   "E",
+   "S",
+   "#",
+   "#"
+  ],
+  [
+   "V",
+   "A",
+   "C",
+   "A",
+   "T",
+   "E",
+   "#",
+   "H",
+   "O",
+   "S",
+   "A",
+   "N",
+   "N",
+   "A",
+   "S"
+  ],
+  [
+   "O",
+   "P",
+   "E",
+   "N",
+   "E",
+   "R",
+   "#",
+   "A",
+   "R",
+   "M",
+   "S",
+   "D",
+   "E",
+   "A",
+   "L"
+  ],
+  [
+   "N",
+   "A",
+   "D",
+   "I",
+   "R",
+   "S",
+   "#",
+   "H",
+   "E",
+   "R",
+   "E",
+   "S",
+   "W",
+   "H",
+   "Y"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Sugarless cola that debuted in 2005",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 9,
+    "clue": "Like poblanos, next to habaneros",
+    "enumeration": "6"
+   },
+   {
+    "number": 15,
+    "clue": "Catch a foot on",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 16,
+    "clue": "Eager answer to \"Who wants dessert?\"",
+    "enumeration": "1 2 1 2"
+   },
+   {
+    "number": 17,
+    "clue": "Masked trash raiders",
+    "enumeration": "8"
+   },
+   {
+    "number": 18,
+    "clue": "Watered and weeded, say",
+    "enumeration": "6"
+   },
+   {
+    "number": 19,
+    "clue": "*Lizard that hunts deer and water buffalo",
+    "enumeration": "6 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 36
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 21,
+    "clue": "Doctor's \"right away\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "\"I can't believe ___ the whole thing!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Drop a fly ball, say",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "*Half-hour at the keyboard, maybe",
+    "enumeration": "5 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 19
+     },
+     {
+      "direction": "Across",
+      "number": 36
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 32,
+    "clue": "Home of Ipanema Beach",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Magazine contents?",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Raced (through)",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Ward with nonstop monitoring: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "*Glove box relic of the pre-GPS era",
+    "enumeration": "4 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 19
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 40,
+    "clue": "Like fresh paint",
+    "enumeration": "3"
+   },
+   {
+    "number": 41,
+    "clue": "\"You ___ seen nothin' yet!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "West Coast gas brand",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Fruit of a rosebush",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "*Blindfolded figure at many a courthouse",
+    "enumeration": "4 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 19
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 36
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 49,
+    "clue": "Computing pioneer Lovelace",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "Produce aisle spray",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "Two nights at the inn, say",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Be the deciding factor ... or, with a colon added, what to look for in the starred answers",
+    "enumeration": "3 3 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 19
+     },
+     {
+      "direction": "Across",
+      "number": 25
+     },
+     {
+      "direction": "Across",
+      "number": 36
+     },
+     {
+      "direction": "Across",
+      "number": 45
+     }
+    ]
+   },
+   {
+    "number": 58,
+    "clue": "Check out of",
+    "enumeration": "6"
+   },
+   {
+    "number": 59,
+    "clue": "Palm Sunday shouts",
+    "enumeration": "8"
+   },
+   {
+    "number": 62,
+    "clue": "First act",
+    "enumeration": "6"
+   },
+   {
+    "number": 63,
+    "clue": "Purchase of tanks, perhaps",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 64,
+    "clue": "Points directly underfoot",
+    "enumeration": "6"
+   },
+   {
+    "number": 65,
+    "clue": "\"Let me explain ...\"",
+    "enumeration": "5 3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Nikola Jokic's position: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "\"Anywhere\" singer Rita",
+    "enumeration": "3"
+   },
+   {
+    "number": 3,
+    "clue": "Treat like a Hacky Sack, or a new idea",
+    "enumeration": "4 6"
+   },
+   {
+    "number": 4,
+    "clue": "Disney park with a giant silver sphere",
+    "enumeration": "5"
+   },
+   {
+    "number": 5,
+    "clue": "App with a mute button",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Caprese salad drizzle, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 7,
+    "clue": "Rip to pieces",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Give or take",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Like the heart valve named for a bishop's hat",
+    "enumeration": "6"
+   },
+   {
+    "number": 10,
+    "clue": "Brainstorm",
+    "enumeration": "6"
+   },
+   {
+    "number": 11,
+    "clue": "Like the Nile, among Africa's rivers",
+    "enumeration": "7"
+   },
+   {
+    "number": 12,
+    "clue": "Queen of Carthage in the \"Aeneid\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "First place?",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Lightning catcher on a steeple",
+    "enumeration": "3"
+   },
+   {
+    "number": 20,
+    "clue": "Ozzy's replacement in Black Sabbath",
+    "enumeration": "3"
+   },
+   {
+    "number": 21,
+    "clue": "A Dickens novel, originally",
+    "enumeration": "6"
+   },
+   {
+    "number": 22,
+    "clue": "Nixon daughter with a White House wedding",
+    "enumeration": "6"
+   },
+   {
+    "number": 25,
+    "clue": "Three, four or five on the links",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "Texter's \"if you ask me\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Q&amp;A on Reddit, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Greet wordlessly",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "\"Fill me in!\"",
+    "enumeration": "2 5 3"
+   },
+   {
+    "number": 30,
+    "clue": "Tater Tots inventor",
+    "enumeration": "3-3"
+   },
+   {
+    "number": 31,
+    "clue": "Check total?",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 37,
+    "clue": "Noisy tube scan: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 38,
+    "clue": "Duke's conf.",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "\"Annabel Lee\" writer",
+    "enumeration": "3"
+   },
+   {
+    "number": 42,
+    "clue": "Kettledrums: Var.",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Shake after a fourth espresso",
+    "enumeration": "6"
+   },
+   {
+    "number": 47,
+    "clue": "They'll put you in your place",
+    "enumeration": "6"
+   },
+   {
+    "number": 48,
+    "clue": "Sault ___ Marie",
+    "enumeration": "3"
+   },
+   {
+    "number": 51,
+    "clue": "Taps the paper airplane icon",
+    "enumeration": "5"
+   },
+   {
+    "number": 52,
+    "clue": "Bite at a Barcelona bar",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Like a gingerbread roof",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Peacock Throne occupant until 1979",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Planks strengthen it",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Whispery video genre",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Emit coherent light",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Captain ___ Trapp",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "\"That hits the spot!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Like Aesop's fox",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "KOMODODRAGON",
+   "PIANOLESSON",
+   "ROADMAP",
+   "LADYJUSTICE"
+  ],
+  "revealer": "TIPTHESCALES",
+  "mechanism": "Senses and sets: many senses of one word",
+  "tier": 2
+ }
+}
