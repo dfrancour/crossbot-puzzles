@@ -1,0 +1,1687 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Double Letter Score",
+ "author": "Crossbot",
+ "date": "12/13/2026",
+ "difficulty": "Sunday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 21,
+  "height": 21
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   "#",
+   7,
+   8,
+   9,
+   10,
+   "#",
+   11,
+   12,
+   13,
+   "#",
+   14,
+   15,
+   16,
+   17
+  ],
+  [
+   18,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   0,
+   0,
+   0,
+   "#",
+   21,
+   0,
+   0,
+   22,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   23,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   24,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   25,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   26,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   27,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   28,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   29,
+   0,
+   0,
+   0,
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   0,
+   31,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   32,
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   33,
+   34,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   35,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   36,
+   0,
+   0,
+   37
+  ],
+  [
+   38,
+   39,
+   40,
+   "#",
+   41,
+   0,
+   0,
+   0,
+   42,
+   43,
+   "#",
+   44,
+   0,
+   0,
+   "#",
+   "#",
+   45,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   46,
+   0,
+   0,
+   47,
+   0,
+   0,
+   "#",
+   48,
+   0,
+   0,
+   49,
+   0,
+   0,
+   0,
+   50,
+   51,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   52,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   53,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   54,
+   0,
+   0,
+   "#",
+   55,
+   0,
+   0
+  ],
+  [
+   56,
+   0,
+   0,
+   0,
+   "#",
+   57,
+   58,
+   59,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   60,
+   0,
+   0,
+   0,
+   61,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   62,
+   0,
+   0,
+   63,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   64,
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   66,
+   67,
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   68,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   69,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   70,
+   0,
+   0,
+   71
+  ],
+  [
+   72,
+   73,
+   74,
+   "#",
+   75,
+   0,
+   0,
+   "#",
+   76,
+   77,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   78,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   79,
+   0,
+   0,
+   80,
+   0,
+   0,
+   0,
+   81,
+   0,
+   0,
+   0,
+   0,
+   0,
+   82,
+   "#",
+   83,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   84,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   85,
+   0,
+   0,
+   "#",
+   86,
+   0,
+   0,
+   87,
+   0,
+   0,
+   "#",
+   88,
+   0,
+   0
+  ],
+  [
+   89,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   90,
+   0,
+   0,
+   0,
+   91,
+   "#",
+   "#",
+   92,
+   0,
+   0,
+   0,
+   93,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   94,
+   0,
+   0,
+   95,
+   96,
+   0,
+   0,
+   0,
+   0,
+   0,
+   97,
+   98,
+   0,
+   0,
+   0,
+   "#",
+   99,
+   100,
+   101,
+   102
+  ],
+  [
+   "#",
+   "#",
+   103,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   104,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   105,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   106,
+   107,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   108,
+   0,
+   0,
+   0,
+   0,
+   0,
+   109,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   110,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   111,
+   0,
+   0,
+   0,
+   "#",
+   112,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   113,
+   0,
+   0,
+   0,
+   "#",
+   114,
+   0,
+   0,
+   "#",
+   115,
+   0,
+   0,
+   0,
+   "#",
+   116,
+   0,
+   0,
+   "#",
+   117,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "R",
+   "I",
+   "G",
+   "#",
+   "O",
+   "C",
+   "T",
+   "#",
+   "P",
+   "I",
+   "M",
+   "A",
+   "#",
+   "R",
+   "A",
+   "H",
+   "#",
+   "R",
+   "H",
+   "E",
+   "A"
+  ],
+  [
+   "E",
+   "D",
+   "U",
+   "A",
+   "R",
+   "D",
+   "O",
+   "#",
+   "E",
+   "W",
+   "E",
+   "R",
+   "#",
+   "E",
+   "V",
+   "E",
+   "R",
+   "E",
+   "A",
+   "D",
+   "Y"
+  ],
+  [
+   "D",
+   "E",
+   "S",
+   "S",
+   "E",
+   "R",
+   "T",
+   "S",
+   "T",
+   "O",
+   "R",
+   "M",
+   "#",
+   "T",
+   "E",
+   "L",
+   "E",
+   "V",
+   "I",
+   "S",
+   "E"
+  ],
+  [
+   "O",
+   "A",
+   "T",
+   "H",
+   "S",
+   "#",
+   "A",
+   "C",
+   "I",
+   "N",
+   "G",
+   "#",
+   "G",
+   "I",
+   "R",
+   "L",
+   "I",
+   "E",
+   "R",
+   "#",
+   "#"
+  ],
+  [
+   "S",
+   "L",
+   "O",
+   "E",
+   "#",
+   "P",
+   "L",
+   "A",
+   "T",
+   "T",
+   "E",
+   "T",
+   "E",
+   "C",
+   "T",
+   "O",
+   "N",
+   "I",
+   "C",
+   "S",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "S",
+   "P",
+   "I",
+   "E",
+   "L",
+   "#",
+   "#",
+   "D",
+   "U",
+   "N",
+   "E",
+   "S",
+   "#",
+   "#",
+   "L",
+   "O",
+   "C",
+   "I"
+  ],
+  [
+   "L",
+   "I",
+   "D",
+   "#",
+   "I",
+   "N",
+   "D",
+   "I",
+   "E",
+   "S",
+   "#",
+   "B",
+   "I",
+   "N",
+   "#",
+   "#",
+   "A",
+   "L",
+   "L",
+   "I",
+   "N"
+  ],
+  [
+   "A",
+   "N",
+   "I",
+   "M",
+   "U",
+   "S",
+   "#",
+   "A",
+   "L",
+   "L",
+   "B",
+   "E",
+   "E",
+   "T",
+   "S",
+   "A",
+   "R",
+   "E",
+   "O",
+   "F",
+   "F"
+  ],
+  [
+   "N",
+   "O",
+   "T",
+   "E",
+   "S",
+   "#",
+   "#",
+   "#",
+   "L",
+   "O",
+   "E",
+   "S",
+   "S",
+   "#",
+   "P",
+   "R",
+   "E",
+   "#",
+   "R",
+   "I",
+   "O"
+  ],
+  [
+   "D",
+   "U",
+   "C",
+   "T",
+   "#",
+   "R",
+   "A",
+   "D",
+   "I",
+   "A",
+   "N",
+   "#",
+   "#",
+   "C",
+   "O",
+   "R",
+   "N",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "T",
+   "H",
+   "E",
+   "B",
+   "A",
+   "R",
+   "R",
+   "E",
+   "N",
+   "E",
+   "C",
+   "E",
+   "S",
+   "S",
+   "I",
+   "T",
+   "I",
+   "E",
+   "S",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "S",
+   "U",
+   "I",
+   "T",
+   "S",
+   "#",
+   "#",
+   "F",
+   "I",
+   "T",
+   "T",
+   "E",
+   "D",
+   "#",
+   "T",
+   "A",
+   "U",
+   "T"
+  ],
+  [
+   "A",
+   "H",
+   "I",
+   "#",
+   "S",
+   "N",
+   "O",
+   "#",
+   "F",
+   "A",
+   "I",
+   "T",
+   "H",
+   "#",
+   "#",
+   "#",
+   "C",
+   "A",
+   "R",
+   "G",
+   "O"
+  ],
+  [
+   "W",
+   "A",
+   "T",
+   "C",
+   "H",
+   "Y",
+   "O",
+   "U",
+   "R",
+   "S",
+   "T",
+   "E",
+   "E",
+   "P",
+   "#",
+   "T",
+   "A",
+   "R",
+   "T",
+   "A",
+   "N"
+  ],
+  [
+   "E",
+   "S",
+   "S",
+   "A",
+   "Y",
+   "#",
+   "#",
+   "G",
+   "I",
+   "S",
+   "#",
+   "S",
+   "L",
+   "I",
+   "C",
+   "E",
+   "S",
+   "#",
+   "H",
+   "R",
+   "S"
+  ],
+  [
+   "S",
+   "T",
+   "A",
+   "T",
+   "#",
+   "#",
+   "S",
+   "L",
+   "E",
+   "E",
+   "P",
+   "#",
+   "#",
+   "R",
+   "U",
+   "N",
+   "E",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "A",
+   "S",
+   "H",
+   "O",
+   "O",
+   "T",
+   "I",
+   "N",
+   "T",
+   "H",
+   "E",
+   "D",
+   "A",
+   "R",
+   "K",
+   "#",
+   "L",
+   "A",
+   "N",
+   "A"
+  ],
+  [
+   "#",
+   "#",
+   "H",
+   "O",
+   "T",
+   "H",
+   "A",
+   "N",
+   "D",
+   "#",
+   "O",
+   "B",
+   "I",
+   "T",
+   "S",
+   "#",
+   "C",
+   "A",
+   "N",
+   "O",
+   "N"
+  ],
+  [
+   "R",
+   "O",
+   "A",
+   "D",
+   "R",
+   "A",
+   "G",
+   "E",
+   "#",
+   "S",
+   "T",
+   "E",
+   "R",
+   "E",
+   "O",
+   "T",
+   "Y",
+   "P",
+   "I",
+   "N",
+   "G"
+  ],
+  [
+   "S",
+   "O",
+   "M",
+   "E",
+   "O",
+   "N",
+   "E",
+   "S",
+   "#",
+   "B",
+   "O",
+   "R",
+   "G",
+   "#",
+   "R",
+   "E",
+   "A",
+   "S",
+   "O",
+   "N",
+   "S"
+  ],
+  [
+   "S",
+   "H",
+   "E",
+   "S",
+   "#",
+   "A",
+   "D",
+   "S",
+   "#",
+   "A",
+   "N",
+   "T",
+   "E",
+   "#",
+   "Y",
+   "E",
+   "N",
+   "#",
+   "N",
+   "A",
+   "T"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Eighteen-wheeler",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "World Series mo.",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Soft cotton variety",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "Cry from the bleachers",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Perlman of \"Cheers\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Saverin who cofounded Facebook",
+    "enumeration": "7"
+   },
+   {
+    "number": 20,
+    "clue": "Pitcher in a still life",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Battery brand whose cat leaps through a 9",
+    "enumeration": "8"
+   },
+   {
+    "number": 23,
+    "clue": "Blizzard of sprinkles?",
+    "enumeration": "12"
+   },
+   {
+    "number": 25,
+    "clue": "Put on prime time, say",
+    "enumeration": "8"
+   },
+   {
+    "number": 26,
+    "clue": "Courtroom promises",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Getting 100 on",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "More given to frills and bows",
+    "enumeration": "7"
+   },
+   {
+    "number": 29,
+    "clue": "Gin-flavoring fruit",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Movements beneath a Nebraska river?",
+    "enumeration": "15"
+   },
+   {
+    "number": 33,
+    "clue": "Salesperson's patter",
+    "enumeration": "5"
+   },
+   {
+    "number": 35,
+    "clue": "Hills that migrate with the wind",
+    "enumeration": "5"
+   },
+   {
+    "number": 36,
+    "clue": "Sets of points, in geometry",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Latte's travel topper",
+    "enumeration": "3"
+   },
+   {
+    "number": 41,
+    "clue": "Sundance showings",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Overhead storage on a plane",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "Risking the whole stack",
+    "enumeration": "5"
+   },
+   {
+    "number": 46,
+    "clue": "Ill will",
+    "enumeration": "6"
+   },
+   {
+    "number": 48,
+    "clue": "Rotten news for a borscht maker?",
+    "enumeration": "14"
+   },
+   {
+    "number": 52,
+    "clue": "Post-its, say",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Windblown silt of the Midwest",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Season opener?",
+    "enumeration": "3"
+   },
+   {
+    "number": 55,
+    "clue": "2016 Summer Olympics city",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Passage for cool air",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "About 57.3 degrees",
+    "enumeration": "6"
+   },
+   {
+    "number": 60,
+    "clue": "Podiatrist's removals",
+    "enumeration": "5"
+   },
+   {
+    "number": 62,
+    "clue": "Tights and toe shoes?",
+    "enumeration": "19"
+   },
+   {
+    "number": 68,
+    "clue": "Spades and clubs, e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 69,
+    "clue": "Like the sheet that's hard to fold",
+    "enumeration": "6"
+   },
+   {
+    "number": 70,
+    "clue": "Like a tightrope walker's wire",
+    "enumeration": "4"
+   },
+   {
+    "number": 72,
+    "clue": "Bigeye or yellowfin, on menus",
+    "enumeration": "3"
+   },
+   {
+    "number": 75,
+    "clue": "Cone or Cat starter",
+    "enumeration": "3"
+   },
+   {
+    "number": 76,
+    "clue": "What a big leap may require",
+    "enumeration": "5"
+   },
+   {
+    "number": 78,
+    "clue": "Type of pants with lots of pockets",
+    "enumeration": "5"
+   },
+   {
+    "number": 79,
+    "clue": "Advice for avoiding bitter tea?",
+    "enumeration": "14"
+   },
+   {
+    "number": 83,
+    "clue": "Pattern on a clan's kilt",
+    "enumeration": "6"
+   },
+   {
+    "number": 84,
+    "clue": "College application piece",
+    "enumeration": "5"
+   },
+   {
+    "number": 85,
+    "clue": "Outfits for a judo class",
+    "enumeration": "3"
+   },
+   {
+    "number": 86,
+    "clue": "Pizzeria singles?",
+    "enumeration": "6"
+   },
+   {
+    "number": 88,
+    "clue": "Shop door abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 89,
+    "clue": "Batting average or ERA",
+    "enumeration": "4"
+   },
+   {
+    "number": 90,
+    "clue": "Laptop's power-saving mode",
+    "enumeration": "5"
+   },
+   {
+    "number": 92,
+    "clue": "Viking inscriptions",
+    "enumeration": "5"
+   },
+   {
+    "number": 94,
+    "clue": "Film session during a blackout?",
+    "enumeration": "15"
+   },
+   {
+    "number": 99,
+    "clue": "Del Rey of \"Summertime Sadness\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 103,
+    "clue": "Why a scorer keeps getting the ball",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 104,
+    "clue": "Passing remarks?",
+    "enumeration": "5"
+   },
+   {
+    "number": 105,
+    "clue": "What fan fiction may ignore",
+    "enumeration": "5"
+   },
+   {
+    "number": 106,
+    "clue": "Tailgating may fuel it",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 108,
+    "clue": "Pigeonholing ... or, as two words, a hint to the extra letters in six long answers, from top to bottom",
+    "enumeration": "12"
+   },
+   {
+    "number": 110,
+    "clue": "\"___ been eating my porridge!\"",
+    "enumeration": "8"
+   },
+   {
+    "number": 111,
+    "clue": "Swede who won five straight Wimbledons",
+    "enumeration": "4"
+   },
+   {
+    "number": 112,
+    "clue": "Whys",
+    "enumeration": "7"
+   },
+   {
+    "number": 113,
+    "clue": "Spike Lee's \"___ Gotta Have It\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 114,
+    "clue": "Super Bowl spots",
+    "enumeration": "3"
+   },
+   {
+    "number": 115,
+    "clue": "Put in a chip or two",
+    "enumeration": "4"
+   },
+   {
+    "number": 116,
+    "clue": "Hankering",
+    "enumeration": "3"
+   },
+   {
+    "number": 117,
+    "clue": "\"Unforgettable\" singer Cole",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Second tries",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Textbook",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Lots of relish",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Contents of some veins",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "James Bond's naval rank: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Reckoned or wrecked",
+    "enumeration": "7"
+   },
+   {
+    "number": 7,
+    "clue": "Word before four or larceny",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "\"Not doing it!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Came in from the on-ramp",
+    "enumeration": "6"
+   },
+   {
+    "number": 10,
+    "clue": "Sleeve filler",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Slow to open up",
+    "enumeration": "8"
+   },
+   {
+    "number": 12,
+    "clue": "Heads off",
+    "enumeration": "6"
+   },
+   {
+    "number": 13,
+    "clue": "\"___, is it me you're looking for?\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Base alarm?",
+    "enumeration": "8"
+   },
+   {
+    "number": 15,
+    "clue": "Strawberry blond, for one",
+    "enumeration": "4 5"
+   },
+   {
+    "number": 16,
+    "clue": "Masthead figs.",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "Voice vote of support",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Hearth sweepings",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Jockey's control",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Opera buddy of Ruth Bader Ginsburg",
+    "enumeration": "6"
+   },
+   {
+    "number": 28,
+    "clue": "Bottled spirits?",
+    "enumeration": "6"
+   },
+   {
+    "number": 30,
+    "clue": "Targets in an alley",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Water park floats",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "\"Project Hail Mary\" genre",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Name for 12 popes",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "What an FAQ provides",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Secure, as a dream job",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Type of board tracking who's at lunch",
+    "enumeration": "5"
+   },
+   {
+    "number": 40,
+    "clue": "Skip, as class",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "Carl's wife in Pixar's \"Up\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 43,
+    "clue": "Memorial ___ Kettering",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "\"Things ___ always what they seem\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "Doles (out)",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Black-tie fundraiser",
+    "enumeration": "7"
+   },
+   {
+    "number": 50,
+    "clue": "Guess, in casual speech",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Deodorant that sounds dry",
+    "enumeration": "5"
+   },
+   {
+    "number": 57,
+    "clue": "Like Seattle in November",
+    "enumeration": "5"
+   },
+   {
+    "number": 58,
+    "clue": "Threepio's pal",
+    "enumeration": "5"
+   },
+   {
+    "number": 59,
+    "clue": "Ones making the rounds: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "Winter setting in Chicago: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Strings on \"Norwegian Wood\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Like squirrels' tails",
+    "enumeration": "5"
+   },
+   {
+    "number": 64,
+    "clue": "Quotes as evidence",
+    "enumeration": "5"
+   },
+   {
+    "number": 65,
+    "clue": "Lucy Ricardo's partner in schemes",
+    "enumeration": "5"
+   },
+   {
+    "number": 66,
+    "clue": "What Artemis II's crew left in April 2026",
+    "enumeration": "5"
+   },
+   {
+    "number": 67,
+    "clue": "Cane product",
+    "enumeration": "5"
+   },
+   {
+    "number": 71,
+    "clue": "Loads and loads",
+    "enumeration": "4"
+   },
+   {
+    "number": 72,
+    "clue": "Knocks the socks off",
+    "enumeration": "4"
+   },
+   {
+    "number": 73,
+    "clue": "\"___ la vista, baby\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 74,
+    "clue": "\"Such a pity,\" or a 1970 Spinners hit",
+    "enumeration": "3 1 5"
+   },
+   {
+    "number": 76,
+    "clue": "What you've got in me, per \"Toy Story\"",
+    "enumeration": "6"
+   },
+   {
+    "number": 77,
+    "clue": "Spy's inside source",
+    "enumeration": "5"
+   },
+   {
+    "number": 78,
+    "clue": "Twelve bottles of wine",
+    "enumeration": "4"
+   },
+   {
+    "number": 80,
+    "clue": "Ray sources in old TV sets",
+    "enumeration": "8"
+   },
+   {
+    "number": 81,
+    "clue": "Duckling's supposed problem, in Andersen",
+    "enumeration": "8"
+   },
+   {
+    "number": 82,
+    "clue": "Sailor under the Jolly Roger",
+    "enumeration": "6"
+   },
+   {
+    "number": 83,
+    "clue": "Race of about 6.2 miles",
+    "enumeration": "4"
+   },
+   {
+    "number": 87,
+    "clue": "Hasty, as a glance",
+    "enumeration": "7"
+   },
+   {
+    "number": 90,
+    "clue": "Decked out for an open house",
+    "enumeration": "6"
+   },
+   {
+    "number": 91,
+    "clue": "A little light?",
+    "enumeration": "6"
+   },
+   {
+    "number": 93,
+    "clue": "Is a banger, in slang",
+    "enumeration": "5"
+   },
+   {
+    "number": 95,
+    "clue": "Other, in Oaxaca",
+    "enumeration": "4"
+   },
+   {
+    "number": 96,
+    "clue": "Family, to Lilo and Stitch",
+    "enumeration": "5"
+   },
+   {
+    "number": 97,
+    "clue": "Siskel's thumbs-up partner",
+    "enumeration": "5"
+   },
+   {
+    "number": 98,
+    "clue": "Funeral procession song",
+    "enumeration": "5"
+   },
+   {
+    "number": 100,
+    "clue": "Chloride in table salt, for one",
+    "enumeration": "5"
+   },
+   {
+    "number": 101,
+    "clue": "Grandmother in Naples",
+    "enumeration": "5"
+   },
+   {
+    "number": 102,
+    "clue": "Existential dread",
+    "enumeration": "5"
+   },
+   {
+    "number": 105,
+    "clue": "Blue-green printer ink",
+    "enumeration": "4"
+   },
+   {
+    "number": 106,
+    "clue": "Blog feed inits.",
+    "enumeration": "3"
+   },
+   {
+    "number": 107,
+    "clue": "Sound of a fireworks crowd",
+    "enumeration": "3"
+   },
+   {
+    "number": 108,
+    "clue": "Start-up loan org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 109,
+    "clue": "Driving aid",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "DESSERTSTORM",
+   "PLATTETECTONICS",
+   "ALLBEETSAREOFF",
+   "THEBARRENECESSITIES",
+   "WATCHYOURSTEEP",
+   "ASHOOTINTHEDARK"
+  ],
+  "revealer": "STEREOTYPING",
+  "mechanism": "Wacky changes: add a letter or string",
+  "tier": 3
+ }
+}
