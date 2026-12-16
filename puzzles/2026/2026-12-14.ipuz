@@ -1,0 +1,1010 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Parting Words",
+ "author": "Crossbot",
+ "date": "12/14/2026",
+ "difficulty": "Monday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   7,
+   "#",
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   21,
+   0,
+   "#",
+   22,
+   0,
+   0,
+   0,
+   "#",
+   23,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   24,
+   0,
+   0,
+   0,
+   25,
+   0,
+   0,
+   0,
+   0,
+   26,
+   "#",
+   27,
+   0,
+   0
+  ],
+  [
+   "#",
+   28,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   29,
+   0,
+   30,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   31,
+   0,
+   0,
+   "#",
+   32,
+   33,
+   34,
+   35,
+   "#",
+   36,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   37,
+   38,
+   0,
+   0,
+   0,
+   0,
+   39,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   40,
+   41,
+   42,
+   0,
+   0,
+   "#",
+   43,
+   0,
+   0,
+   0,
+   "#",
+   44,
+   45,
+   46,
+   "#"
+  ],
+  [
+   47,
+   0,
+   0,
+   0,
+   0,
+   48,
+   "#",
+   "#",
+   "#",
+   49,
+   50,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   51,
+   0,
+   0,
+   "#",
+   52,
+   0,
+   53,
+   54,
+   55,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   56,
+   0,
+   0,
+   57,
+   "#",
+   58,
+   0,
+   0,
+   0,
+   "#",
+   59,
+   0,
+   0,
+   0,
+   60
+  ],
+  [
+   61,
+   0,
+   0,
+   0,
+   62,
+   0,
+   0,
+   0,
+   0,
+   63,
+   0,
+   "#",
+   64,
+   0,
+   0
+  ],
+  [
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0,
+   "#",
+   67,
+   0,
+   0
+  ],
+  [
+   68,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   69,
+   0,
+   0,
+   0,
+   "#",
+   70,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "I",
+   "R",
+   "S",
+   "#",
+   "A",
+   "R",
+   "T",
+   "Y",
+   "#",
+   "C",
+   "O",
+   "U",
+   "S",
+   "I",
+   "N"
+  ],
+  [
+   "D",
+   "E",
+   "A",
+   "#",
+   "C",
+   "A",
+   "R",
+   "E",
+   "#",
+   "R",
+   "U",
+   "S",
+   "T",
+   "L",
+   "E"
+  ],
+  [
+   "E",
+   "A",
+   "T",
+   "#",
+   "T",
+   "H",
+   "U",
+   "N",
+   "D",
+   "E",
+   "R",
+   "B",
+   "O",
+   "L",
+   "T"
+  ],
+  [
+   "A",
+   "L",
+   "I",
+   "B",
+   "I",
+   "#",
+   "S",
+   "T",
+   "O",
+   "P",
+   "#",
+   "S",
+   "I",
+   "F",
+   "T"
+  ],
+  [
+   "#",
+   "P",
+   "R",
+   "I",
+   "V",
+   "A",
+   "T",
+   "E",
+   "J",
+   "E",
+   "T",
+   "#",
+   "C",
+   "A",
+   "L"
+  ],
+  [
+   "#",
+   "R",
+   "I",
+   "G",
+   "E",
+   "L",
+   "#",
+   "#",
+   "#",
+   "S",
+   "E",
+   "S",
+   "A",
+   "M",
+   "E"
+  ],
+  [
+   "#",
+   "O",
+   "C",
+   "T",
+   "#",
+   "O",
+   "D",
+   "O",
+   "R",
+   "#",
+   "R",
+   "O",
+   "L",
+   "E",
+   "S"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "O",
+   "U",
+   "T",
+   "O",
+   "N",
+   "B",
+   "A",
+   "I",
+   "L",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "I",
+   "D",
+   "L",
+   "E",
+   "R",
+   "#",
+   "H",
+   "E",
+   "I",
+   "R",
+   "#",
+   "U",
+   "N",
+   "E",
+   "#"
+  ],
+  [
+   "M",
+   "U",
+   "E",
+   "S",
+   "L",
+   "I",
+   "#",
+   "#",
+   "#",
+   "C",
+   "U",
+   "B",
+   "E",
+   "S",
+   "#"
+  ],
+  [
+   "P",
+   "E",
+   "A",
+   "#",
+   "S",
+   "T",
+   "O",
+   "C",
+   "K",
+   "S",
+   "P",
+   "L",
+   "I",
+   "T",
+   "#"
+  ],
+  [
+   "A",
+   "D",
+   "D",
+   "S",
+   "#",
+   "S",
+   "I",
+   "L",
+   "O",
+   "#",
+   "S",
+   "E",
+   "G",
+   "U",
+   "E"
+  ],
+  [
+   "L",
+   "A",
+   "S",
+   "T",
+   "T",
+   "O",
+   "L",
+   "E",
+   "A",
+   "V",
+   "E",
+   "#",
+   "H",
+   "A",
+   "Y"
+  ],
+  [
+   "A",
+   "T",
+   "O",
+   "N",
+   "E",
+   "D",
+   "#",
+   "F",
+   "L",
+   "A",
+   "T",
+   "#",
+   "E",
+   "R",
+   "R"
+  ],
+  [
+   "S",
+   "E",
+   "N",
+   "S",
+   "E",
+   "D",
+   "#",
+   "T",
+   "A",
+   "N",
+   "S",
+   "#",
+   "D",
+   "Y",
+   "E"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "April 15 org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Like a new film shot in black and white, perhaps",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "What Carmy calls Richie on \"The Bear\"",
+    "enumeration": "6"
+   },
+   {
+    "number": 14,
+    "clue": "Agency on \"Narcos\": Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 15,
+    "clue": "It may be tender and loving",
+    "enumeration": "4"
+   },
+   {
+    "number": 16,
+    "clue": "Steal, as cattle",
+    "enumeration": "6"
+   },
+   {
+    "number": 17,
+    "clue": "Have supper",
+    "enumeration": "3"
+   },
+   {
+    "number": 18,
+    "clue": "Weapon hurled by Zeus",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 20,
+    "clue": "\"I was home all night,\" say",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Octagonal sign",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Remove lumps from, as flour",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Plane with no boarding groups",
+    "enumeration": "7 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 27,
+    "clue": "Treadmill readout unit: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Bright star at Orion's foot",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "Seed on a burger bun",
+    "enumeration": "6"
+   },
+   {
+    "number": 31,
+    "clue": "Halloween mo.",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Gym bag problem",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Elphaba and Glinda, in \"Wicked\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 37,
+    "clue": "Free until the trial",
+    "enumeration": "3 2 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 40,
+    "clue": "Couch potato",
+    "enumeration": "5"
+   },
+   {
+    "number": 43,
+    "clue": "Crown prince, say",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "A, in Avignon",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "Swiss oats-and-fruit breakfast",
+    "enumeration": "6"
+   },
+   {
+    "number": 49,
+    "clue": "Ice tray contents",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Lump under a princess's mattresses",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "It turned each Nvidia share into 10 in 2024",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 61
+     },
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     }
+    ]
+   },
+   {
+    "number": 56,
+    "clue": "Puts two and two together?",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Grain tower",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "DJ's smooth transition",
+    "enumeration": "5"
+   },
+   {
+    "number": 61,
+    "clue": "Like the guest who closes down the party, and a hint to the ends of 18-, 24-, 37- and 52-Across",
+    "enumeration": "4 2 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 64,
+    "clue": "Make it while the sun shines",
+    "enumeration": "3"
+   },
+   {
+    "number": 65,
+    "clue": "Made amends",
+    "enumeration": "6"
+   },
+   {
+    "number": 66,
+    "clue": "Having lost its fizz, as soda",
+    "enumeration": "4"
+   },
+   {
+    "number": 67,
+    "clue": "\"To ___ is human\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 68,
+    "clue": "Picked up on",
+    "enumeration": "6"
+   },
+   {
+    "number": 69,
+    "clue": "Turns hides into leather",
+    "enumeration": "4"
+   },
+   {
+    "number": 70,
+    "clue": "Easter egg coloring",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "What a cartoon light bulb means",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Expert who makes it look easy",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 3,
+    "clue": "In the style of The Onion",
+    "enumeration": "7"
+   },
+   {
+    "number": 4,
+    "clue": "Like Kilauea and Etna",
+    "enumeration": "6"
+   },
+   {
+    "number": 5,
+    "clue": "Cheerleader's syllable",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "\"In God We ___\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 7,
+    "clue": "\"Fiddler on the Roof\" matchmaker",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Thin French pancakes",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Wilder's \"___ Town\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Thumb drive ports, for short",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "Keeping a stiff upper lip",
+    "enumeration": "7"
+   },
+   {
+    "number": 12,
+    "clue": "Billy the Kid's reputation",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 13,
+    "clue": "Weeds that sting",
+    "enumeration": "7"
+   },
+   {
+    "number": 19,
+    "clue": "The FBI is part of it: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 21,
+    "clue": "Little piggies that went to market",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 25,
+    "clue": "Oodles",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Hatcher of \"Desperate Housewives\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Like sugar in hot coffee",
+    "enumeration": "7"
+   },
+   {
+    "number": 33,
+    "clue": "Homer's cry",
+    "enumeration": "3"
+   },
+   {
+    "number": 34,
+    "clue": "\"___ Battle After Another\" (2025 film)",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Slugger's stat, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 38,
+    "clue": "\"https\" addresses: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Rainbow shapes",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Chevys named for antelopes",
+    "enumeration": "7"
+   },
+   {
+    "number": 41,
+    "clue": "Time to deliver?",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 42,
+    "clue": "Gives false hope to",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 45,
+    "clue": "Spoke up in the stable",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Where river meets sea",
+    "enumeration": "7"
+   },
+   {
+    "number": 48,
+    "clue": "\"Huh, that's strange\"",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 50,
+    "clue": "Underdogs' wins",
+    "enumeration": "6"
+   },
+   {
+    "number": 53,
+    "clue": "What the Tin Man's joints needed",
+    "enumeration": "3"
+   },
+   {
+    "number": 54,
+    "clue": "Dimpled, as a chin",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "Marsupial in a eucalyptus tree",
+    "enumeration": "5"
+   },
+   {
+    "number": 57,
+    "clue": "Subway map dots: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "Jane who loves Mr. Rochester",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "Shirt from the merch table",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Scooby-Doo's Mystery Machine, e.g.",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "THUNDERBOLT",
+   "PRIVATEJET",
+   "OUTONBAIL",
+   "STOCKSPLIT",
+   "LASTTOLEAVE"
+  ],
+  "revealer": "LASTTOLEAVE",
+  "mechanism": "Words in a position: synonyms of one word",
+  "tier": 1
+ }
+}
