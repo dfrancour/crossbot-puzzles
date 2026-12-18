@@ -1,0 +1,1005 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Season’s Spellings",
+ "author": "Crossbot",
+ "date": "12/18/2026",
+ "difficulty": "Friday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   "#",
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   "#"
+  ],
+  [
+   13,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   16,
+   0,
+   0,
+   "#",
+   17,
+   0,
+   0,
+   18,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   19,
+   0,
+   0,
+   20,
+   "#",
+   "#",
+   "#",
+   21,
+   0,
+   0,
+   "#",
+   22,
+   0,
+   0,
+   23
+  ],
+  [
+   24,
+   0,
+   0,
+   0,
+   25,
+   26,
+   27,
+   0,
+   0,
+   0,
+   28,
+   "#",
+   29,
+   0,
+   0
+  ],
+  [
+   30,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   31,
+   0,
+   32,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   33,
+   0,
+   0,
+   0,
+   34,
+   35,
+   "#",
+   36,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   37,
+   38,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   39,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   41,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   42,
+   0,
+   0,
+   0,
+   0,
+   43,
+   "#",
+   "#",
+   44,
+   0,
+   0,
+   0,
+   45,
+   46,
+   47
+  ],
+  [
+   48,
+   0,
+   0,
+   "#",
+   49,
+   0,
+   50,
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   52,
+   0,
+   0,
+   53,
+   "#",
+   54,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   55,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   56,
+   0,
+   0,
+   57,
+   0,
+   0,
+   0,
+   58,
+   59,
+   60,
+   "#",
+   61,
+   0,
+   0
+  ],
+  [
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0
+  ],
+  [
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   "#",
+   67,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "M",
+   "A",
+   "O",
+   "#",
+   "C",
+   "A",
+   "M",
+   "#",
+   "T",
+   "S",
+   "A",
+   "P",
+   "R",
+   "E",
+   "#"
+  ],
+  [
+   "Y",
+   "S",
+   "L",
+   "#",
+   "A",
+   "I",
+   "L",
+   "#",
+   "A",
+   "T",
+   "R",
+   "I",
+   "U",
+   "M",
+   "#"
+  ],
+  [
+   "I",
+   "S",
+   "M",
+   "#",
+   "W",
+   "R",
+   "A",
+   "P",
+   "B",
+   "A",
+   "T",
+   "T",
+   "L",
+   "E",
+   "#"
+  ],
+  [
+   "D",
+   "E",
+   "E",
+   "M",
+   "#",
+   "#",
+   "#",
+   "A",
+   "L",
+   "T",
+   "#",
+   "S",
+   "E",
+   "R",
+   "E"
+  ],
+  [
+   "E",
+   "S",
+   "C",
+   "A",
+   "P",
+   "E",
+   "C",
+   "L",
+   "A",
+   "U",
+   "S",
+   "#",
+   "D",
+   "A",
+   "L"
+  ],
+  [
+   "A",
+   "S",
+   "S",
+   "Y",
+   "R",
+   "I",
+   "A",
+   "#",
+   "#",
+   "S",
+   "C",
+   "R",
+   "O",
+   "L",
+   "L"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "F",
+   "O",
+   "R",
+   "M",
+   "E",
+   "R",
+   "#",
+   "L",
+   "A",
+   "U",
+   "D",
+   "S"
+  ],
+  [
+   "#",
+   "S",
+   "T",
+   "A",
+   "G",
+   "E",
+   "P",
+   "R",
+   "E",
+   "S",
+   "E",
+   "N",
+   "T",
+   "S",
+   "#"
+  ],
+  [
+   "A",
+   "E",
+   "R",
+   "I",
+   "E",
+   "#",
+   "S",
+   "A",
+   "H",
+   "A",
+   "R",
+   "A",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "C",
+   "A",
+   "I",
+   "R",
+   "N",
+   "S",
+   "#",
+   "#",
+   "A",
+   "L",
+   "A",
+   "M",
+   "O",
+   "D",
+   "E"
+  ],
+  [
+   "A",
+   "P",
+   "P",
+   "#",
+   "Y",
+   "U",
+   "L",
+   "E",
+   "B",
+   "E",
+   "S",
+   "O",
+   "R",
+   "R",
+   "Y"
+  ],
+  [
+   "I",
+   "O",
+   "W",
+   "A",
+   "#",
+   "N",
+   "E",
+   "B",
+   "#",
+   "#",
+   "#",
+   "K",
+   "N",
+   "E",
+   "E"
+  ],
+  [
+   "#",
+   "R",
+   "I",
+   "N",
+   "G",
+   "S",
+   "A",
+   "B",
+   "E",
+   "L",
+   "L",
+   "#",
+   "A",
+   "W",
+   "L"
+  ],
+  [
+   "#",
+   "T",
+   "R",
+   "O",
+   "P",
+   "E",
+   "S",
+   "#",
+   "T",
+   "O",
+   "O",
+   "#",
+   "T",
+   "I",
+   "E"
+  ],
+  [
+   "#",
+   "S",
+   "E",
+   "N",
+   "A",
+   "T",
+   "E",
+   "#",
+   "A",
+   "B",
+   "S",
+   "#",
+   "E",
+   "N",
+   "T"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Jacket style with a stand-up collar",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Doorbell add-on, maybe",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Security shortcut, informally",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 13,
+    "clue": "Paris fashion monogram",
+    "enumeration": "3"
+   },
+   {
+    "number": 14,
+    "clue": "Feel off",
+    "enumeration": "3"
+   },
+   {
+    "number": 15,
+    "clue": "Upper chamber",
+    "enumeration": "6"
+   },
+   {
+    "number": 16,
+    "clue": "Surreal ending?",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "Christmas Eve showdown with paper and tape?",
+    "enumeration": "4 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
+   },
+   {
+    "number": 19,
+    "clue": "Judge to be",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Key near the space bar",
+    "enumeration": "3"
+   },
+   {
+    "number": 22,
+    "clue": "Bone-dry",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Dodge St. Nick?",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 17
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
+   },
+   {
+    "number": 29,
+    "clue": "Chana ___",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Empire whose capital was Nineveh",
+    "enumeration": "7"
+   },
+   {
+    "number": 31,
+    "clue": "Flick through a feed",
+    "enumeration": "6"
+   },
+   {
+    "number": 33,
+    "clue": "Not the latter",
+    "enumeration": "6"
+   },
+   {
+    "number": 36,
+    "clue": "Talks up",
+    "enumeration": "5"
+   },
+   {
+    "number": 37,
+    "clue": "Holiday haul for the cast?",
+    "enumeration": "13",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 17
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
+   },
+   {
+    "number": 40,
+    "clue": "Eagle's high-rise",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Largest hot desert",
+    "enumeration": "6"
+   },
+   {
+    "number": 42,
+    "clue": "Stacked stones on a hiking trail",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Topped with a scoop",
+    "enumeration": "1 2 4"
+   },
+   {
+    "number": 48,
+    "clue": "Home screen tile",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Santa's warning to the naughty?",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 17
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 56
+     }
+    ]
+   },
+   {
+    "number": 52,
+    "clue": "\"Field of Dreams\" state",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "52-Across neighbor: Abbr.",
+    "enumeration": "3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 55,
+    "clue": "Joint with a cap",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Sounds familiar ... as four festive answers here do, read aloud",
+    "enumeration": "5 1 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 17
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 37
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 61,
+    "clue": "Leatherworker's piercer",
+    "enumeration": "3"
+   },
+   {
+    "number": 62,
+    "clue": "Enemies-to-lovers and others",
+    "enumeration": "6"
+   },
+   {
+    "number": 63,
+    "clue": "As well",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "What overtime breaks",
+    "enumeration": "3"
+   },
+   {
+    "number": 65,
+    "clue": "Body with 100 members",
+    "enumeration": "6"
+   },
+   {
+    "number": 66,
+    "clue": "Six-pack",
+    "enumeration": "3"
+   },
+   {
+    "number": 67,
+    "clue": "Treebeard, for one",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "\"I thought of it first!\"",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 2,
+    "clue": "Evaluate, as storm damage",
+    "enumeration": "6"
+   },
+   {
+    "number": 3,
+    "clue": "Colossal-head carvers of Mexico",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Rook's sound",
+    "enumeration": "3"
+   },
+   {
+    "number": 5,
+    "clue": "Put on TV",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Format for English papers",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Drums heard with a sitar",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Social media update",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Studio output",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Utterly awful, with \"the\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "Off the suspect list",
+    "enumeration": "5 3"
+   },
+   {
+    "number": 12,
+    "clue": "Green gems from Colombia",
+    "enumeration": "8"
+   },
+   {
+    "number": 18,
+    "clue": "Bud",
+    "enumeration": "3"
+   },
+   {
+    "number": 20,
+    "clue": "Posh London district of \"Bridgerton\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 23,
+    "clue": "Pair in a llama",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Issue",
+    "enumeration": "7"
+   },
+   {
+    "number": 26,
+    "clue": "Ireland, in Irish",
+    "enumeration": "4"
+   },
+   {
+    "number": 27,
+    "clue": "Roughs it, in a way",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Whites of the eyes",
+    "enumeration": "7"
+   },
+   {
+    "number": 32,
+    "clue": "Went wild",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 34,
+    "clue": "Stat a closer wants low",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Fixer-upper's overhaul",
+    "enumeration": "5"
+   },
+   {
+    "number": 37,
+    "clue": "Long Beach and Rotterdam",
+    "enumeration": "8"
+   },
+   {
+    "number": 38,
+    "clue": "Line you shouldn't cross?",
+    "enumeration": "8"
+   },
+   {
+    "number": 39,
+    "clue": "Clearance",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Amazon fruit",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Phase out, as a law",
+    "enumeration": "6"
+   },
+   {
+    "number": 45,
+    "clue": "Rococo",
+    "enumeration": "6"
+   },
+   {
+    "number": 46,
+    "clue": "Attracted, as a crowd",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 47,
+    "clue": "Lace hole",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "Rent out",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Go out, as the tide",
+    "enumeration": "3"
+   },
+   {
+    "number": 53,
+    "clue": "Author of many limericks: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Honor roll figure",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Pilot's announcement, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Soft, arcing shot",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "Word before Angeles or Cabos",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "WRAPBATTLE",
+   "ESCAPECLAUS",
+   "STAGEPRESENTS",
+   "YULEBESORRY"
+  ],
+  "revealer": "RINGSABELL",
+  "mechanism": "Wacky changes: sound change",
+  "tier": 3
+ }
+}
