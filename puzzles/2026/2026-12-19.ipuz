@@ -1,0 +1,964 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Times Change",
+ "author": "Crossbot",
+ "date": "12/19/2026",
+ "difficulty": "Saturday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "#",
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   "#"
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   16,
+   0,
+   0,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   18,
+   0,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   "#",
+   "#",
+   20,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   21,
+   22,
+   0,
+   0,
+   "#",
+   23,
+   24,
+   0,
+   0,
+   0,
+   25,
+   26
+  ],
+  [
+   "#",
+   27,
+   28,
+   0,
+   0,
+   0,
+   "#",
+   29,
+   0,
+   0,
+   0,
+   "#",
+   30,
+   0,
+   0
+  ],
+  [
+   31,
+   0,
+   0,
+   0,
+   0,
+   0,
+   32,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0
+  ],
+  [
+   34,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   35,
+   0,
+   0,
+   "#",
+   "#",
+   36,
+   0,
+   0,
+   0
+  ],
+  [
+   37,
+   0,
+   0,
+   "#",
+   38,
+   39,
+   0,
+   0,
+   0,
+   40,
+   41,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   42,
+   0,
+   0,
+   "#",
+   43,
+   0,
+   0,
+   0,
+   "#",
+   44,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   45,
+   0,
+   0,
+   46,
+   0,
+   0,
+   0,
+   "#",
+   47,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   48,
+   0,
+   0,
+   "#",
+   "#",
+   49,
+   0,
+   0,
+   "#",
+   50,
+   51,
+   52,
+   53
+  ],
+  [
+   "#",
+   54,
+   0,
+   0,
+   0,
+   55,
+   56,
+   0,
+   0,
+   0,
+   57,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   58,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   59,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   60,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   61,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "C",
+   "T",
+   "I",
+   "N",
+   "#",
+   "B",
+   "I",
+   "R",
+   "D",
+   "N",
+   "E",
+   "S",
+   "T",
+   "#"
+  ],
+  [
+   "S",
+   "L",
+   "I",
+   "M",
+   "Y",
+   "#",
+   "A",
+   "L",
+   "O",
+   "U",
+   "E",
+   "T",
+   "T",
+   "E",
+   "#"
+  ],
+  [
+   "K",
+   "E",
+   "E",
+   "P",
+   "U",
+   "P",
+   "W",
+   "I",
+   "T",
+   "H",
+   "T",
+   "H",
+   "E",
+   "X",
+   "#"
+  ],
+  [
+   "S",
+   "O",
+   "D",
+   "A",
+   "#",
+   "A",
+   "D",
+   "A",
+   "#",
+   "#",
+   "F",
+   "I",
+   "E",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "N",
+   "A",
+   "R",
+   "Y",
+   "#",
+   "F",
+   "U",
+   "L",
+   "C",
+   "R",
+   "U",
+   "M"
+  ],
+  [
+   "#",
+   "S",
+   "C",
+   "E",
+   "N",
+   "E",
+   "#",
+   "D",
+   "E",
+   "S",
+   "I",
+   "#",
+   "C",
+   "P",
+   "A"
+  ],
+  [
+   "F",
+   "A",
+   "L",
+   "L",
+   "O",
+   "N",
+   "H",
+   "A",
+   "R",
+   "D",
+   "X",
+   "#",
+   "L",
+   "T",
+   "D"
+  ],
+  [
+   "O",
+   "L",
+   "E",
+   "S",
+   "#",
+   "#",
+   "O",
+   "F",
+   "A",
+   "#",
+   "#",
+   "T",
+   "E",
+   "A",
+   "R"
+  ],
+  [
+   "G",
+   "U",
+   "M",
+   "#",
+   "F",
+   "O",
+   "R",
+   "O",
+   "L",
+   "D",
+   "X",
+   "S",
+   "A",
+   "K",
+   "E"
+  ],
+  [
+   "U",
+   "T",
+   "E",
+   "#",
+   "L",
+   "A",
+   "S",
+   "E",
+   "#",
+   "L",
+   "I",
+   "T",
+   "R",
+   "E",
+   "#"
+  ],
+  [
+   "P",
+   "E",
+   "N",
+   "R",
+   "O",
+   "S",
+   "E",
+   "#",
+   "L",
+   "I",
+   "S",
+   "A",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "T",
+   "A",
+   "U",
+   "#",
+   "#",
+   "E",
+   "O",
+   "N",
+   "#",
+   "T",
+   "Y",
+   "R",
+   "A"
+  ],
+  [
+   "#",
+   "S",
+   "I",
+   "G",
+   "N",
+   "O",
+   "F",
+   "T",
+   "H",
+   "E",
+   "T",
+   "I",
+   "M",
+   "E",
+   "S"
+  ],
+  [
+   "#",
+   "A",
+   "N",
+   "E",
+   "C",
+   "D",
+   "A",
+   "T",
+   "A",
+   "#",
+   "M",
+   "O",
+   "C",
+   "A",
+   "P"
+  ],
+  [
+   "#",
+   "W",
+   "E",
+   "R",
+   "E",
+   "E",
+   "V",
+   "E",
+   "N",
+   "#",
+   "S",
+   "N",
+   "A",
+   "P",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Myosin's partner in muscle",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Cup of twigs on a branch",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 14,
+    "clue": "Like a slug's trail",
+    "enumeration": "5"
+   },
+   {
+    "number": 15,
+    "clue": "French-Canadian song in which a lark gets plucked",
+    "enumeration": "8"
+   },
+   {
+    "number": 16,
+    "clue": "Finally ditch one's flip phone, say",
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 38
+     },
+     {
+      "direction": "Across",
+      "number": 54
+     }
+    ]
+   },
+   {
+    "number": 18,
+    "clue": "Pop",
+    "enumeration": "4"
+   },
+   {
+    "number": 19,
+    "clue": "Toothpaste-approving org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 20,
+    "clue": "Shakespearean \"For shame!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 21,
+    "clue": "Not one, folksily",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Turning point?",
+    "enumeration": "7"
+   },
+   {
+    "number": 27,
+    "clue": "Part of an act",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "Arnaz of \"I Love Lucy\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Return specialist: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Go from flush to broke",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 38
+     },
+     {
+      "direction": "Across",
+      "number": 54
+     }
+    ]
+   },
+   {
+    "number": 33,
+    "clue": "Inc., in London",
+    "enumeration": "3"
+   },
+   {
+    "number": 34,
+    "clue": "Shouts at a flamenco show",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "\"Confessions ___ Shopaholic\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "Spree",
+    "enumeration": "4"
+   },
+   {
+    "number": 37,
+    "clue": "Trident or Orbit",
+    "enumeration": "3"
+   },
+   {
+    "number": 38,
+    "clue": "Why some revisit childhood haunts",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 54
+     }
+    ]
+   },
+   {
+    "number": 42,
+    "clue": "Aussie pickup",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "Zap, as a tattoo",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "About 1.76 imperial pints",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Impossible-staircase co-creator Roger",
+    "enumeration": "7"
+   },
+   {
+    "number": 47,
+    "clue": "Simpson with a saxophone",
+    "enumeration": "4"
+   },
+   {
+    "number": 48,
+    "clue": "Symbol for torque",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Billion years, to a geologist",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "Model Banks",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Telling trend, or what three answers here contain",
+    "enumeration": "4 2 3 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 38
+     }
+    ]
+   },
+   {
+    "number": 58,
+    "clue": "Stories passed off as statistics",
+    "enumeration": "8"
+   },
+   {
+    "number": 59,
+    "clue": "Gollum-making tech, briefly",
+    "enumeration": "5"
+   },
+   {
+    "number": 60,
+    "clue": "\"That squares us\"",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 61,
+    "clue": "Poetry-slam applause",
+    "enumeration": "5"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Questions",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Queen of the Nile, for short",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "Knotted, as a score",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Seats, as a jury",
+    "enumeration": "8"
+   },
+   {
+    "number": 5,
+    "clue": "Sch. on Washington Square",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Racy, as a limerick",
+    "enumeration": "5"
+   },
+   {
+    "number": 7,
+    "clue": "Hip bones",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Balderdash",
+    "enumeration": "3"
+   },
+   {
+    "number": 9,
+    "clue": "\"Tell me something I don't know\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Streamer of \"Squid Game\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 11,
+    "clue": "Protestant work ___",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Give a wide berth",
+    "enumeration": "5 5"
+   },
+   {
+    "number": 13,
+    "clue": "Nickname for a Lone Star cowpoke",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "( or ), informally",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Year, in Yucatán",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Like many barn cats",
+    "enumeration": "5"
+   },
+   {
+    "number": 24,
+    "clue": "Forex code for the greenback",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "Absorption, as of oxygen by the blood",
+    "enumeration": "6"
+   },
+   {
+    "number": 26,
+    "clue": "Sierra ___ Occidental",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Fire 21 guns for",
+    "enumeration": "6"
+   },
+   {
+    "number": 28,
+    "clue": "Forty-niner's daughter, in song",
+    "enumeration": "10"
+   },
+   {
+    "number": 29,
+    "clue": "Willem of \"Poor Things\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 31,
+    "clue": "Get misty, as glasses",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Driveway hoops contest spelled out miss by miss",
+    "enumeration": "5"
+   },
+   {
+    "number": 36,
+    "clue": "Park Street or Harvard, in Boston",
+    "enumeration": "1 7"
+   },
+   {
+    "number": 38,
+    "clue": "Ruffle, or leave in a huff",
+    "enumeration": "7"
+   },
+   {
+    "number": 39,
+    "clue": "Pan-American org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Football front four, briefly",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Greek letters after nus",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Party that gets out of hand",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "Lindsay of \"Freakier Friday\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Kitchen addition?",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "Hit with a chorus acted out by arms",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Bring in, as wheat",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Egyptian cobras",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Cutting remark?",
+    "enumeration": "3"
+   },
+   {
+    "number": 55,
+    "clue": "Keats's \"To Autumn,\" e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Top pick, in slang",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "Brand protections: Abbr.",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "KEEPUPWITHTHE",
+   "FALLONHARD",
+   "FOROLDSAKE"
+  ],
+  "revealer": "SIGNOFTHETIMES",
+  "mechanism": "Grid structure: letter for symbol",
+  "tier": 4
+ }
+}
