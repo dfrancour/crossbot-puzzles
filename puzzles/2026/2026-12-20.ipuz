@@ -1,0 +1,1899 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Flip Side",
+ "author": "Crossbot",
+ "date": "12/20/2026",
+ "difficulty": "Sunday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 21,
+  "height": 21
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   "#",
+   9,
+   10,
+   11,
+   12,
+   "#",
+   "#",
+   13,
+   14,
+   15,
+   16
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   19,
+   "#",
+   20,
+   0,
+   0,
+   0,
+   "#",
+   21,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   22,
+   0,
+   0,
+   0,
+   23,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   24,
+   0,
+   0,
+   0,
+   "#",
+   25,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   26,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   27,
+   0,
+   0,
+   28,
+   0,
+   0,
+   0,
+   0,
+   29,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   30,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   31,
+   0,
+   0,
+   "#",
+   32,
+   0,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   34,
+   35,
+   36,
+   37,
+   "#",
+   "#",
+   38,
+   39,
+   0,
+   "#",
+   "#",
+   40,
+   41,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   42,
+   43,
+   44,
+   45,
+   "#",
+   46,
+   0,
+   0,
+   47,
+   48,
+   0,
+   0,
+   "#",
+   49,
+   50,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   52,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   53,
+   0,
+   0,
+   "#",
+   54,
+   55,
+   56,
+   57,
+   58
+  ],
+  [
+   59,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0,
+   0,
+   "#",
+   61,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   63,
+   0,
+   0,
+   0,
+   0,
+   64,
+   0,
+   0,
+   "#",
+   "#",
+   65,
+   0,
+   0,
+   "#",
+   "#",
+   66,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   67,
+   0,
+   0,
+   "#",
+   68,
+   0,
+   0,
+   0,
+   69,
+   70,
+   0,
+   0,
+   0,
+   71,
+   72,
+   0,
+   0,
+   "#",
+   73,
+   0,
+   0
+  ],
+  [
+   74,
+   0,
+   0,
+   75,
+   0,
+   0,
+   "#",
+   "#",
+   76,
+   0,
+   0,
+   "#",
+   "#",
+   77,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0,
+   0
+  ],
+  [
+   79,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   80,
+   81,
+   0,
+   0,
+   "#",
+   82,
+   83,
+   0,
+   0,
+   "#",
+   84,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   85,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   86,
+   0,
+   0,
+   0,
+   87,
+   0,
+   0,
+   0,
+   0,
+   88,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   89,
+   90,
+   0,
+   0,
+   "#",
+   91,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   92,
+   0,
+   0,
+   0
+  ],
+  [
+   93,
+   94,
+   95,
+   96,
+   0,
+   0,
+   "#",
+   "#",
+   97,
+   0,
+   0,
+   "#",
+   "#",
+   98,
+   0,
+   0,
+   99,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   100,
+   0,
+   0,
+   0,
+   "#",
+   101,
+   102,
+   103,
+   0,
+   "#",
+   104,
+   105,
+   106,
+   "#",
+   "#",
+   "#",
+   107,
+   108,
+   109,
+   110,
+   "#"
+  ],
+  [
+   111,
+   0,
+   0,
+   0,
+   112,
+   0,
+   0,
+   0,
+   0,
+   113,
+   0,
+   0,
+   0,
+   114,
+   "#",
+   115,
+   0,
+   0,
+   0,
+   0,
+   116
+  ],
+  [
+   117,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   118,
+   0,
+   0,
+   0,
+   "#",
+   119,
+   0,
+   0,
+   120,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   121,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   122,
+   0,
+   0,
+   0,
+   "#",
+   123,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   124,
+   0,
+   0,
+   0
+  ],
+  [
+   125,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   126,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   127,
+   0,
+   0,
+   0,
+   "#",
+   128,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "S",
+   "A",
+   "C",
+   "S",
+   "#",
+   "A",
+   "S",
+   "I",
+   "S",
+   "#",
+   "#",
+   "C",
+   "R",
+   "O",
+   "P",
+   "#",
+   "#",
+   "N",
+   "E",
+   "A",
+   "R"
+  ],
+  [
+   "U",
+   "V",
+   "E",
+   "A",
+   "#",
+   "T",
+   "U",
+   "T",
+   "T",
+   "I",
+   "#",
+   "L",
+   "E",
+   "N",
+   "A",
+   "#",
+   "N",
+   "O",
+   "R",
+   "S",
+   "E"
+  ],
+  [
+   "M",
+   "A",
+   "L",
+   "L",
+   "S",
+   "T",
+   "R",
+   "E",
+   "E",
+   "T",
+   "#",
+   "O",
+   "P",
+   "T",
+   "S",
+   "#",
+   "S",
+   "C",
+   "R",
+   "I",
+   "P"
+  ],
+  [
+   "O",
+   "N",
+   "L",
+   "O",
+   "A",
+   "N",
+   "#",
+   "M",
+   "I",
+   "L",
+   "D",
+   "G",
+   "O",
+   "O",
+   "S",
+   "E",
+   "C",
+   "H",
+   "A",
+   "S",
+   "E"
+  ],
+  [
+   "#",
+   "T",
+   "O",
+   "N",
+   "S",
+   "#",
+   "#",
+   "#",
+   "N",
+   "L",
+   "E",
+   "#",
+   "S",
+   "P",
+   "E",
+   "X",
+   "#",
+   "E",
+   "T",
+   "A",
+   "L"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "H",
+   "O",
+   "O",
+   "F",
+   "#",
+   "#",
+   "L",
+   "E",
+   "T",
+   "#",
+   "#",
+   "E",
+   "S",
+   "S",
+   "A",
+   "Y",
+   "S"
+  ],
+  [
+   "I",
+   "D",
+   "E",
+   "A",
+   "#",
+   "O",
+   "R",
+   "I",
+   "E",
+   "N",
+   "T",
+   "S",
+   "#",
+   "C",
+   "O",
+   "C",
+   "A",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "M",
+   "I",
+   "N",
+   "D",
+   "C",
+   "H",
+   "I",
+   "L",
+   "L",
+   "F",
+   "A",
+   "C",
+   "T",
+   "O",
+   "R",
+   "#",
+   "L",
+   "E",
+   "G",
+   "O",
+   "S"
+  ],
+  [
+   "A",
+   "S",
+   "T",
+   "I",
+   "R",
+   "#",
+   "S",
+   "L",
+   "I",
+   "T",
+   "#",
+   "A",
+   "O",
+   "N",
+   "E",
+   "#",
+   "T",
+   "R",
+   "I",
+   "B",
+   "E"
+  ],
+  [
+   "C",
+   "A",
+   "R",
+   "N",
+   "E",
+   "G",
+   "I",
+   "E",
+   "#",
+   "#",
+   "A",
+   "P",
+   "E",
+   "#",
+   "#",
+   "B",
+   "E",
+   "R",
+   "G",
+   "E",
+   "R"
+  ],
+  [
+   "P",
+   "R",
+   "E",
+   "#",
+   "P",
+   "E",
+   "T",
+   "R",
+   "I",
+   "F",
+   "I",
+   "E",
+   "D",
+   "M",
+   "O",
+   "O",
+   "D",
+   "#",
+   "A",
+   "L",
+   "E"
+  ],
+  [
+   "R",
+   "R",
+   "A",
+   "T",
+   "E",
+   "D",
+   "#",
+   "#",
+   "S",
+   "A",
+   "D",
+   "#",
+   "#",
+   "A",
+   "U",
+   "G",
+   "R",
+   "A",
+   "T",
+   "I",
+   "N"
+  ],
+  [
+   "O",
+   "A",
+   "T",
+   "H",
+   "S",
+   "#",
+   "E",
+   "M",
+   "I",
+   "R",
+   "#",
+   "I",
+   "P",
+   "O",
+   "S",
+   "#",
+   "I",
+   "L",
+   "O",
+   "S",
+   "E"
+  ],
+  [
+   "S",
+   "Y",
+   "S",
+   "C",
+   "O",
+   "#",
+   "C",
+   "A",
+   "T",
+   "C",
+   "H",
+   "F",
+   "O",
+   "R",
+   "T",
+   "Y",
+   "M",
+   "I",
+   "N",
+   "K",
+   "S"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "L",
+   "I",
+   "O",
+   "N",
+   "#",
+   "R",
+   "U",
+   "S",
+   "T",
+   "I",
+   "E",
+   "R",
+   "#",
+   "A",
+   "S",
+   "S",
+   "T"
+  ],
+  [
+   "R",
+   "A",
+   "P",
+   "I",
+   "E",
+   "R",
+   "#",
+   "#",
+   "S",
+   "Y",
+   "N",
+   "#",
+   "#",
+   "S",
+   "D",
+   "S",
+   "U",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "E",
+   "C",
+   "O",
+   "N",
+   "#",
+   "O",
+   "B",
+   "I",
+   "E",
+   "#",
+   "C",
+   "P",
+   "I",
+   "#",
+   "#",
+   "#",
+   "R",
+   "A",
+   "K",
+   "E",
+   "#"
+  ],
+  [
+   "M",
+   "A",
+   "S",
+   "H",
+   "I",
+   "N",
+   "G",
+   "M",
+   "A",
+   "C",
+   "H",
+   "I",
+   "N",
+   "E",
+   "#",
+   "B",
+   "I",
+   "S",
+   "T",
+   "R",
+   "O"
+  ],
+  [
+   "O",
+   "C",
+   "E",
+   "A",
+   "N",
+   "#",
+   "I",
+   "D",
+   "L",
+   "E",
+   "#",
+   "U",
+   "P",
+   "S",
+   "I",
+   "D",
+   "E",
+   "D",
+   "O",
+   "W",
+   "N"
+  ],
+  [
+   "V",
+   "I",
+   "A",
+   "L",
+   "S",
+   "#",
+   "R",
+   "U",
+   "E",
+   "D",
+   "#",
+   "S",
+   "U",
+   "T",
+   "R",
+   "A",
+   "#",
+   "O",
+   "W",
+   "I",
+   "E"
+  ],
+  [
+   "E",
+   "A",
+   "S",
+   "E",
+   "#",
+   "#",
+   "L",
+   "E",
+   "D",
+   "E",
+   "#",
+   "#",
+   "T",
+   "H",
+   "E",
+   "Y",
+   "#",
+   "I",
+   "N",
+   "N",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Pouches in anatomy",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Without a warranty",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Cut, as a photo",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Within walking distance",
+    "enumeration": "4"
+   },
+   {
+    "number": 17,
+    "clue": "Eye layer that includes the iris",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "All together, on a score",
+    "enumeration": "5"
+   },
+   {
+    "number": 20,
+    "clue": "Horne who sang \"Stormy Weather\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Like Odin and Thor",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "*Shopping district whose stocks sit on shelves?",
+    "enumeration": "10",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 24,
+    "clue": "Elects",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Pay at company stores",
+    "enumeration": "5"
+   },
+   {
+    "number": 26,
+    "clue": "Lent out, as a museum piece",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 27,
+    "clue": "*Gentle pursuit of a honker?",
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 30,
+    "clue": "Heaps",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Phillies' div.",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Eyeglasses, in ad-speak",
+    "enumeration": "4"
+   },
+   {
+    "number": 33,
+    "clue": "Citation shortcut",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Horseshoe's place",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Net result?",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Attempts",
+    "enumeration": "6"
+   },
+   {
+    "number": 42,
+    "clue": "Brainchild",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "Gives new hires the lay of the land",
+    "enumeration": "7"
+   },
+   {
+    "number": 49,
+    "clue": "Leaf chewed in the Andes",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "*Gauge of how relaxed one's thoughts are?",
+    "enumeration": "15",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 54,
+    "clue": "Bricks for builders under ten",
+    "enumeration": "5"
+   },
+   {
+    "number": 59,
+    "clue": "Up and about",
+    "enumeration": "5"
+   },
+   {
+    "number": 60,
+    "clue": "Pencil skirt feature",
+    "enumeration": "4"
+   },
+   {
+    "number": 61,
+    "clue": "Excellent",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "\"Survivor\" team",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Andrew who built a famous hall",
+    "enumeration": "8"
+   },
+   {
+    "number": 65,
+    "clue": "Primate without a tail",
+    "enumeration": "3"
+   },
+   {
+    "number": 66,
+    "clue": "French shepherd",
+    "enumeration": "6"
+   },
+   {
+    "number": 67,
+    "clue": "Lead-in to \"owned\" at a car lot",
+    "enumeration": "3"
+   },
+   {
+    "number": 68,
+    "clue": "*State of being scared stiff?",
+    "enumeration": "13",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 73,
+    "clue": "Stout's cousin",
+    "enumeration": "3"
+   },
+   {
+    "number": 74,
+    "clue": "Like every Tarantino feature",
+    "enumeration": "1-5"
+   },
+   {
+    "number": 76,
+    "clue": "Low",
+    "enumeration": "3"
+   },
+   {
+    "number": 77,
+    "clue": "Topped with browned cheese and crumbs",
+    "enumeration": "2 6"
+   },
+   {
+    "number": 79,
+    "clue": "Words said with a raised right hand",
+    "enumeration": "5"
+   },
+   {
+    "number": 80,
+    "clue": "Title that shares a root with \"admiral\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 82,
+    "clue": "Market debuts, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 84,
+    "clue": "\"Okay, you win\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 85,
+    "clue": "Big food distributor to restaurants",
+    "enumeration": "5"
+   },
+   {
+    "number": 86,
+    "clue": "*Trap enough critters for a fur coat?",
+    "enumeration": "15",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 89,
+    "clue": "Detroit pro",
+    "enumeration": "4"
+   },
+   {
+    "number": 91,
+    "clue": "More out of practice",
+    "enumeration": "7"
+   },
+   {
+    "number": 92,
+    "clue": "Coach's No. 2: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 93,
+    "clue": "Musketeer's blade",
+    "enumeration": "6"
+   },
+   {
+    "number": 97,
+    "clue": "Abbr. linking \"big\" and \"large\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 98,
+    "clue": "Sch. whose teams are the Aztecs",
+    "enumeration": "4"
+   },
+   {
+    "number": 100,
+    "clue": "Supply-and-demand class, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 101,
+    "clue": "Off-Broadway's answer to the Tony",
+    "enumeration": "4"
+   },
+   {
+    "number": 104,
+    "clue": "Inflation stat: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 107,
+    "clue": "Cad",
+    "enumeration": "4"
+   },
+   {
+    "number": 111,
+    "clue": "*Kitchen gadget that does the spuds?",
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 119
+     }
+    ]
+   },
+   {
+    "number": 115,
+    "clue": "Spot for steak frites",
+    "enumeration": "6"
+   },
+   {
+    "number": 117,
+    "clue": "Swell place?",
+    "enumeration": "5"
+   },
+   {
+    "number": 118,
+    "clue": "Like a car at a red light",
+    "enumeration": "4"
+   },
+   {
+    "number": 119,
+    "clue": "Topsy-turvy, like one letter in each starred answer",
+    "enumeration": "6-4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 22
+     },
+     {
+      "direction": "Across",
+      "number": 27
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     },
+     {
+      "direction": "Across",
+      "number": 86
+     },
+     {
+      "direction": "Across",
+      "number": 111
+     }
+    ]
+   },
+   {
+    "number": 121,
+    "clue": "Lab tubes",
+    "enumeration": "5"
+   },
+   {
+    "number": 122,
+    "clue": "Regretted",
+    "enumeration": "4"
+   },
+   {
+    "number": 123,
+    "clue": "Buddhist text",
+    "enumeration": "5"
+   },
+   {
+    "number": 124,
+    "clue": "Hurt that's fixed with a kiss",
+    "enumeration": "4"
+   },
+   {
+    "number": 125,
+    "clue": "Facility",
+    "enumeration": "4"
+   },
+   {
+    "number": 126,
+    "clue": "It shouldn't be buried, per journalists",
+    "enumeration": "4"
+   },
+   {
+    "number": 127,
+    "clue": "Pronoun that can be singular or plural",
+    "enumeration": "4"
+   },
+   {
+    "number": 128,
+    "clue": "Places with keys at the front desk",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Heavyweight sport of Japan",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Before, in Bordeaux",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Instrument played between the knees",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Place for a blowout",
+    "enumeration": "5"
+   },
+   {
+    "number": 5,
+    "clue": "Abbr. before a recipient's name",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Spanish word for south",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Couple in the gossip pages",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Oktoberfest mug",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Dutch shoe, or a drain problem",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "Share again on social media",
+    "enumeration": "6"
+   },
+   {
+    "number": 11,
+    "clue": "Leading",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Out of style",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Nights in Spain",
+    "enumeration": "6"
+   },
+   {
+    "number": 14,
+    "clue": "List of a book's corrections",
+    "enumeration": "6"
+   },
+   {
+    "number": 15,
+    "clue": "Hypocrite's instruction, after \"Do\"",
+    "enumeration": "2 1 3"
+   },
+   {
+    "number": 16,
+    "clue": "Turns off",
+    "enumeration": "6"
+   },
+   {
+    "number": 19,
+    "clue": "\"___ never work!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "White House security grp.",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "Pageant wear",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Where a river fans out",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "C-suite type",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Reaction to a sparkly ring",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "Ominous tag after \"It's finally over\"",
+    "enumeration": "2 2 2"
+   },
+   {
+    "number": 37,
+    "clue": "Packing peanuts, e.g.",
+    "enumeration": "6"
+   },
+   {
+    "number": 39,
+    "clue": "Key to getting out?",
+    "enumeration": "6"
+   },
+   {
+    "number": 41,
+    "clue": "Margarita glass feature",
+    "enumeration": "6 3"
+   },
+   {
+    "number": 42,
+    "clue": "Space-gray Apple desktops, discontinued in 2021",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 43,
+    "clue": "Total mess",
+    "enumeration": "8"
+   },
+   {
+    "number": 44,
+    "clue": "Asks on bended knee",
+    "enumeration": "8"
+   },
+   {
+    "number": 45,
+    "clue": "Tennis score after deuce",
+    "enumeration": "4"
+   },
+   {
+    "number": 47,
+    "clue": "Giants QB with two Super Bowl MVPs",
+    "enumeration": "3"
+   },
+   {
+    "number": 48,
+    "clue": "Digital collectible, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Point against",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "Smelter's raw material",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "Bottom of a desert boot",
+    "enumeration": "5 4"
+   },
+   {
+    "number": 53,
+    "clue": "Followed, as the line",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Go astray",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Units for carbon emissions",
+    "enumeration": "8"
+   },
+   {
+    "number": 57,
+    "clue": "Cleopatra's Needles, e.g.",
+    "enumeration": "8"
+   },
+   {
+    "number": 58,
+    "clue": "Most tranquil",
+    "enumeration": "8"
+   },
+   {
+    "number": 64,
+    "clue": "High school equivalency test, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 65,
+    "clue": "Assistance",
+    "enumeration": "3"
+   },
+   {
+    "number": 66,
+    "clue": "Peat source",
+    "enumeration": "3"
+   },
+   {
+    "number": 69,
+    "clue": "\"Is that so?\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 70,
+    "clue": "Something very different",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 71,
+    "clue": "Polynesian people of New Zealand",
+    "enumeration": "6"
+   },
+   {
+    "number": 72,
+    "clue": "Showed the door",
+    "enumeration": "6"
+   },
+   {
+    "number": 75,
+    "clue": "Cannabis compound, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 78,
+    "clue": "Other things, in Latin",
+    "enumeration": "4"
+   },
+   {
+    "number": 80,
+    "clue": "Lead-in to tourism",
+    "enumeration": "3"
+   },
+   {
+    "number": 81,
+    "clue": "Staff, as a booth",
+    "enumeration": "3"
+   },
+   {
+    "number": 82,
+    "clue": "Contingencies",
+    "enumeration": "3"
+   },
+   {
+    "number": 83,
+    "clue": "Kitty",
+    "enumeration": "3"
+   },
+   {
+    "number": 87,
+    "clue": "Gut feeling",
+    "enumeration": "5"
+   },
+   {
+    "number": 88,
+    "clue": "A decade has ten: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 90,
+    "clue": "Press",
+    "enumeration": "4"
+   },
+   {
+    "number": 93,
+    "clue": "Take off, as a stain",
+    "enumeration": "6"
+   },
+   {
+    "number": 94,
+    "clue": "Thorny tree of the savanna",
+    "enumeration": "6"
+   },
+   {
+    "number": 95,
+    "clue": "Impersonate",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 96,
+    "clue": "Wolf",
+    "enumeration": "6"
+   },
+   {
+    "number": 97,
+    "clue": "Closed, as a deal",
+    "enumeration": "6"
+   },
+   {
+    "number": 99,
+    "clue": "Brendon of Panic! at the Disco",
+    "enumeration": "4"
+   },
+   {
+    "number": 102,
+    "clue": "Breaker at the 2024 Paris Olympics",
+    "enumeration": "5"
+   },
+   {
+    "number": 103,
+    "clue": "Expectant mom's \"Any day now!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 105,
+    "clue": "Name of the WWII-era pope",
+    "enumeration": "4"
+   },
+   {
+    "number": 106,
+    "clue": "Two cents",
+    "enumeration": "5"
+   },
+   {
+    "number": 108,
+    "clue": "\"Same here\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 109,
+    "clue": "Koreatown, familiarly",
+    "enumeration": "5"
+   },
+   {
+    "number": 110,
+    "clue": "Physicist Schrödinger",
+    "enumeration": "5"
+   },
+   {
+    "number": 112,
+    "clue": "Connections that get you places",
+    "enumeration": "3"
+   },
+   {
+    "number": 113,
+    "clue": "Give up, as territory",
+    "enumeration": "4"
+   },
+   {
+    "number": 114,
+    "clue": "Book with Purim's story: Abbr.",
+    "enumeration": "4"
+   },
+   {
+    "number": 115,
+    "clue": "Cake occasion, informally",
+    "enumeration": "4"
+   },
+   {
+    "number": 116,
+    "clue": "Singles",
+    "enumeration": "4"
+   },
+   {
+    "number": 120,
+    "clue": "What a parking ticket may raise",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "MALLSTREET",
+   "MILDGOOSECHASE",
+   "MINDCHILLFACTOR",
+   "PETRIFIEDMOOD",
+   "CATCHFORTYMINKS",
+   "MASHINGMACHINE"
+  ],
+  "revealer": "UPSIDEDOWN",
+  "mechanism": "Wacky changes: change one letter to another",
+  "tier": 3
+ }
+}
