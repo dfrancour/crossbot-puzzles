@@ -1,0 +1,1009 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Spin Doctors",
+ "author": "Crossbot",
+ "date": "12/21/2026",
+ "difficulty": "Monday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   "#",
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   "#"
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   16,
+   0,
+   0,
+   0,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   18,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   0,
+   20
+  ],
+  [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   0,
+   "#",
+   27,
+   28,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   29,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   30,
+   0,
+   0,
+   "#",
+   31,
+   0,
+   0,
+   0
+  ],
+  [
+   32,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   33,
+   0,
+   0,
+   34,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   35,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   36,
+   0,
+   0,
+   "#",
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   42,
+   43,
+   0,
+   0,
+   "#",
+   44,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   45,
+   46,
+   47,
+   48,
+   "#",
+   49,
+   0,
+   0,
+   50,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   52,
+   0,
+   0,
+   "#",
+   53,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   54,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   55,
+   56,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   57,
+   0,
+   0,
+   0,
+   58,
+   0,
+   0,
+   0,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64
+  ],
+  [
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   67,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   68,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "R",
+   "E",
+   "S",
+   "H",
+   "O",
+   "T",
+   "#",
+   "R",
+   "A",
+   "N",
+   "C",
+   "H",
+   "O",
+   "S",
+   "#"
+  ],
+  [
+   "E",
+   "M",
+   "P",
+   "I",
+   "R",
+   "E",
+   "#",
+   "O",
+   "D",
+   "O",
+   "R",
+   "A",
+   "N",
+   "T",
+   "#"
+  ],
+  [
+   "D",
+   "I",
+   "A",
+   "M",
+   "O",
+   "N",
+   "D",
+   "J",
+   "U",
+   "B",
+   "I",
+   "L",
+   "E",
+   "E",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "A",
+   "O",
+   "L",
+   "#",
+   "B",
+   "I",
+   "C",
+   "E",
+   "P"
+  ],
+  [
+   "P",
+   "R",
+   "E",
+   "S",
+   "S",
+   "O",
+   "N",
+   "#",
+   "T",
+   "O",
+   "S",
+   "T",
+   "A",
+   "D",
+   "A"
+  ],
+  [
+   "D",
+   "E",
+   "R",
+   "E",
+   "K",
+   "J",
+   "E",
+   "T",
+   "E",
+   "R",
+   "#",
+   "E",
+   "R",
+   "S",
+   "O"
+  ],
+  [
+   "A",
+   "D",
+   "A",
+   "G",
+   "I",
+   "O",
+   "#",
+   "E",
+   "R",
+   "R",
+   "S",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "S",
+   "O",
+   "S",
+   "A",
+   "D",
+   "#",
+   "B",
+   "A",
+   "Y",
+   "#",
+   "W",
+   "H",
+   "E",
+   "A",
+   "T"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "S",
+   "O",
+   "A",
+   "R",
+   "#",
+   "F",
+   "I",
+   "A",
+   "S",
+   "C",
+   "O"
+  ],
+  [
+   "P",
+   "L",
+   "A",
+   "Y",
+   "#",
+   "D",
+   "R",
+   "Y",
+   "J",
+   "A",
+   "N",
+   "U",
+   "A",
+   "R",
+   "Y"
+  ],
+  [
+   "S",
+   "E",
+   "C",
+   "E",
+   "D",
+   "E",
+   "S",
+   "#",
+   "U",
+   "N",
+   "G",
+   "L",
+   "U",
+   "E",
+   "S"
+  ],
+  [
+   "L",
+   "A",
+   "T",
+   "H",
+   "E",
+   "#",
+   "C",
+   "A",
+   "D",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "D",
+   "O",
+   "U",
+   "B",
+   "L",
+   "E",
+   "J",
+   "E",
+   "O",
+   "P",
+   "A",
+   "R",
+   "D",
+   "Y"
+  ],
+  [
+   "#",
+   "I",
+   "N",
+   "D",
+   "I",
+   "A",
+   "N",
+   "A",
+   "#",
+   "U",
+   "R",
+   "B",
+   "A",
+   "N",
+   "A"
+  ],
+  [
+   "#",
+   "N",
+   "E",
+   "I",
+   "T",
+   "H",
+   "E",
+   "R",
+   "#",
+   "D",
+   "E",
+   "E",
+   "J",
+   "A",
+   "Y"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Filmed again",
+    "enumeration": "6"
+   },
+   {
+    "number": 7,
+    "clue": "Big spreads in the Southwest",
+    "enumeration": "7"
+   },
+   {
+    "number": 14,
+    "clue": "Rome or Britain, once",
+    "enumeration": "6"
+   },
+   {
+    "number": 15,
+    "clue": "Gas-leak smell additive",
+    "enumeration": "7"
+   },
+   {
+    "number": 16,
+    "clue": "*Celebration of a monarch's 60 years on the throne",
+    "enumeration": "7 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     }
+    ]
+   },
+   {
+    "number": 18,
+    "clue": "Early dial-up giant",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Gun show feature?",
+    "enumeration": "5"
+   },
+   {
+    "number": 21,
+    "clue": "Keep going despite setbacks",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 27,
+    "clue": "Crisp tortilla piled with toppings",
+    "enumeration": "7"
+   },
+   {
+    "number": 29,
+    "clue": "*Yankees captain who retired in 2014",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     }
+    ]
+   },
+   {
+    "number": 31,
+    "clue": "Jyn ___, \"Rogue One\" heroine",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "Slow movement, in music",
+    "enumeration": "6"
+   },
+   {
+    "number": 33,
+    "clue": "Slips up",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "\"How tragic!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 36,
+    "clue": "Chesapeake or Hudson",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Grain in most bread",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "Glide on thermals",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Total disaster",
+    "enumeration": "6"
+   },
+   {
+    "number": 45,
+    "clue": "Call made in a huddle",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "*Resolution that ends when February starts",
+    "enumeration": "3 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     }
+    ]
+   },
+   {
+    "number": 51,
+    "clue": "Leaves the union",
+    "enumeration": "7"
+   },
+   {
+    "number": 53,
+    "clue": "Separates, as stuck pages",
+    "enumeration": "7"
+   },
+   {
+    "number": 54,
+    "clue": "Woodturner's machine",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "Two-timing heel",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "*What the Fifth Amendment bars, or a quiz show's second round",
+    "enumeration": "6 8",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 68
+     }
+    ]
+   },
+   {
+    "number": 65,
+    "clue": "Jones who chased the Ark",
+    "enumeration": "7"
+   },
+   {
+    "number": 66,
+    "clue": "Champaign's twin city",
+    "enumeration": "6"
+   },
+   {
+    "number": 67,
+    "clue": "Not this one or that one",
+    "enumeration": "7"
+   },
+   {
+    "number": 68,
+    "clue": "Party record spinner, or what the initials of 16-, 29-, 49- and 57-Across sound like",
+    "enumeration": "6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     }
+    ]
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Ink color for losses",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Label that signed the Beatles",
+    "enumeration": "3"
+   },
+   {
+    "number": 3,
+    "clue": "Place to get a facial",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "\"Not ___ again!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 5,
+    "clue": "Gold, to Cortés",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Perfect score, once, in gymnastics",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Color de un tomate",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "What Hester Prynne's scarlet A stood for",
+    "enumeration": "8"
+   },
+   {
+    "number": 9,
+    "clue": "San Francisco's ___ Hill",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Babies' beds",
+    "enumeration": "5"
+   },
+   {
+    "number": 11,
+    "clue": "Rock salt, to a geologist",
+    "enumeration": "6"
+   },
+   {
+    "number": 12,
+    "clue": "Like a small garage",
+    "enumeration": "3-3"
+   },
+   {
+    "number": 13,
+    "clue": "Knights' horses",
+    "enumeration": "6"
+   },
+   {
+    "number": 17,
+    "clue": "Hans Christian Andersen, for one",
+    "enumeration": "4"
+   },
+   {
+    "number": 20,
+    "clue": "Word after Kung on a Chinese menu",
+    "enumeration": "3"
+   },
+   {
+    "number": 21,
+    "clue": "Palm Pilots and such",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Kitchen makeover, say",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Long stretches of history",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Sonic the Hedgehog's company",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Slides on ice",
+    "enumeration": "5"
+   },
+   {
+    "number": 26,
+    "clue": "Eye, to a Spaniard",
+    "enumeration": "3"
+   },
+   {
+    "number": 28,
+    "clue": "Bobby of the Bruins",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Misty-eyed",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Playground ride",
+    "enumeration": "5"
+   },
+   {
+    "number": 36,
+    "clue": "Nightlife around the pubs",
+    "enumeration": "3 5"
+   },
+   {
+    "number": 38,
+    "clue": "Thief's take",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Brother who sold his birthright",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Land unit",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Santa's sackful",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Verse of praise",
+    "enumeration": "3"
+   },
+   {
+    "number": 44,
+    "clue": "One doing the wave",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "Pumpkin spice drink, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Opening remarks",
+    "enumeration": "4-2"
+   },
+   {
+    "number": 47,
+    "clue": "First part of a musical",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 48,
+    "clue": "Violinist Menuhin",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "Patron saint of lost causes",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Bank-statement subtraction",
+    "enumeration": "5"
+   },
+   {
+    "number": 56,
+    "clue": "Open a crack",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Syllable before \"di-dah\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Lute of the Middle East",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "Opposite of post-",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Simpson grandpa",
+    "enumeration": "3"
+   },
+   {
+    "number": 62,
+    "clue": "British rule that ended in 1947, with \"the\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 63,
+    "clue": "Genetic code carrier",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "\"Hooray!\"",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "DIAMONDJUBILEE",
+   "DEREKJETER",
+   "DRYJANUARY",
+   "DOUBLEJEOPARDY"
+  ],
+  "revealer": "DEEJAY",
+  "mechanism": "Letters and sounds: shared initials",
+  "tier": 1
+ }
+}
