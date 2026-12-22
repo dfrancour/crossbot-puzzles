@@ -1,0 +1,1009 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Bright Beginnings",
+ "author": "Crossbot",
+ "date": "12/22/2026",
+ "difficulty": "Tuesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   "#",
+   "#",
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   "#",
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   0,
+   0,
+   14,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   20,
+   0,
+   0,
+   21,
+   "#",
+   22,
+   0,
+   0,
+   0,
+   "#",
+   23,
+   0,
+   0,
+   0
+  ],
+  [
+   24,
+   0,
+   0,
+   0,
+   0,
+   25,
+   0,
+   0,
+   0,
+   "#",
+   26,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   27,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   28,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   29,
+   0,
+   0,
+   0,
+   "#",
+   30,
+   31,
+   32,
+   33,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   34,
+   0,
+   35,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   36,
+   37,
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   38,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   39,
+   0,
+   40,
+   41
+  ],
+  [
+   42,
+   43,
+   44,
+   45,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   46,
+   47,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   48,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   49,
+   50,
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   52,
+   0,
+   0,
+   0,
+   "#",
+   53,
+   0,
+   0,
+   0,
+   "#",
+   54,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   55,
+   0,
+   0,
+   0,
+   56,
+   0,
+   0,
+   0,
+   0,
+   57,
+   "#",
+   58,
+   0,
+   0,
+   59
+  ],
+  [
+   60,
+   0,
+   0,
+   "#",
+   61,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0
+  ],
+  [
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   65,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "A",
+   "N",
+   "I",
+   "#",
+   "#",
+   "G",
+   "A",
+   "R",
+   "G",
+   "L",
+   "E",
+   "#",
+   "B",
+   "U",
+   "S"
+  ],
+  [
+   "S",
+   "O",
+   "N",
+   "S",
+   "#",
+   "A",
+   "M",
+   "O",
+   "R",
+   "A",
+   "L",
+   "#",
+   "A",
+   "N",
+   "T"
+  ],
+  [
+   "P",
+   "I",
+   "C",
+   "A",
+   "#",
+   "L",
+   "I",
+   "M",
+   "E",
+   "R",
+   "I",
+   "C",
+   "K",
+   "E",
+   "Y"
+  ],
+  [
+   "#",
+   "D",
+   "A",
+   "T",
+   "A",
+   "#",
+   "G",
+   "A",
+   "G",
+   "S",
+   "#",
+   "H",
+   "E",
+   "A",
+   "L"
+  ],
+  [
+   "T",
+   "O",
+   "R",
+   "C",
+   "H",
+   "S",
+   "O",
+   "N",
+   "G",
+   "#",
+   "W",
+   "O",
+   "R",
+   "S",
+   "E"
+  ],
+  [
+   "O",
+   "N",
+   "E",
+   "H",
+   "I",
+   "T",
+   "#",
+   "#",
+   "#",
+   "L",
+   "A",
+   "P",
+   "S",
+   "E",
+   "D"
+  ],
+  [
+   "A",
+   "T",
+   "O",
+   "M",
+   "#",
+   "A",
+   "L",
+   "P",
+   "H",
+   "A",
+   "S",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "F",
+   "O",
+   "O",
+   "T",
+   "T",
+   "H",
+   "E",
+   "B",
+   "I",
+   "L",
+   "L",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "W",
+   "E",
+   "E",
+   "D",
+   "E",
+   "R",
+   "#",
+   "A",
+   "A",
+   "P",
+   "I"
+  ],
+  [
+   "B",
+   "A",
+   "T",
+   "O",
+   "N",
+   "S",
+   "#",
+   "#",
+   "#",
+   "A",
+   "M",
+   "S",
+   "T",
+   "E",
+   "L"
+  ],
+  [
+   "A",
+   "R",
+   "E",
+   "A",
+   "S",
+   "#",
+   "S",
+   "P",
+   "O",
+   "T",
+   "C",
+   "H",
+   "E",
+   "C",
+   "K"
+  ],
+  [
+   "D",
+   "R",
+   "A",
+   "T",
+   "#",
+   "B",
+   "E",
+   "A",
+   "T",
+   "#",
+   "S",
+   "A",
+   "N",
+   "K",
+   "#"
+  ],
+  [
+   "F",
+   "I",
+   "R",
+   "S",
+   "T",
+   "L",
+   "I",
+   "G",
+   "H",
+   "T",
+   "#",
+   "N",
+   "E",
+   "I",
+   "N"
+  ],
+  [
+   "I",
+   "V",
+   "E",
+   "#",
+   "V",
+   "E",
+   "N",
+   "E",
+   "E",
+   "R",
+   "#",
+   "A",
+   "S",
+   "S",
+   "T"
+  ],
+  [
+   "T",
+   "E",
+   "D",
+   "#",
+   "S",
+   "H",
+   "E",
+   "R",
+   "R",
+   "Y",
+   "#",
+   "#",
+   "S",
+   "H",
+   "H"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Singer DiFranco",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Swish salt water",
+    "enumeration": "6"
+   },
+   {
+    "number": 10,
+    "clue": "Clear, as a restaurant table",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "Some juniors",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "Without scruples",
+    "enumeration": "6"
+   },
+   {
+    "number": 16,
+    "clue": "Carpenter or soldier, say",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "Twelve points, to a typesetter",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Tart soda-fountain fizz",
+    "enumeration": "4 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     }
+    ]
+   },
+   {
+    "number": 20,
+    "clue": "Spreadsheet contents",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Stand-up bits",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Get better, as a cut",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Ballad of unrequited love",
+    "enumeration": "5 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     }
+    ]
+   },
+   {
+    "number": 26,
+    "clue": "In poorer health",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Like a near no-hitter",
+    "enumeration": "3-3"
+   },
+   {
+    "number": 28,
+    "clue": "Expired, as a subscription",
+    "enumeration": "6"
+   },
+   {
+    "number": 29,
+    "clue": "Its name means \"uncuttable\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Pack leaders",
+    "enumeration": "6"
+   },
+   {
+    "number": 34,
+    "clue": "Pick up the tab",
+    "enumeration": "4 3 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     }
+    ]
+   },
+   {
+    "number": 38,
+    "clue": "Garden tool with a forked tip",
+    "enumeration": "6"
+   },
+   {
+    "number": 39,
+    "clue": "May heritage month initials",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "Relay race handoffs",
+    "enumeration": "6"
+   },
+   {
+    "number": 46,
+    "clue": "Lager from Amsterdam",
+    "enumeration": "6"
+   },
+   {
+    "number": 48,
+    "clue": "Length-times-width figures",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Random inspection",
+    "enumeration": "4 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 55
+     }
+    ]
+   },
+   {
+    "number": 52,
+    "clue": "\"Rats!\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Totally pooped",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Holed, as a putt",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Dawn, or a hint to the opening words of 18-, 24-, 34- and 49-Across",
+    "enumeration": "5 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 34
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 58,
+    "clue": "German refusal that sounds like a number",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "\"___ had it up to here!\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Thin facing on furniture",
+    "enumeration": "6"
+   },
+   {
+    "number": 62,
+    "clue": "Mgr.'s aide",
+    "enumeration": "4"
+   },
+   {
+    "number": 63,
+    "clue": "Danson of \"Cheers\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Wine named for the town of Jerez",
+    "enumeration": "6"
+   },
+   {
+    "number": 65,
+    "clue": "\"Quiet, please!\"",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Small venomous snake",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Awkward reply to \"Remember me?\"",
+    "enumeration": "2 1 4"
+   },
+   {
+    "number": 3,
+    "clue": "Envelope words before a host's name",
+    "enumeration": "2 4 2"
+   },
+   {
+    "number": 4,
+    "clue": "Gadot of \"Wonder Woman\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 5,
+    "clue": "One of three in a 1986 Steve Martin comedy",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Like some numerals and candles",
+    "enumeration": "5"
+   },
+   {
+    "number": 7,
+    "clue": "Shorthand system, or an Allman brother",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Metallica drummer Ulrich",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Cotton gin inventor Whitney",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Folks whose dozen is thirteen",
+    "enumeration": "6"
+   },
+   {
+    "number": 11,
+    "clue": "Butterflies in the stomach, say",
+    "enumeration": "6"
+   },
+   {
+    "number": 12,
+    "clue": "Blow-dried and shaped, as hair",
+    "enumeration": "6"
+   },
+   {
+    "number": 14,
+    "clue": "Louis Armstrong's nickname",
+    "enumeration": "7"
+   },
+   {
+    "number": 19,
+    "clue": "Cut up, as onions",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Hawaiian tuna",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "\"Done ___ turn\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "Says outright",
+    "enumeration": "6"
+   },
+   {
+    "number": 26,
+    "clue": "\"How ___ supposed to know?\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Maze runner?",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 31,
+    "clue": "4G letters",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Degree for a dissertation",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Snicker syllable",
+    "enumeration": "3"
+   },
+   {
+    "number": 35,
+    "clue": "Has title to",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Lynch who took over 007's number in \"No Time to Die\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 37,
+    "clue": "Reason for a tardy slip",
+    "enumeration": "8"
+   },
+   {
+    "number": 40,
+    "clue": "A bit hungry",
+    "enumeration": "7"
+   },
+   {
+    "number": 41,
+    "clue": "Sort",
+    "enumeration": "3"
+   },
+   {
+    "number": 42,
+    "clue": "Square peg in a round hole, say",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 43,
+    "clue": "Make it",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Got misty, with \"up\"",
+    "enumeration": "6"
+   },
+   {
+    "number": 45,
+    "clue": "Muesli base",
+    "enumeration": "4"
+   },
+   {
+    "number": 47,
+    "clue": "Roast hosts, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "River of the 2024 Olympics' boat parade",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Buzzer at a busy diner",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Not this one",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Sound of mild disgust",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Flat screens, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "Rugby score",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Umpteenth",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "LIMERICKEY",
+   "TORCHSONG",
+   "FOOTTHEBILL",
+   "SPOTCHECK"
+  ],
+  "revealer": "FIRSTLIGHT",
+  "mechanism": "Words in a position: phrase completion",
+  "tier": 1
+ }
+}
