@@ -1,0 +1,974 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Signal Order",
+ "author": "Crossbot",
+ "date": "12/23/2026",
+ "difficulty": "Wednesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "#",
+   6,
+   7,
+   8,
+   9,
+   "#",
+   "#",
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   15,
+   "#",
+   16,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   0,
+   21,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   0,
+   "#",
+   23,
+   0,
+   24,
+   25,
+   26
+  ],
+  [
+   27,
+   28,
+   29,
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   31,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   32,
+   0,
+   0,
+   33,
+   0,
+   "#",
+   34,
+   0,
+   0,
+   0,
+   "#",
+   35,
+   0,
+   0,
+   0
+  ],
+  [
+   36,
+   0,
+   0,
+   0,
+   0,
+   37,
+   "#",
+   "#",
+   "#",
+   38,
+   39,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   "#",
+   41,
+   42,
+   43,
+   44,
+   "#",
+   45,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   46,
+   0,
+   0,
+   0,
+   47,
+   0,
+   0,
+   0,
+   0,
+   48,
+   0,
+   "#",
+   49,
+   0,
+   0
+  ],
+  [
+   50,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   51,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   52,
+   0,
+   53,
+   0,
+   0,
+   0,
+   0,
+   54,
+   55,
+   56,
+   57,
+   58
+  ],
+  [
+   59,
+   60,
+   61,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   62,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   66,
+   0,
+   0,
+   "#",
+   "#",
+   67,
+   0,
+   0,
+   0,
+   "#",
+   68,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "S",
+   "H",
+   "E",
+   "B",
+   "A",
+   "#",
+   "P",
+   "R",
+   "O",
+   "P",
+   "#",
+   "#",
+   "E",
+   "L",
+   "M"
+  ],
+  [
+   "L",
+   "E",
+   "G",
+   "U",
+   "P",
+   "#",
+   "I",
+   "O",
+   "N",
+   "I",
+   "C",
+   "#",
+   "A",
+   "I",
+   "M"
+  ],
+  [
+   "U",
+   "R",
+   "A",
+   "L",
+   "S",
+   "#",
+   "S",
+   "T",
+   "E",
+   "E",
+   "L",
+   "D",
+   "R",
+   "U",
+   "M"
+  ],
+  [
+   "R",
+   "E",
+   "D",
+   "L",
+   "E",
+   "T",
+   "T",
+   "E",
+   "R",
+   "D",
+   "A",
+   "Y",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "H",
+   "I",
+   "L",
+   "O",
+   "#",
+   "S",
+   "N",
+   "I",
+   "D",
+   "E"
+  ],
+  [
+   "E",
+   "G",
+   "G",
+   "#",
+   "Y",
+   "E",
+   "L",
+   "L",
+   "O",
+   "W",
+   "P",
+   "A",
+   "G",
+   "E",
+   "S"
+  ],
+  [
+   "M",
+   "O",
+   "O",
+   "S",
+   "E",
+   "#",
+   "S",
+   "E",
+   "M",
+   "I",
+   "#",
+   "M",
+   "E",
+   "E",
+   "T"
+  ],
+  [
+   "E",
+   "N",
+   "D",
+   "I",
+   "N",
+   "G",
+   "#",
+   "#",
+   "#",
+   "I",
+   "S",
+   "I",
+   "T",
+   "M",
+   "E"
+  ],
+  [
+   "R",
+   "E",
+   "E",
+   "L",
+   "#",
+   "A",
+   "B",
+   "C",
+   "D",
+   "#",
+   "I",
+   "C",
+   "I",
+   "E",
+   "R"
+  ],
+  [
+   "G",
+   "R",
+   "E",
+   "E",
+   "N",
+   "B",
+   "E",
+   "R",
+   "E",
+   "T",
+   "S",
+   "#",
+   "T",
+   "D",
+   "S"
+  ],
+  [
+   "E",
+   "S",
+   "P",
+   "N",
+   "U",
+   "#",
+   "D",
+   "A",
+   "L",
+   "I",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "T",
+   "R",
+   "A",
+   "F",
+   "F",
+   "I",
+   "C",
+   "L",
+   "I",
+   "G",
+   "H",
+   "T"
+  ],
+  [
+   "T",
+   "I",
+   "M",
+   "E",
+   "S",
+   "L",
+   "O",
+   "T",
+   "S",
+   "#",
+   "I",
+   "N",
+   "D",
+   "I",
+   "E"
+  ],
+  [
+   "B",
+   "O",
+   "P",
+   "#",
+   "E",
+   "G",
+   "R",
+   "E",
+   "T",
+   "#",
+   "S",
+   "C",
+   "A",
+   "R",
+   "E"
+  ],
+  [
+   "A",
+   "S",
+   "H",
+   "#",
+   "#",
+   "A",
+   "D",
+   "D",
+   "S",
+   "#",
+   "A",
+   "H",
+   "Y",
+   "E",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Queen who tested Solomon with riddles",
+    "enumeration": "5"
+   },
+   {
+    "number": 6,
+    "clue": "Hold up",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "Shade tree of old Main Streets",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "Head start",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Like some chemical bonds",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "What a dart thrower takes",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "Range on Europe's eastern edge",
+    "enumeration": "5"
+   },
+   {
+    "number": 18,
+    "clue": "Trinidad's oil-barrel instrument",
+    "enumeration": "5 4"
+   },
+   {
+    "number": 20,
+    "clue": "Occasion worth circling on the calendar",
+    "enumeration": "3-6 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 22,
+    "clue": "Rainy Big Island city",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Like a backhanded compliment",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "One to beat or poach",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Thick book once left on every doorstep",
+    "enumeration": "6 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 20
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 32,
+    "clue": "Maine's state animal",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Round before the final, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Event with heats",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "What a spoiler gives away",
+    "enumeration": "6"
+   },
+   {
+    "number": 38,
+    "clue": "\"Am I the problem?\"",
+    "enumeration": "2 2 2"
+   },
+   {
+    "number": 40,
+    "clue": "Stagger",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Bubble-sheet choices",
+    "enumeration": "4"
+   },
+   {
+    "number": 45,
+    "clue": "Slicker, as a road",
+    "enumeration": "5"
+   },
+   {
+    "number": 46,
+    "clue": "Soldiers named for their caps",
+    "enumeration": "5 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 20
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "number": 49,
+    "clue": "Six-pointers, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "College sports channel",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Surrealist with a waxed mustache",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Signal whose colors begin 20-, 30- and 46-Across, in order",
+    "enumeration": "7 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 20
+     },
+     {
+      "direction": "Across",
+      "number": 30
+     },
+     {
+      "direction": "Across",
+      "number": 46
+     }
+    ]
+   },
+   {
+    "number": 59,
+    "clue": "8 p.m. and 9 p.m., on a network grid",
+    "enumeration": "4 5"
+   },
+   {
+    "number": 62,
+    "clue": "Not on a major label",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Catchy tune, informally",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Bird on the Audubon Society's logo",
+    "enumeration": "5"
+   },
+   {
+    "number": 65,
+    "clue": "Something to jump at?",
+    "enumeration": "5"
+   },
+   {
+    "number": 66,
+    "clue": "Volcanic fallout",
+    "enumeration": "3"
+   },
+   {
+    "number": 67,
+    "clue": "Throws in",
+    "enumeration": "4"
+   },
+   {
+    "number": 68,
+    "clue": "\"Now I remember\"",
+    "enumeration": "5"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Curved line over notes",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Roll call reply",
+    "enumeration": "4"
+   },
+   {
+    "number": 3,
+    "clue": "\"Good heavens!\", old-style",
+    "enumeration": "4"
+   },
+   {
+    "number": 4,
+    "clue": "Wall Street bronze",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Where a church altar may sit",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Flowers' female parts",
+    "enumeration": "7"
+   },
+   {
+    "number": 7,
+    "clue": "Wagon-wheel pasta",
+    "enumeration": "7"
+   },
+   {
+    "number": 8,
+    "clue": "Like a studio apartment",
+    "enumeration": "3-4"
+   },
+   {
+    "number": 9,
+    "clue": "Black-and-white, like a magpie",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "It may be lent to a friend?",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Lucy of \"Kill Bill\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 12,
+    "clue": "Hum over dessert",
+    "enumeration": "3"
+   },
+   {
+    "number": 15,
+    "clue": "Necklace fastener",
+    "enumeration": "5"
+   },
+   {
+    "number": 19,
+    "clue": "Full of drive and energy",
+    "enumeration": "7"
+   },
+   {
+    "number": 21,
+    "clue": "Most common English word",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "\"Say no more\"",
+    "enumeration": "1 3 2"
+   },
+   {
+    "number": 25,
+    "clue": "Considered",
+    "enumeration": "6"
+   },
+   {
+    "number": 26,
+    "clue": "Fruity-smelling compounds",
+    "enumeration": "6"
+   },
+   {
+    "number": 27,
+    "clue": "Come out of the woodwork",
+    "enumeration": "6"
+   },
+   {
+    "number": 28,
+    "clue": "Lost causes",
+    "enumeration": "6"
+   },
+   {
+    "number": 29,
+    "clue": "Hit a homer, in slang",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 30,
+    "clue": "Money in Osaka",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Nintendo console with motion controls",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "What turns \"cap\" into \"cape\"",
+    "enumeration": "6 1"
+   },
+   {
+    "number": 37,
+    "clue": "Idle talk",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "Bro's counterpart",
+    "enumeration": "3"
+   },
+   {
+    "number": 42,
+    "clue": "___ Falls (\"It's a Wonderful Life\" town)",
+    "enumeration": "7"
+   },
+   {
+    "number": 43,
+    "clue": "Built with care",
+    "enumeration": "7"
+   },
+   {
+    "number": 44,
+    "clue": "Removes from an exchange",
+    "enumeration": "7"
+   },
+   {
+    "number": 47,
+    "clue": "Harbor, as a grudge",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Poker player's tell, perhaps",
+    "enumeration": "3"
+   },
+   {
+    "number": 53,
+    "clue": "Pond growth",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Kudrow of \"Friends\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Small part of a foot?",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Aussie hello",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Put on the payroll",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Shirts without buttons",
+    "enumeration": "4"
+   },
+   {
+    "number": 59,
+    "clue": "Date pending, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "iPhone software",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Speed limit unit, for short",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "REDLETTERDAY",
+   "YELLOWPAGES",
+   "GREENBERETS"
+  ],
+  "revealer": "TRAFFICLIGHT",
+  "mechanism": "Words in a position: an ordered set in grid order",
+  "tier": 2
+ }
+}
