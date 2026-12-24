@@ -1,0 +1,974 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Mum’s the Word",
+ "author": "Crossbot",
+ "date": "12/24/2026",
+ "difficulty": "Thursday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   "#",
+   "#",
+   "#",
+   8,
+   9,
+   10,
+   11
+  ],
+  [
+   "#",
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   13,
+   14,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   16,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   19,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   20,
+   0,
+   0,
+   0,
+   "#",
+   21,
+   22,
+   23
+  ],
+  [
+   24,
+   0,
+   0,
+   "#",
+   25,
+   26,
+   27,
+   0,
+   "#",
+   28,
+   0,
+   29,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   31,
+   "#",
+   32,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   33,
+   34,
+   35,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   36,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   37,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   38,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   39,
+   0,
+   0,
+   0,
+   0,
+   40,
+   "#",
+   41,
+   0,
+   0,
+   0,
+   "#",
+   42,
+   43,
+   44
+  ],
+  [
+   45,
+   0,
+   0,
+   "#",
+   46,
+   0,
+   47,
+   0,
+   "#",
+   "#",
+   "#",
+   48,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   49,
+   0,
+   0,
+   0,
+   "#",
+   50,
+   51,
+   52,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   53,
+   54,
+   55,
+   0,
+   0,
+   0,
+   0,
+   56,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   57,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   58,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   59,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   60,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "S",
+   "I",
+   "B",
+   "E",
+   "R",
+   "I",
+   "A",
+   "#",
+   "#",
+   "#",
+   "T",
+   "H",
+   "I",
+   "S"
+  ],
+  [
+   "#",
+   "K",
+   "N",
+   "O",
+   "W",
+   "I",
+   "N",
+   "G",
+   "#",
+   "A",
+   "N",
+   "O",
+   "I",
+   "N",
+   "T"
+  ],
+  [
+   "#",
+   "I",
+   "D",
+   "R",
+   "A",
+   "T",
+   "H",
+   "E",
+   "R",
+   "N",
+   "O",
+   "T",
+   "S",
+   "A",
+   "Y"
+  ],
+  [
+   "P",
+   "R",
+   "E",
+   "E",
+   "N",
+   "E",
+   "D",
+   "#",
+   "N",
+   "I",
+   "C",
+   "E",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "S",
+   "U",
+   "N",
+   "S",
+   "#",
+   "#",
+   "#",
+   "C",
+   "A",
+   "M",
+   "O",
+   "#",
+   "R",
+   "I",
+   "D"
+  ],
+  [
+   "T",
+   "N",
+   "T",
+   "#",
+   "R",
+   "A",
+   "C",
+   "Y",
+   "#",
+   "E",
+   "M",
+   "B",
+   "O",
+   "D",
+   "Y"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "R",
+   "E",
+   "C",
+   "O",
+   "P",
+   "Y",
+   "#",
+   "M",
+   "I",
+   "L",
+   "L",
+   "E"
+  ],
+  [
+   "M",
+   "Y",
+   "L",
+   "I",
+   "P",
+   "S",
+   "A",
+   "R",
+   "E",
+   "S",
+   "E",
+   "A",
+   "L",
+   "E",
+   "D"
+  ],
+  [
+   "Y",
+   "E",
+   "A",
+   "S",
+   "T",
+   "#",
+   "T",
+   "E",
+   "T",
+   "O",
+   "N",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "N",
+   "A",
+   "M",
+   "E",
+   "I",
+   "T",
+   "#",
+   "S",
+   "I",
+   "L",
+   "T",
+   "#",
+   "M",
+   "E",
+   "T"
+  ],
+  [
+   "A",
+   "H",
+   "A",
+   "#",
+   "L",
+   "I",
+   "D",
+   "S",
+   "#",
+   "#",
+   "#",
+   "R",
+   "A",
+   "T",
+   "E"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "K",
+   "I",
+   "L",
+   "O",
+   "#",
+   "V",
+   "A",
+   "L",
+   "E",
+   "N",
+   "C",
+   "E"
+  ],
+  [
+   "I",
+   "P",
+   "L",
+   "E",
+   "A",
+   "D",
+   "T",
+   "H",
+   "E",
+   "F",
+   "I",
+   "F",
+   "T",
+   "H",
+   "#"
+  ],
+  [
+   "L",
+   "I",
+   "A",
+   "N",
+   "N",
+   "E",
+   "#",
+   "A",
+   "I",
+   "R",
+   "M",
+   "I",
+   "L",
+   "E",
+   "#"
+  ],
+  [
+   "L",
+   "E",
+   "G",
+   "S",
+   "#",
+   "#",
+   "#",
+   "S",
+   "N",
+   "O",
+   "O",
+   "T",
+   "E",
+   "D",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Worst tables in a restaurant, jokingly",
+    "enumeration": "7"
+   },
+   {
+    "number": 8,
+    "clue": "Word pointing to something close",
+    "enumeration": "4"
+   },
+   {
+    "number": 12,
+    "clue": "Like a sly wink",
+    "enumeration": "7"
+   },
+   {
+    "number": 13,
+    "clue": "Pick as heir apparent",
+    "enumeration": "6"
+   },
+   {
+    "number": 15,
+    "clue": "—",
+    "enumeration": "2 6 3 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     },
+     {
+      "direction": "Down",
+      "number": 14
+     }
+    ]
+   },
+   {
+    "number": 17,
+    "clue": "Fixed its feathers, as a bird",
+    "enumeration": "7"
+   },
+   {
+    "number": 18,
+    "clue": "Riviera city",
+    "enumeration": "4"
+   },
+   {
+    "number": 19,
+    "clue": "Phoenix NBA team",
+    "enumeration": "4"
+   },
+   {
+    "number": 20,
+    "clue": "Pattern for blending in, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Clear (of)",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Blasting stuff, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "Like a steamy novel",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Personify",
+    "enumeration": "6"
+   },
+   {
+    "number": 30,
+    "clue": "Write out again",
+    "enumeration": "6"
+   },
+   {
+    "number": 32,
+    "clue": "Thousand, in Toulouse",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "—",
+    "enumeration": "2 4 3 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     },
+     {
+      "direction": "Down",
+      "number": 14
+     }
+    ]
+   },
+   {
+    "number": 37,
+    "clue": "Dough raiser?",
+    "enumeration": "5"
+   },
+   {
+    "number": 38,
+    "clue": "Range near Jackson Hole",
+    "enumeration": "6"
+   },
+   {
+    "number": 39,
+    "clue": "\"Whatever you want!\"",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 41,
+    "clue": "Delta deposit",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "Satisfied, as a deadline",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "\"Take On Me\" band",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Hats, slangily",
+    "enumeration": "4"
+   },
+   {
+    "number": 48,
+    "clue": "Give stars to",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "Letter after Juliett, in the NATO alphabet",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "Atom's bonding capacity",
+    "enumeration": "7"
+   },
+   {
+    "number": 53,
+    "clue": "—",
+    "enumeration": "14",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Down",
+      "number": 14
+     }
+    ]
+   },
+   {
+    "number": 57,
+    "clue": "British singer La Havas",
+    "enumeration": "6"
+   },
+   {
+    "number": 58,
+    "clue": "Reward for going the distance?",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 59,
+    "clue": "Staying power, as of a news story",
+    "enumeration": "4"
+   },
+   {
+    "number": 60,
+    "clue": "Looked down one's nose at",
+    "enumeration": "7"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Black diamond, e.g.",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 2,
+    "clue": "Start a paragraph, maybe",
+    "enumeration": "6"
+   },
+   {
+    "number": 3,
+    "clue": "Tires",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Obi-Wan player McGregor",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Wedding or baptism",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Shown with sharp resolution, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 7,
+    "clue": "Candle count, often",
+    "enumeration": "3"
+   },
+   {
+    "number": 8,
+    "clue": "Public radio pledge gift",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "\"___ Dark Materials\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 10,
+    "clue": "Garten of the Food Network",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Wilbur's home in \"Charlotte's Web\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "\"Spirited Away,\" for one",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Spokesperson's stock dodge, or what three clues here offer",
+    "enumeration": "2 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 15
+     },
+     {
+      "direction": "Across",
+      "number": 33
+     },
+     {
+      "direction": "Across",
+      "number": 53
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "clue": "DNA's single-stranded cousin",
+    "enumeration": "3"
+   },
+   {
+    "number": 17,
+    "clue": "December time in L.A.",
+    "enumeration": "3"
+   },
+   {
+    "number": 20,
+    "clue": "Swamp tree with \"knees\"",
+    "enumeration": "7"
+   },
+   {
+    "number": 21,
+    "clue": "Attendance list",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Twiddling one's thumbs",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "Colored, as hair",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Cold and calculating",
+    "enumeration": "9"
+   },
+   {
+    "number": 26,
+    "clue": "Summer coolers, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Winter layer",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Slant",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Pay hike, in Britain",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Brand of pricey insulated tumblers",
+    "enumeration": "4"
+   },
+   {
+    "number": 33,
+    "clue": "Talking bird",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "\"Uh-huh\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Tibetan spiritual teacher",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Martian day",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Wavy mark meaning \"approximately\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "It's taken up by a successor",
+    "enumeration": "6"
+   },
+   {
+    "number": 43,
+    "clue": "Engraved with acid",
+    "enumeration": "6"
+   },
+   {
+    "number": 44,
+    "clue": "Crewneck, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "Morse code bit",
+    "enumeration": "3"
+   },
+   {
+    "number": 48,
+    "clue": "Overhaul, as a ship",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Ryan Gosling and Simu Liu, in 2023's \"Barbie\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "Streak in marble",
+    "enumeration": "4"
+   },
+   {
+    "number": 51,
+    "clue": "Hairstyle for Questlove",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Stretch before the prom?",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "Green around the gills",
+    "enumeration": "3"
+   },
+   {
+    "number": 54,
+    "clue": "Lattice-topped dessert",
+    "enumeration": "3"
+   },
+   {
+    "number": 55,
+    "clue": "Video call annoyance",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Owns",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "IDRATHERNOTSAY",
+   "MYLIPSARESEALED",
+   "IPLEADTHEFIFTH"
+  ],
+  "revealer": "NOCOMMENT",
+  "mechanism": "Tricks in the clues: no clue at all",
+  "tier": 4
+ }
+}
