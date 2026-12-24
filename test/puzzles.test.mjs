@@ -3,12 +3,29 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { blocks, checkAll, checkPuzzle, indexText, puzzlePath, readPuzzles, today } from '../src/puzzles.mjs';
+import { blocks, checkAll, checkPuzzle, indexText, kindOf, puzzlePath, readPuzzles, today } from '../src/puzzles.mjs';
 
 const EXAMPLE = readFileSync(new URL('fixtures/example.ipuz', import.meta.url), 'utf8');
 const NOW = new Date('2026-01-10T17:00:00Z');
 const example = (change = () => {}) => { const p = JSON.parse(EXAMPLE); change(p); return p; };
 const check = (change, date = '2026-01-02') => checkPuzzle(example(change), date, NOW);
+
+// An invented acrostic: ON A RAT, from TAN and OAR.
+const acrostic = (change = () => {}) => {
+  const p = {
+    version: 'http://ipuz.org/v2', kind: ['http://ipuz.org/acrostic#1'], title: 'Small Boat', author: 'Crossbot',
+    date: '01/02/2026', difficulty: 'Friday', origin: 'acrostic-constructor (test)', dimensions: { width: 3, height: 3 },
+    'org.libipuz:quote': 'On a rat.', 'org.libipuz:source': 'T. O.',
+    puzzle: [['1B', '2A', '#'], ['3A', '#', '4B'], ['5B', '6A', '#']],
+    solution: [['O', 'N', '#'], ['A', '#', 'R'], ['A', 'T', '#']],
+    clues: { Clues: [
+      { label: 'A', clue: 'Beach souvenir', cells: [[1, 2], [0, 1], [1, 0]] },
+      { label: 'B', clue: 'It dips in a race', cells: [[0, 0], [0, 2], [2, 1]] },
+    ] },
+  };
+  change(p);
+  return p;
+};
 
 // A throwaway repository holding puzzles by path.
 function repo(t, files) {
@@ -100,4 +117,46 @@ test('check wants an index that matches the puzzles', (t) => {
 test('an empty repository is fine', (t) => {
   const root = repo(t, { 'index.json': indexText([]) });
   assert.deepEqual(checkAll(root, NOW), { count: 0, errors: [] });
+});
+
+test('an acrostic passes, and a broken one says how without quoting it', () => {
+  const wrong = (change) => checkPuzzle(acrostic(change), '2026-01-02', NOW);
+  assert.equal(kindOf(acrostic()), 'acrostic');
+  assert.equal(kindOf(example()), 'crossword');
+  assert.deepEqual(wrong(), []);
+  assert.match(wrong((p) => { p.origin = 'crossword-constructor'; })[0], /origin is not acrostic-constructor/);
+  assert.match(wrong((p) => { p.difficulty = undefined; })[0], /difficulty/);
+  assert.match(wrong((p) => { p.clues.Clues[0].clue = ' '; })[0], /A has an empty clue/);
+  assert.match(wrong((p) => { p.clues.Clues[1].label = 'A'; })[0], /label of its own/);
+  assert.match(wrong((p) => { p.clues.Clues[0].cells.pop(); })[0], /1 squares are in no answer/);
+  assert.match(wrong((p) => { p.clues.Clues[0].cells[2] = [0, 2]; })[0], /another answer has/);
+  assert.match(wrong((p) => { p.clues.Clues[0].cells[2] = [2, 0]; })[0], /isn't in the grid/);
+  assert.match(wrong((p) => { p.solution[0][0] = 'ON'; })[0], /bad letter/);
+  assert.match(wrong((p) => { delete p.clues; })[0], /no clues/);
+  assert.deepEqual(wrong((p) => { p['org.libipuz:quote'] = 'On a cat.'; }), ["the grid doesn't spell org.libipuz:quote"]);
+  assert.deepEqual(wrong((p) => { delete p['org.libipuz:source']; }), ["the answers' first letters don't spell org.libipuz:source"]);
+});
+
+test('a day can have a crossword and an acrostic, listed apart', (t) => {
+  const day = '2026-01-02';
+  assert.equal(puzzlePath(day, 'acrostic'), 'acrostics/2026/2026-01-02.ipuz');
+  const root = repo(t, { [puzzlePath(day)]: example(), [puzzlePath(day, 'acrostic')]: acrostic() });
+  const { puzzles, acrostics, errors } = readPuzzles(root, NOW);
+  assert.deepEqual(errors, []);
+  const index = JSON.parse(indexText(puzzles, acrostics));
+  assert.equal(index.schema_version, 1);
+  assert.deepEqual(index.puzzles.map((p) => p.title), ['Example Mini']);
+  assert.deepEqual(index.acrostics, [{ date: day, title: 'Small Boat', author: 'Crossbot', difficulty: 'Friday', width: 3, height: 3, blocks: '..#.#...#' }]);
+  assert.doesNotMatch(JSON.stringify(index), /rat|T\. O/i);
+  writeFileSync(path.join(root, 'index.json'), indexText(puzzles, acrostics));
+  assert.deepEqual(checkAll(root, NOW), { count: 2, errors: [] });
+  // With none, the index is as it was before there were any.
+  assert.equal(JSON.parse(indexText(puzzles)).acrostics, undefined);
+});
+
+test('a puzzle in the other kind’s folder is refused', (t) => {
+  const root = repo(t, { [puzzlePath('2026-01-02')]: acrostic(), [puzzlePath('2026-01-02', 'acrostic')]: example() });
+  const { errors } = readPuzzles(root, NOW);
+  assert.ok(errors.includes('puzzles/2026/2026-01-02.ipuz: kind is not an ipuz crossword'));
+  assert.ok(errors.includes('acrostics/2026/2026-01-02.ipuz: kind is not an ipuz acrostic'));
 });

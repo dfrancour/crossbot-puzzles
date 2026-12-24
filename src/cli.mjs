@@ -19,13 +19,14 @@ if (cmd === 'check') {
   if (errors.length) fail(errors);
   else console.log(`${count} ${count === 1 ? 'puzzle' : 'puzzles'}, all good`);
 } else if (cmd === 'index') {
-  const { puzzles, errors } = readPuzzles(root);
+  const { puzzles, acrostics, errors } = readPuzzles(root);
   if (errors.length) fail(errors); // never index a bad puzzle
   else {
     const file = path.join(root, 'index.json');
-    writeFileSync(`${file}.tmp-${process.pid}`, indexText(puzzles));
+    writeFileSync(`${file}.tmp-${process.pid}`, indexText(puzzles, acrostics));
     renameSync(`${file}.tmp-${process.pid}`, file);
-    console.log(`indexed ${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`);
+    const n = puzzles.length + acrostics.length;
+    console.log(`indexed ${n} ${n === 1 ? 'puzzle' : 'puzzles'}`);
   }
 } else {
   fail(['usage: node src/cli.mjs check|index']);
