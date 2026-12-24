@@ -1,0 +1,92 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/acrostic#1"
+ ],
+ "title": "Small Boat",
+ "author": "Crossbot",
+ "date": "01/02/2026",
+ "difficulty": "Friday",
+ "explanation": "A small puzzle for the tests.",
+ "origin": "acrostic-constructor (Claude Code skill)",
+ "dimensions": {
+  "width": 3,
+  "height": 3
+ },
+ "org.libipuz:quote": "On a rat.",
+ "org.libipuz:source": "T. O.",
+ "puzzle": [
+  [
+   "1B",
+   "2A",
+   "#"
+  ],
+  [
+   "3A",
+   "#",
+   "4B"
+  ],
+  [
+   "5B",
+   "6A",
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "O",
+   "N",
+   "#"
+  ],
+  [
+   "A",
+   "#",
+   "R"
+  ],
+  [
+   "A",
+   "T",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Clues": [
+   {
+    "label": "A",
+    "clue": "Beach souvenir",
+    "cells": [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "label": "B",
+    "clue": "It dips in a race",
+    "cells": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -19,13 +19,13 @@ if (cmd === 'check') {
   if (errors.length) fail(errors);
   else console.log(`${count} ${count === 1 ? 'puzzle' : 'puzzles'}, all good`);
 } else if (cmd === 'index') {
-  const { puzzles, acrostics, errors } = readPuzzles(root);
+  const { puzzles, errors } = readPuzzles(root);
   if (errors.length) fail(errors); // never index a bad puzzle
   else {
     const file = path.join(root, 'index.json');
-    writeFileSync(`${file}.tmp-${process.pid}`, indexText(puzzles, acrostics));
+    writeFileSync(`${file}.tmp-${process.pid}`, indexText(puzzles));
     renameSync(`${file}.tmp-${process.pid}`, file);
-    const n = puzzles.length + acrostics.length;
+    const n = puzzles.length;
     console.log(`indexed ${n} ${n === 1 ? 'puzzle' : 'puzzles'}`);
   }
 } else {

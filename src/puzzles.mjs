@@ -11,10 +11,10 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 // The old form, which put the date before the title: Mon, Dec 7, 2026 - "...".
 const DATED = new RegExp(`^(${DAYS.map((d) => d.slice(0, 3)).join('|')}), (${MONTHS.join('|')}) \\d{1,2}, \\d{4}\\b`);
 
-// The kinds of puzzle, and the folder each has: a day has at most one of each.
-// index.json lists each kind apart, under its folder's name.
-const FOLDERS = { crossword: 'puzzles', acrostic: 'acrostics' };
-export const KINDS = Object.keys(FOLDERS);
+// The kinds of puzzle, in the order a day's are listed. A day has at most one
+// of each, and each kind has a folder of its name.
+export const KINDS = ['crossword', 'acrostic'];
+const FOLDER = 'puzzles';
 
 // What kind of puzzle an ipuz says it is, or null if it's neither.
 export function kindOf(p) {
@@ -23,9 +23,8 @@ export function kindOf(p) {
   return has(/^https?:\/\/ipuz\.org\/crossword(#|$)/) ? 'crossword' : null;
 }
 
-// Where a date's puzzle lives, relative to the repository. Readers work this
-// out from the date, so it can't change.
-export const puzzlePath = (date, kind = 'crossword') => `${FOLDERS[kind]}/${date.slice(0, 4)}/${date}.ipuz`;
+// Where a date's puzzle of a kind lives, relative to the repository.
+export const puzzlePath = (date, kind) => `${FOLDER}/${kind}/${date.slice(0, 4)}/${date}.ipuz`;
 
 // Puzzles are dated, and published, by the date in New York.
 export const today = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(now);
@@ -35,24 +34,18 @@ const isDate = (s) => {
   return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s);
 };
 
-// Every crossword (puzzles) and acrostic (acrostics) under root, each oldest
-// first, as { date, ipuz }, with what's wrong with each file as "path: problem".
+// Every puzzle under root, oldest first and a day's in the order of KINDS, as
+// { kind, date, ipuz }, with what's wrong with each file as "path: problem".
 export function readPuzzles(root, now = new Date()) {
-  const crosswords = readKind(root, 'crossword', now), acrostics = readKind(root, 'acrostic', now);
-  return { puzzles: crosswords.puzzles, acrostics: acrostics.puzzles, errors: [...crosswords.errors, ...acrostics.errors] };
-}
-
-function readKind(root, kind, now) {
   const puzzles = [];
   const errors = [];
-  const dir = path.join(root, FOLDERS[kind]);
+  const dir = path.join(root, FOLDER);
   const files = existsSync(dir) ? readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => !e.isDirectory()) : [];
   for (const e of files) {
-    if (e.name === '.gitkeep') continue;
     const file = path.relative(root, path.join(e.parentPath, e.name)).split(path.sep).join('/');
-    const date = file.match(/(\d{4}-\d{2}-\d{2})\.ipuz$/)?.[1];
-    if (!date || !isDate(date) || file !== puzzlePath(date, kind)) {
-      errors.push(`${file}: should be ${FOLDERS[kind]}/YYYY/YYYY-MM-DD.ipuz`);
+    const [, kind, date] = file.match(/^[^/]+\/([^/]+)\/.*?(\d{4}-\d{2}-\d{2})\.ipuz$/) ?? [];
+    if (!KINDS.includes(kind) || !isDate(date) || file !== puzzlePath(date, kind)) {
+      errors.push(`${file}: should be ${FOLDER}/KIND/YYYY/YYYY-MM-DD.ipuz, KIND being ${KINDS.join(' or ')}`);
       continue;
     }
     let ipuz;
@@ -64,9 +57,9 @@ function readKind(root, kind, now) {
     }
     const problems = checkPuzzle(ipuz, date, now, kind);
     errors.push(...problems.map((p) => `${file}: ${p}`));
-    if (!problems.length) puzzles.push({ date, ipuz });
+    if (!problems.length) puzzles.push({ kind, date, ipuz });
   }
-  puzzles.sort((a, b) => a.date.localeCompare(b.date));
+  puzzles.sort((a, b) => a.date.localeCompare(b.date) || KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind));
   return { puzzles, errors };
 }
 
@@ -205,25 +198,23 @@ function checkGrid(p) {
   return errors;
 }
 
-// index.json's text: newest first, one puzzle to a line, nothing that spoils
-// a puzzle. Acrostics have a list of their own, left out while there are none,
-// so that a reader who only knows crosswords never meets one.
-export function indexText(puzzles, acrostics = []) {
-  const list = (name, all) => {
-    const lines = [...all].sort((a, b) => b.date.localeCompare(a.date)).map(({ date, ipuz }) => `    ${JSON.stringify({
-      date, title: ipuz.title, author: ipuz.author, difficulty: ipuz.difficulty,
+// index.json's text: newest first, a day's in the order of KINDS, one puzzle to
+// a line, nothing that spoils a puzzle.
+export function indexText(puzzles) {
+  const lines = [...puzzles]
+    .sort((a, b) => b.date.localeCompare(a.date) || KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind))
+    .map(({ kind, date, ipuz }) => `    ${JSON.stringify({
+      kind, date, path: puzzlePath(date, kind), title: ipuz.title, author: ipuz.author, difficulty: ipuz.difficulty,
       width: ipuz.dimensions.width, height: ipuz.dimensions.height, blocks: blocks(ipuz),
     })}`);
-    return `  "${name}": [${lines.length ? `\n${lines.join(',\n')}\n  ` : ''}]`;
-  };
-  return `{\n  "schema_version": 1,\n${[list('puzzles', puzzles), ...(acrostics.length ? [list('acrostics', acrostics)] : [])].join(',\n')}\n}\n`;
+  return `{\n  "schema_version": 2,\n  "puzzles": [${lines.length ? `\n${lines.join(',\n')}\n  ` : ''}]\n}\n`;
 }
 
 // Everything wrong with the repository's data.
 export function checkAll(root, now = new Date()) {
-  const { puzzles, acrostics, errors } = readPuzzles(root, now);
+  const { puzzles, errors } = readPuzzles(root, now);
   const file = path.join(root, 'index.json');
   const have = existsSync(file) ? readFileSync(file, 'utf8') : null;
-  if (!errors.length && have !== indexText(puzzles, acrostics)) errors.push('index.json is out of date; run npm run index');
-  return { count: puzzles.length + acrostics.length, errors };
+  if (!errors.length && have !== indexText(puzzles)) errors.push('index.json is out of date; run npm run index');
+  return { count: puzzles.length, errors };
 }
