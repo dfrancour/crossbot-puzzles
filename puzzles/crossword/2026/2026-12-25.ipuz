@@ -1,0 +1,979 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Location, Location",
+ "author": "Crossbot",
+ "date": "12/25/2026",
+ "difficulty": "Friday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   "#",
+   1,
+   2,
+   3,
+   "#",
+   "#",
+   4,
+   5,
+   6,
+   7,
+   "#",
+   8,
+   9,
+   10
+  ],
+  [
+   "#",
+   "#",
+   11,
+   0,
+   0,
+   "#",
+   12,
+   0,
+   0,
+   0,
+   0,
+   13,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   14,
+   0,
+   0,
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   16,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   17,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   18,
+   19,
+   20,
+   21,
+   0,
+   0,
+   0,
+   "#",
+   22,
+   23,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   24,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   25,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   26,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   27,
+   0,
+   0,
+   0,
+   "#",
+   28,
+   29,
+   30
+  ],
+  [
+   31,
+   0,
+   0,
+   0,
+   32,
+   33,
+   34,
+   0,
+   0,
+   0,
+   0,
+   35,
+   0,
+   0,
+   0
+  ],
+  [
+   36,
+   0,
+   0,
+   "#",
+   37,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   38,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   39,
+   0,
+   0,
+   0,
+   0,
+   40,
+   41,
+   42,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   43,
+   44,
+   45,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   46,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   47,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   48,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   49,
+   0,
+   0,
+   0,
+   0,
+   50,
+   51,
+   0,
+   0,
+   0,
+   0,
+   52,
+   53,
+   "#",
+   "#"
+  ],
+  [
+   54,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   55,
+   0,
+   0,
+   "#",
+   "#"
+  ],
+  [
+   56,
+   0,
+   0,
+   "#",
+   57,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   58,
+   0,
+   0,
+   "#",
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "#",
+   "A",
+   "R",
+   "M",
+   "#",
+   "#",
+   "M",
+   "I",
+   "C",
+   "A",
+   "#",
+   "S",
+   "T",
+   "A"
+  ],
+  [
+   "#",
+   "#",
+   "S",
+   "U",
+   "E",
+   "#",
+   "G",
+   "I",
+   "N",
+   "O",
+   "R",
+   "M",
+   "O",
+   "U",
+   "S"
+  ],
+  [
+   "#",
+   "#",
+   "K",
+   "E",
+   "N",
+   "T",
+   "U",
+   "C",
+   "K",
+   "Y",
+   "R",
+   "O",
+   "L",
+   "L",
+   "S"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "T",
+   "O",
+   "E",
+   "S",
+   "#",
+   "#",
+   "E",
+   "L",
+   "I",
+   "S",
+   "A"
+  ],
+  [
+   "T",
+   "I",
+   "E",
+   "R",
+   "O",
+   "D",
+   "S",
+   "#",
+   "L",
+   "A",
+   "S",
+   "T",
+   "D",
+   "A",
+   "Y"
+  ],
+  [
+   "O",
+   "X",
+   "F",
+   "O",
+   "R",
+   "D",
+   "S",
+   "H",
+   "O",
+   "R",
+   "T",
+   "S",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "S",
+   "N",
+   "I",
+   "T",
+   "#",
+   "#",
+   "#",
+   "I",
+   "C",
+   "E",
+   "E",
+   "#",
+   "G",
+   "O",
+   "D"
+  ],
+  [
+   "C",
+   "A",
+   "L",
+   "I",
+   "F",
+   "O",
+   "R",
+   "N",
+   "I",
+   "A",
+   "D",
+   "E",
+   "R",
+   "B",
+   "Y"
+  ],
+  [
+   "A",
+   "Y",
+   "E",
+   "#",
+   "R",
+   "A",
+   "I",
+   "D",
+   "#",
+   "#",
+   "#",
+   "V",
+   "I",
+   "A",
+   "L"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "B",
+   "E",
+   "R",
+   "M",
+   "U",
+   "D",
+   "A",
+   "C",
+   "O",
+   "M",
+   "M",
+   "A"
+  ],
+  [
+   "I",
+   "M",
+   "P",
+   "R",
+   "E",
+   "S",
+   "S",
+   "#",
+   "O",
+   "T",
+   "T",
+   "O",
+   "M",
+   "A",
+   "N"
+  ],
+  [
+   "F",
+   "E",
+   "L",
+   "I",
+   "Z",
+   "#",
+   "#",
+   "A",
+   "L",
+   "T",
+   "S",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "T",
+   "R",
+   "A",
+   "D",
+   "I",
+   "N",
+   "G",
+   "P",
+   "L",
+   "A",
+   "C",
+   "E",
+   "S",
+   "#",
+   "#"
+  ],
+  [
+   "A",
+   "L",
+   "I",
+   "E",
+   "N",
+   "A",
+   "T",
+   "E",
+   "S",
+   "#",
+   "A",
+   "G",
+   "O",
+   "#",
+   "#"
+  ],
+  [
+   "R",
+   "E",
+   "D",
+   "#",
+   "G",
+   "M",
+   "O",
+   "S",
+   "#",
+   "#",
+   "N",
+   "O",
+   "W",
+   "#",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Starfish can regrow one",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "Glittery flakes in granite",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Penn or Union: Abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 11,
+    "clue": "Press a suit?",
+    "enumeration": "3"
+   },
+   {
+    "number": 12,
+    "clue": "Big, twice over?",
+    "enumeration": "9"
+   },
+   {
+    "number": 14,
+    "clue": "Frankfort buns?",
+    "enumeration": "13",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "clue": "Digits you don't usually count on?",
+    "enumeration": "4"
+   },
+   {
+    "number": 17,
+    "clue": "Lab test with a Simpson inside",
+    "enumeration": "5"
+   },
+   {
+    "number": 18,
+    "clue": "Front-wheel steering links",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 22,
+    "clue": "When lockers get emptied",
+    "enumeration": "4 3"
+   },
+   {
+    "number": 24,
+    "clue": "Student films at Balliol?",
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 26,
+    "clue": "Petty sulk",
+    "enumeration": "4"
+   },
+   {
+    "number": 27,
+    "clue": "Drink that turns tongues blue",
+    "enumeration": "4"
+   },
+   {
+    "number": 28,
+    "clue": "Mars or Mercury",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Hollywood bowler?",
+    "enumeration": "15",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 36,
+    "clue": "Half of a sailor's yes",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Hit the fridge, say",
+    "enumeration": "4"
+   },
+   {
+    "number": 38,
+    "clue": "Perfume sample holder",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Punctuation mark that vanishes without a trace?",
+    "enumeration": "12",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 49
+     }
+    ]
+   },
+   {
+    "number": 43,
+    "clue": "Blow away",
+    "enumeration": "7"
+   },
+   {
+    "number": 46,
+    "clue": "Suleiman, for one",
+    "enumeration": "7"
+   },
+   {
+    "number": 47,
+    "clue": "Start of a bilingual December hit",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Spare online accounts",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "1983 comedy set at Christmastime, or what four spots on the map are doing here",
+    "enumeration": "7 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 14
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     }
+    ]
+   },
+   {
+    "number": 54,
+    "clue": "Drives away",
+    "enumeration": "9"
+   },
+   {
+    "number": 55,
+    "clue": "Sixth word of the Gettysburg Address",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Merlot, for one",
+    "enumeration": "3"
+   },
+   {
+    "number": 57,
+    "clue": "Some engineered crops, for short",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "\"Quit stalling!\"",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Stop wondering, maybe",
+    "enumeration": "3"
+   },
+   {
+    "number": 2,
+    "clue": "Kick oneself over",
+    "enumeration": "3"
+   },
+   {
+    "number": 3,
+    "clue": "Role named for Odysseus's friend",
+    "enumeration": "6"
+   },
+   {
+    "number": 4,
+    "clue": "Karaoke needs",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Supply for a squid or a tattooist",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Playing hard to get",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Ran in",
+    "enumeration": "8"
+   },
+   {
+    "number": 8,
+    "clue": "Favor, among friends",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Oklahoma's onetime oil capital",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Check for gold",
+    "enumeration": "5"
+   },
+   {
+    "number": 12,
+    "clue": "Jelly bean jar contest entry",
+    "enumeration": "5"
+   },
+   {
+    "number": 13,
+    "clue": "Gets a new coat?",
+    "enumeration": "5"
+   },
+   {
+    "number": 15,
+    "clue": "Barber with a pie-baking partner",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Puccini opera that ends with a leap",
+    "enumeration": "5"
+   },
+   {
+    "number": 19,
+    "clue": "Nix, in schoolyard code",
+    "enumeration": "5"
+   },
+   {
+    "number": 20,
+    "clue": "Skip the mailbox in April",
+    "enumeration": "5"
+   },
+   {
+    "number": 21,
+    "clue": "Edible dal scoop",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Chromosome addresses",
+    "enumeration": "4"
+   },
+   {
+    "number": 23,
+    "clue": "It's 51 in Nevada",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "Diwali celebrant, usually",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Hansel and Gretel's chronicler",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "President with a Nobel and two Grammys",
+    "enumeration": "5"
+   },
+   {
+    "number": 30,
+    "clue": "\"A Complete Unknown\" subject",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Locking up, as a laptop",
+    "enumeration": "8"
+   },
+   {
+    "number": 33,
+    "clue": "A crew pulls them",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Slam-dunk targets",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Vinaigrette base, briefly",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "One with a train behind her",
+    "enumeration": "5"
+   },
+   {
+    "number": 40,
+    "clue": "Some of them nest in Russia",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Start of an informal \"well done\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 42,
+    "clue": "Hospital cross-section, briefly",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 43,
+    "clue": "Ramadan sunset meal",
+    "enumeration": "5"
+   },
+   {
+    "number": 44,
+    "clue": "Country's Haggard",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Grunge flannel pattern",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Caesar's followers, in film",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "\"The Things They Carried\" setting, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 51,
+    "clue": "Muscle car in a 1964 hit",
+    "enumeration": "3"
+   },
+   {
+    "number": 52,
+    "clue": "Something to check at the door",
+    "enumeration": "3"
+   },
+   {
+    "number": 53,
+    "clue": "What you do before you reap",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "KENTUCKYROLLS",
+   "OXFORDSHORTS",
+   "CALIFORNIADERBY",
+   "BERMUDACOMMA"
+  ],
+  "revealer": "TRADINGPLACES",
+  "mechanism": "Wacky changes: swaps",
+  "tier": 3
+ }
+}
