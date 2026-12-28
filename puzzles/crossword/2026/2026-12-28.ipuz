@@ -1,0 +1,1029 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Party Lines",
+ "author": "Crossbot",
+ "date": "12/28/2026",
+ "difficulty": "Monday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   "#",
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   21,
+   "#",
+   22,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   23,
+   0,
+   0,
+   "#",
+   24,
+   25,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   26,
+   27,
+   28
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   29,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   30,
+   31,
+   0,
+   0,
+   0
+  ],
+  [
+   32,
+   33,
+   34,
+   0,
+   "#",
+   35,
+   0,
+   0,
+   "#",
+   "#",
+   36,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   37,
+   0,
+   0,
+   0,
+   38,
+   0,
+   "#",
+   "#",
+   "#",
+   39,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   41,
+   42,
+   0,
+   "#",
+   43,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   0,
+   0,
+   45,
+   46,
+   0,
+   0,
+   0,
+   47,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   48,
+   0,
+   0,
+   "#",
+   "#",
+   49,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   50,
+   51,
+   52
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   53,
+   54,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   55,
+   56,
+   0,
+   0,
+   0
+  ],
+  [
+   57,
+   58,
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   60,
+   "#",
+   61,
+   0,
+   0,
+   0
+  ],
+  [
+   62,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0
+  ],
+  [
+   65,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   "#",
+   67,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "S",
+   "A",
+   "S",
+   "S",
+   "#",
+   "E",
+   "S",
+   "C",
+   "#",
+   "S",
+   "C",
+   "R",
+   "A",
+   "P",
+   "E"
+  ],
+  [
+   "C",
+   "L",
+   "U",
+   "E",
+   "#",
+   "B",
+   "E",
+   "L",
+   "#",
+   "H",
+   "O",
+   "O",
+   "P",
+   "L",
+   "A"
+  ],
+  [
+   "A",
+   "L",
+   "I",
+   "T",
+   "#",
+   "B",
+   "E",
+   "O",
+   "U",
+   "R",
+   "G",
+   "U",
+   "E",
+   "S",
+   "T"
+  ],
+  [
+   "L",
+   "O",
+   "T",
+   "S",
+   "A",
+   "#",
+   "A",
+   "S",
+   "S",
+   "I",
+   "S",
+   "T",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "D",
+   "Y",
+   "E",
+   "#",
+   "S",
+   "P",
+   "L",
+   "E",
+   "E",
+   "N",
+   "#",
+   "#",
+   "N",
+   "O",
+   "T"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "W",
+   "H",
+   "Y",
+   "S",
+   "O",
+   "S",
+   "E",
+   "R",
+   "I",
+   "O",
+   "U",
+   "S"
+  ],
+  [
+   "M",
+   "A",
+   "S",
+   "H",
+   "#",
+   "R",
+   "O",
+   "N",
+   "#",
+   "#",
+   "A",
+   "N",
+   "I",
+   "T",
+   "A"
+  ],
+  [
+   "A",
+   "L",
+   "P",
+   "I",
+   "N",
+   "E",
+   "#",
+   "#",
+   "#",
+   "Y",
+   "E",
+   "S",
+   "S",
+   "I",
+   "R"
+  ],
+  [
+   "S",
+   "P",
+   "E",
+   "C",
+   "S",
+   "#",
+   "#",
+   "O",
+   "B",
+   "O",
+   "#",
+   "E",
+   "Y",
+   "E",
+   "S"
+  ],
+  [
+   "O",
+   "H",
+   "W",
+   "H",
+   "A",
+   "T",
+   "A",
+   "N",
+   "I",
+   "G",
+   "H",
+   "T",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "N",
+   "A",
+   "S",
+   "#",
+   "#",
+   "H",
+   "Y",
+   "E",
+   "N",
+   "A",
+   "S",
+   "#",
+   "E",
+   "S",
+   "T"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "F",
+   "R",
+   "I",
+   "E",
+   "N",
+   "D",
+   "#",
+   "N",
+   "I",
+   "N",
+   "T",
+   "H"
+  ],
+  [
+   "B",
+   "E",
+   "Y",
+   "O",
+   "U",
+   "R",
+   "S",
+   "E",
+   "L",
+   "F",
+   "#",
+   "A",
+   "V",
+   "E",
+   "R"
+  ],
+  [
+   "A",
+   "W",
+   "A",
+   "R",
+   "D",
+   "S",
+   "#",
+   "S",
+   "E",
+   "A",
+   "#",
+   "M",
+   "O",
+   "N",
+   "O"
+  ],
+  [
+   "S",
+   "E",
+   "P",
+   "T",
+   "E",
+   "T",
+   "#",
+   "S",
+   "S",
+   "N",
+   "#",
+   "B",
+   "Y",
+   "O",
+   "B"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Smart remarks",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Key at the top left",
+    "enumeration": "3"
+   },
+   {
+    "number": 8,
+    "clue": "Bike-fall souvenir",
+    "enumeration": "6"
+   },
+   {
+    "number": 14,
+    "clue": "Whodunit discovery",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "Sound unit named for a telephone pioneer",
+    "enumeration": "3"
+   },
+   {
+    "number": 16,
+    "clue": "Excited fuss",
+    "enumeration": "6"
+   },
+   {
+    "number": 17,
+    "clue": "Landed, as a butterfly",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Candelabra's welcoming number in \"Beauty and the Beast\"",
+    "enumeration": "2 3 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 20,
+    "clue": "Tons of, slangily",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Help in court?",
+    "enumeration": "6"
+   },
+   {
+    "number": 23,
+    "clue": "Indigo, for blue jeans",
+    "enumeration": "3"
+   },
+   {
+    "number": 24,
+    "clue": "Organ that's vented in anger",
+    "enumeration": "6"
+   },
+   {
+    "number": 26,
+    "clue": "Word in most of the Ten Commandments",
+    "enumeration": "3"
+   },
+   {
+    "number": 29,
+    "clue": "Question from Heath Ledger's Joker",
+    "enumeration": "3 2 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 32,
+    "clue": "Sitcom with a record-setting 1983 finale",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Hogwarts chess whiz",
+    "enumeration": "3"
+   },
+   {
+    "number": 36,
+    "clue": "She sings \"America\" in \"West Side Story\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 37,
+    "clue": "Like slalom and downhill skiing",
+    "enumeration": "6"
+   },
+   {
+    "number": 39,
+    "clue": "Private's reply",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 40,
+    "clue": "RAM and screen size, for two",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "For-sale ad abbr.",
+    "enumeration": "3"
+   },
+   {
+    "number": 43,
+    "clue": "Places for contacts",
+    "enumeration": "4"
+   },
+   {
+    "number": 44,
+    "clue": "Line before \"Late December back in '63\"",
+    "enumeration": "2 4 1 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 48,
+    "clue": "\"Illmatic\" rapper",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "Laughers on the savanna",
+    "enumeration": "6"
+   },
+   {
+    "number": 50,
+    "clue": "Miami's winter hrs.",
+    "enumeration": "3"
+   },
+   {
+    "number": 53,
+    "clue": "Add on Facebook",
+    "enumeration": "6"
+   },
+   {
+    "number": 55,
+    "clue": "Beethoven's final symphony",
+    "enumeration": "5"
+   },
+   {
+    "number": 57,
+    "clue": "Advice before a first date",
+    "enumeration": "2 8",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 61,
+    "clue": "State as a fact",
+    "enumeration": "4"
+   },
+   {
+    "number": 62,
+    "clue": "What the letters in EGOT stand for",
+    "enumeration": "6"
+   },
+   {
+    "number": 63,
+    "clue": "What the landlocked Caspian is called",
+    "enumeration": "3"
+   },
+   {
+    "number": 64,
+    "clue": "Like single-channel sound",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Days of the week, e.g.",
+    "enumeration": "6"
+   },
+   {
+    "number": 66,
+    "clue": "Nine-digit ID to keep private",
+    "enumeration": "3"
+   },
+   {
+    "number": 67,
+    "clue": "Party invitation letters, or what the first words of 18-, 29-, 44- and 57-Across sound like, in order",
+    "enumeration": "4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 29
+     },
+     {
+      "direction": "Across",
+      "number": 44
+     },
+     {
+      "direction": "Across",
+      "number": 57
+     }
+    ]
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Heat until almost boiling, as milk",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Brass or sterling silver",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Room upgrade, maybe",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Groups of reps",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Recede, like the tide",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Cross-reference words",
+    "enumeration": "3 4"
+   },
+   {
+    "number": 7,
+    "clue": "Finish buying, as a house",
+    "enumeration": "5 2"
+   },
+   {
+    "number": 8,
+    "clue": "Pilgrim's destination",
+    "enumeration": "6"
+   },
+   {
+    "number": 9,
+    "clue": "Gear teeth",
+    "enumeration": "4"
+   },
+   {
+    "number": 10,
+    "clue": "Lopsided win",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "Swinging gibbon, e.g.",
+    "enumeration": "3"
+   },
+   {
+    "number": 12,
+    "clue": "Magic word, in a text",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "Dig in",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Duct tape has many",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Campfire leftovers",
+    "enumeration": "3"
+   },
+   {
+    "number": 25,
+    "clue": "Ceremonial bonfire",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Like leaf blowers",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Off-the-clock self, on \"Severance\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Givers of Fabergé eggs",
+    "enumeration": "5"
+   },
+   {
+    "number": 29,
+    "clue": "Start of a chicken-and-egg question",
+    "enumeration": "5"
+   },
+   {
+    "number": 30,
+    "clue": "Issa of \"Insecure\" and \"Barbie\"",
+    "enumeration": "3"
+   },
+   {
+    "number": 31,
+    "clue": "Map within a map",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "Brick-and-mortar worker",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "Generation after Z",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Gushes, as lava",
+    "enumeration": "5"
+   },
+   {
+    "number": 38,
+    "clue": "Code-cracking org.",
+    "enumeration": "3"
+   },
+   {
+    "number": 39,
+    "clue": "Class with cows, cats and cobras",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Total harmony",
+    "enumeration": "7"
+   },
+   {
+    "number": 42,
+    "clue": "Cartoon runaways' bundles on sticks",
+    "enumeration": "7"
+   },
+   {
+    "number": 45,
+    "clue": "Desert hiker's complaint",
+    "enumeration": "6"
+   },
+   {
+    "number": 46,
+    "clue": "Votes in favor",
+    "enumeration": "4"
+   },
+   {
+    "number": 47,
+    "clue": "TV shopping inits.",
+    "enumeration": "3"
+   },
+   {
+    "number": 50,
+    "clue": "Diplomat on a mission",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Shorthand pro",
+    "enumeration": "5"
+   },
+   {
+    "number": 52,
+    "clue": "Hurt like a stubbed toe",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Couch-cushion construction",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Like cutting in line",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "\"Hello\" or \"goodbye,\" to a poet",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "English majors' degs.",
+    "enumeration": "3"
+   },
+   {
+    "number": 58,
+    "clue": "Dolly the clone, for one",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Bark like a Chihuahua",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "Ceiling cooler",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "BEOURGUEST",
+   "WHYSOSERIOUS",
+   "OHWHATANIGHT",
+   "BEYOURSELF"
+  ],
+  "revealer": "BYOB",
+  "mechanism": "Letters and sounds: letter-name homophones",
+  "tier": 1
+ }
+}
