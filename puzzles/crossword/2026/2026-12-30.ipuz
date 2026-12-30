@@ -1,0 +1,999 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Handle With Care",
+ "author": "Crossbot",
+ "date": "12/30/2026",
+ "difficulty": "Wednesday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   "#",
+   1,
+   2,
+   3,
+   "#",
+   4,
+   5,
+   6,
+   7,
+   "#",
+   8,
+   9,
+   10,
+   11,
+   "#"
+  ],
+  [
+   "#",
+   12,
+   0,
+   0,
+   "#",
+   13,
+   0,
+   0,
+   0,
+   "#",
+   14,
+   0,
+   0,
+   0,
+   15
+  ],
+  [
+   "#",
+   16,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0,
+   0,
+   18,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   19,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   21,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   "#",
+   23,
+   0,
+   0,
+   0
+  ],
+  [
+   24,
+   0,
+   0,
+   0,
+   0,
+   25,
+   26,
+   0,
+   0,
+   "#",
+   27,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   28,
+   0,
+   0,
+   "#",
+   "#",
+   29,
+   0,
+   0,
+   "#",
+   30,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   31,
+   32,
+   0,
+   0,
+   0,
+   33,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   34,
+   35,
+   0,
+   0,
+   0,
+   "#",
+   36,
+   0,
+   0,
+   "#",
+   "#",
+   37,
+   38,
+   39
+  ],
+  [
+   40,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   41,
+   0,
+   0,
+   0,
+   42,
+   43,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   0,
+   "#",
+   45,
+   0,
+   0,
+   "#",
+   "#",
+   46,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   47,
+   0,
+   0,
+   0,
+   48,
+   0,
+   0,
+   "#",
+   49,
+   50,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   51,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   52,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   "#"
+  ],
+  [
+   53,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   54,
+   0,
+   0,
+   0,
+   "#",
+   55,
+   0,
+   0,
+   "#"
+  ],
+  [
+   "#",
+   56,
+   0,
+   0,
+   0,
+   "#",
+   57,
+   0,
+   0,
+   0,
+   "#",
+   58,
+   0,
+   0,
+   "#"
+  ]
+ ],
+ "solution": [
+  [
+   "#",
+   "S",
+   "U",
+   "S",
+   "#",
+   "E",
+   "A",
+   "R",
+   "S",
+   "#",
+   "R",
+   "I",
+   "F",
+   "E",
+   "#"
+  ],
+  [
+   "#",
+   "C",
+   "P",
+   "A",
+   "#",
+   "S",
+   "L",
+   "O",
+   "P",
+   "#",
+   "I",
+   "R",
+   "U",
+   "L",
+   "E"
+  ],
+  [
+   "#",
+   "O",
+   "L",
+   "Y",
+   "M",
+   "P",
+   "I",
+   "C",
+   "R",
+   "E",
+   "C",
+   "O",
+   "R",
+   "D",
+   "S"
+  ],
+  [
+   "A",
+   "R",
+   "I",
+   "S",
+   "I",
+   "N",
+   "G",
+   "#",
+   "I",
+   "R",
+   "O",
+   "N",
+   "I",
+   "E",
+   "S"
+  ],
+  [
+   "U",
+   "P",
+   "F",
+   "O",
+   "R",
+   "#",
+   "#",
+   "P",
+   "E",
+   "R",
+   "#",
+   "M",
+   "O",
+   "R",
+   "E"
+  ],
+  [
+   "K",
+   "I",
+   "T",
+   "K",
+   "A",
+   "T",
+   "B",
+   "A",
+   "R",
+   "#",
+   "M",
+   "A",
+   "U",
+   "L",
+   "S"
+  ],
+  [
+   "S",
+   "O",
+   "S",
+   "#",
+   "#",
+   "R",
+   "O",
+   "Y",
+   "#",
+   "K",
+   "I",
+   "S",
+   "S",
+   "Y",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "G",
+   "L",
+   "O",
+   "W",
+   "S",
+   "T",
+   "I",
+   "C",
+   "K",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "H",
+   "A",
+   "R",
+   "P",
+   "Y",
+   "#",
+   "L",
+   "A",
+   "N",
+   "#",
+   "#",
+   "D",
+   "I",
+   "E"
+  ],
+  [
+   "P",
+   "A",
+   "R",
+   "E",
+   "S",
+   "#",
+   "P",
+   "I",
+   "G",
+   "G",
+   "Y",
+   "B",
+   "A",
+   "N",
+   "K"
+  ],
+  [
+   "O",
+   "R",
+   "C",
+   "A",
+   "#",
+   "P",
+   "U",
+   "P",
+   "#",
+   "#",
+   "O",
+   "U",
+   "N",
+   "C",
+   "E"
+  ],
+  [
+   "E",
+   "R",
+   "A",
+   "S",
+   "U",
+   "R",
+   "E",
+   "#",
+   "T",
+   "A",
+   "L",
+   "L",
+   "I",
+   "E",
+   "S"
+  ],
+  [
+   "M",
+   "A",
+   "D",
+   "E",
+   "T",
+   "O",
+   "B",
+   "E",
+   "B",
+   "R",
+   "O",
+   "K",
+   "E",
+   "N",
+   "#"
+  ],
+  [
+   "S",
+   "H",
+   "I",
+   "R",
+   "E",
+   "#",
+   "L",
+   "E",
+   "S",
+   "T",
+   "#",
+   "E",
+   "L",
+   "S",
+   "#"
+  ],
+  [
+   "#",
+   "S",
+   "A",
+   "S",
+   "S",
+   "#",
+   "A",
+   "L",
+   "P",
+   "S",
+   "#",
+   "D",
+   "A",
+   "E",
+   "#"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Shady, in “Among Us”",
+    "enumeration": "3"
+   },
+   {
+    "number": 4,
+    "clue": "First bites of a chocolate bunny, maybe",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "All over, as rumors",
+    "enumeration": "4"
+   },
+   {
+    "number": 12,
+    "clue": "April is a busy mo. for one",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "A.I.-generated junk",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "“Nobody beats me!”",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "*Usain Bolt’s 9.63 seconds and others",
+    "enumeration": "7 7",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 19,
+    "clue": "Emerging",
+    "enumeration": "7"
+   },
+   {
+    "number": 20,
+    "clue": "A pickpocket getting robbed, etc.",
+    "enumeration": "7"
+   },
+   {
+    "number": 21,
+    "clue": "Game to try",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Slash, in “$/lb.”",
+    "enumeration": "3"
+   },
+   {
+    "number": 23,
+    "clue": "What less is, to a minimalist",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "*Candy with four fingers",
+    "enumeration": "3 3 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 27,
+    "clue": "Log-splitting hammers",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Title of hits by ABBA and Rihanna",
+    "enumeration": "3"
+   },
+   {
+    "number": 29,
+    "clue": "Shiv or Kendall, on TV",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Prone to smooching",
+    "enumeration": "5"
+   },
+   {
+    "number": 31,
+    "clue": "*It brings chemistry to a rave",
+    "enumeration": "4 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 34,
+    "clue": "Winged woman of myth",
+    "enumeration": "5"
+   },
+   {
+    "number": 36,
+    "clue": "In-house connection, for short",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Cube with 21 dots",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Peels, as a pear",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "*It takes in change through its back",
+    "enumeration": "5 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 51
+     }
+    ]
+   },
+   {
+    "number": 44,
+    "clue": "Black-and-white pod member",
+    "enumeration": "4"
+   },
+   {
+    "number": 45,
+    "clue": "Baby shark, technically",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Forever stamp’s limit",
+    "enumeration": "5"
+   },
+   {
+    "number": 47,
+    "clue": "Rubbing out, or the novel behind “American Fiction”",
+    "enumeration": "7"
+   },
+   {
+    "number": 49,
+    "clue": "Marks grouped in fives",
+    "enumeration": "7"
+   },
+   {
+    "number": 51,
+    "clue": "Like New Year’s resolutions, to a cynic, or like the starred answers",
+    "enumeration": "4 2 2 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 16
+     },
+     {
+      "direction": "Across",
+      "number": 24
+     },
+     {
+      "direction": "Across",
+      "number": 31
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     }
+    ]
+   },
+   {
+    "number": 53,
+    "clue": "Bilbo’s birthday party locale, with “the”",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "In case, in old warnings",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Overhead lines, in Chicago",
+    "enumeration": "3"
+   },
+   {
+    "number": 56,
+    "clue": "Lip",
+    "enumeration": "4"
+   },
+   {
+    "number": 57,
+    "clue": "Hannibal’s elephants crossed them",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Front half of “Daewoo”",
+    "enumeration": "3"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Halloween baby, e.g.",
+    "enumeration": "7"
+   },
+   {
+    "number": 2,
+    "clue": "Raises the spirits of",
+    "enumeration": "7"
+   },
+   {
+    "number": 3,
+    "clue": "Gives the nod",
+    "enumeration": "4 2"
+   },
+   {
+    "number": 4,
+    "clue": "Game show network?",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Sacha Baron Cohen’s tracksuited interviewer",
+    "enumeration": "4"
+   },
+   {
+    "number": 6,
+    "clue": "Bird that carried Sinbad",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "More nimble at 90, say",
+    "enumeration": "6"
+   },
+   {
+    "number": 8,
+    "clue": "Mob-busting law",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Headgear for a Dumas prisoner",
+    "enumeration": "4 4"
+   },
+   {
+    "number": 10,
+    "clue": "Fast follower, at the movies?",
+    "enumeration": "7"
+   },
+   {
+    "number": 11,
+    "clue": "Getting on",
+    "enumeration": "7"
+   },
+   {
+    "number": 15,
+    "clue": "Mississippi has four",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "“Look!” in Lima",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Zig when you should zag",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Puffins and their kin",
+    "enumeration": "4"
+   },
+   {
+    "number": 22,
+    "clue": "Stub listing what was withheld",
+    "enumeration": "7"
+   },
+   {
+    "number": 25,
+    "clue": "City undone by a gift horse",
+    "enumeration": "4"
+   },
+   {
+    "number": 26,
+    "clue": "Archer’s need, or cellist’s",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "It’s dropped for effect",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "Checker that can move backward",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "“The Outsiders” gang",
+    "enumeration": "8"
+   },
+   {
+    "number": 32,
+    "clue": "Albums flipped halfway through",
+    "enumeration": "3"
+   },
+   {
+    "number": 33,
+    "clue": "Name in spray paint",
+    "enumeration": "3"
+   },
+   {
+    "number": 34,
+    "clue": "Casino chain with a palindromic founder",
+    "enumeration": "7"
+   },
+   {
+    "number": 35,
+    "clue": "Idyllic land of shepherds",
+    "enumeration": "7"
+   },
+   {
+    "number": 37,
+    "clue": "Girl named for the lions’ den survivor",
+    "enumeration": "7"
+   },
+   {
+    "number": 38,
+    "clue": "Burnt offering?",
+    "enumeration": "7"
+   },
+   {
+    "number": 39,
+    "clue": "Barely manages, with “out”",
+    "enumeration": "4"
+   },
+   {
+    "number": 40,
+    "clue": "Works measured in feet",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "Cinco de Mayo battle site",
+    "enumeration": "6"
+   },
+   {
+    "number": 42,
+    "clue": "Texter’s excuse for a splurge",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "Put on muscle, with “up”",
+    "enumeration": "6"
+   },
+   {
+    "number": 45,
+    "clue": "Entry on the plus side",
+    "enumeration": "3"
+   },
+   {
+    "number": 48,
+    "clue": "They gave a state its name",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "Big spoon, in a recipe",
+    "enumeration": "4"
+   },
+   {
+    "number": 50,
+    "clue": "Newspaper section with reviews",
+    "enumeration": "4"
+   },
+   {
+    "number": 52,
+    "clue": "Sargasso Sea spawner",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "OLYMPICRECORDS",
+   "KITKATBAR",
+   "GLOWSTICK",
+   "PIGGYBANK"
+  ],
+  "revealer": "MADETOBEBROKEN",
+  "mechanism": "Senses and sets: a set by meaning alone",
+  "tier": 2
+ }
+}
