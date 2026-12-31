@@ -1,0 +1,1019 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Mixed Signals",
+ "author": "Crossbot",
+ "date": "12/31/2026",
+ "difficulty": "Thursday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   9,
+   "#",
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   "#",
+   18,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   0,
+   21,
+   "#",
+   "#",
+   22,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   23,
+   0,
+   0,
+   0,
+   0,
+   24,
+   25,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   26,
+   27,
+   28
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   29,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   30,
+   31,
+   0,
+   0,
+   0
+  ],
+  [
+   32,
+   33,
+   34,
+   35,
+   0,
+   0,
+   0,
+   36,
+   37,
+   "#",
+   "#",
+   38,
+   0,
+   0,
+   0
+  ],
+  [
+   39,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   40,
+   41,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   42,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   43,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   0,
+   45,
+   "#",
+   "#",
+   "#",
+   46,
+   0,
+   0,
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   47,
+   0,
+   0,
+   "#",
+   48,
+   49,
+   50,
+   51,
+   0,
+   0,
+   0,
+   52,
+   53,
+   54,
+   55
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   56,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   57,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   58,
+   59,
+   60,
+   0,
+   0,
+   0,
+   0,
+   0,
+   61,
+   62,
+   "#",
+   63,
+   0,
+   0,
+   0
+  ],
+  [
+   64,
+   0,
+   0,
+   0,
+   "#",
+   65,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0
+  ],
+  [
+   67,
+   0,
+   0,
+   0,
+   "#",
+   68,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   69,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "F",
+   "A",
+   "C",
+   "T",
+   "#",
+   "S",
+   "H",
+   "E",
+   "L",
+   "F",
+   "#",
+   "F",
+   "L",
+   "U",
+   "B"
+  ],
+  [
+   "A",
+   "M",
+   "O",
+   "R",
+   "#",
+   "A",
+   "U",
+   "R",
+   "A",
+   "L",
+   "#",
+   "L",
+   "I",
+   "R",
+   "A"
+  ],
+  [
+   "D",
+   "I",
+   "R",
+   "E",
+   "#",
+   "T",
+   "E",
+   "E",
+   "N",
+   "Y",
+   "W",
+   "E",
+   "E",
+   "N",
+   "Y"
+  ],
+  [
+   "E",
+   "G",
+   "G",
+   "E",
+   "D",
+   "#",
+   "#",
+   "C",
+   "A",
+   "N",
+   "O",
+   "E",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "R",
+   "A",
+   "I",
+   "S",
+   "E",
+   "A",
+   "S",
+   "T",
+   "I",
+   "N",
+   "K",
+   "#",
+   "C",
+   "E",
+   "O"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "#",
+   "I",
+   "N",
+   "A",
+   "#",
+   "#",
+   "#",
+   "S",
+   "L",
+   "A",
+   "C",
+   "K"
+  ],
+  [
+   "O",
+   "H",
+   "H",
+   "E",
+   "C",
+   "K",
+   "Y",
+   "E",
+   "S",
+   "#",
+   "#",
+   "A",
+   "R",
+   "A",
+   "B"
+  ],
+  [
+   "L",
+   "E",
+   "A",
+   "V",
+   "E",
+   "H",
+   "I",
+   "G",
+   "H",
+   "A",
+   "N",
+   "D",
+   "D",
+   "R",
+   "Y"
+  ],
+  [
+   "D",
+   "A",
+   "T",
+   "E",
+   "#",
+   "#",
+   "T",
+   "O",
+   "O",
+   "N",
+   "E",
+   "S",
+   "I",
+   "D",
+   "E"
+  ],
+  [
+   "I",
+   "R",
+   "E",
+   "N",
+   "E",
+   "#",
+   "#",
+   "#",
+   "C",
+   "Y",
+   "A",
+   "#",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "E",
+   "T",
+   "D",
+   "#",
+   "K",
+   "N",
+   "O",
+   "C",
+   "K",
+   "A",
+   "R",
+   "O",
+   "U",
+   "N",
+   "D"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "P",
+   "E",
+   "A",
+   "R",
+   "L",
+   "#",
+   "#",
+   "S",
+   "A",
+   "V",
+   "O",
+   "R"
+  ],
+  [
+   "S",
+   "T",
+   "R",
+   "E",
+   "S",
+   "S",
+   "T",
+   "E",
+   "S",
+   "T",
+   "#",
+   "S",
+   "U",
+   "R",
+   "E"
+  ],
+  [
+   "O",
+   "M",
+   "I",
+   "T",
+   "#",
+   "T",
+   "H",
+   "R",
+   "E",
+   "E",
+   "#",
+   "E",
+   "L",
+   "M",
+   "S"
+  ],
+  [
+   "D",
+   "I",
+   "B",
+   "S",
+   "#",
+   "Y",
+   "O",
+   "K",
+   "E",
+   "D",
+   "#",
+   "S",
+   "A",
+   "S",
+   "S"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Something to check before publishing",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "Perch for Santa's little informant",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Blooper-reel entry",
+    "enumeration": "4"
+   },
+   {
+    "number": 14,
+    "clue": "Cupid's alias",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "Like a hearing problem",
+    "enumeration": "5"
+   },
+   {
+    "number": 16,
+    "clue": "Turkish bread?",
+    "enumeration": "4"
+   },
+   {
+    "number": 17,
+    "clue": "Like the wolf \"revived\" in 2025",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Minute",
+    "enumeration": "5-5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 58
+     }
+    ]
+   },
+   {
+    "number": 20,
+    "clue": "Hit with a dozen, perhaps",
+    "enumeration": "5"
+   },
+   {
+    "number": 22,
+    "clue": "Craft shouldered on a portage",
+    "enumeration": "5"
+   },
+   {
+    "number": 23,
+    "clue": "Object",
+    "enumeration": "5 1 5",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 58
+     }
+    ]
+   },
+   {
+    "number": 26,
+    "clue": "Firm leader, for short?",
+    "enumeration": "3"
+   },
+   {
+    "number": 29,
+    "clue": "\"How easy is that?\" cook, familiarly",
+    "enumeration": "3"
+   },
+   {
+    "number": 30,
+    "clue": "You might cut some for a friend",
+    "enumeration": "5"
+   },
+   {
+    "number": 32,
+    "clue": "\"You don't have to ask me twice!\"",
+    "enumeration": "2 4 3"
+   },
+   {
+    "number": 38,
+    "clue": "Like the Cairo-based league",
+    "enumeration": "4"
+   },
+   {
+    "number": 39,
+    "clue": "Desert",
+    "enumeration": "5 4 3 3",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     },
+     {
+      "direction": "Across",
+      "number": 58
+     }
+    ]
+   },
+   {
+    "number": 42,
+    "clue": "Fruit in sticky toffee pudding",
+    "enumeration": "4"
+   },
+   {
+    "number": 43,
+    "clue": "How a curious dog cocks its head",
+    "enumeration": "2 3 4"
+   },
+   {
+    "number": 44,
+    "clue": "Adler who outwitted Holmes",
+    "enumeration": "5"
+   },
+   {
+    "number": 46,
+    "clue": "\"Later!,\" to a texter",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "When you'll be off, for short?",
+    "enumeration": "3"
+   },
+   {
+    "number": 48,
+    "clue": "Buffet",
+    "enumeration": "5 6",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 58
+     }
+    ]
+   },
+   {
+    "number": 56,
+    "clue": "Irritated oyster's output",
+    "enumeration": "5"
+   },
+   {
+    "number": 57,
+    "clue": "Linger over",
+    "enumeration": "5"
+   },
+   {
+    "number": 58,
+    "clue": "Cardiologist's treadmill session, or what the four one-word clues give you",
+    "enumeration": "6 4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 18
+     },
+     {
+      "direction": "Across",
+      "number": 23
+     },
+     {
+      "direction": "Across",
+      "number": 39
+     },
+     {
+      "direction": "Across",
+      "number": 48
+     }
+    ]
+   },
+   {
+    "number": 63,
+    "clue": "Free from doubt",
+    "enumeration": "4"
+   },
+   {
+    "number": 64,
+    "clue": "Skip, as anchovies",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Shot from downtown",
+    "enumeration": "5"
+   },
+   {
+    "number": 66,
+    "clue": "Dutch disease victims",
+    "enumeration": "4"
+   },
+   {
+    "number": 67,
+    "clue": "Front-seat claim",
+    "enumeration": "4"
+   },
+   {
+    "number": 68,
+    "clue": "Very muscular, in gym slang",
+    "enumeration": "5"
+   },
+   {
+    "number": 69,
+    "clue": "\"Make me!,\" for example",
+    "enumeration": "4"
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Slider on a mixing board",
+    "enumeration": "5"
+   },
+   {
+    "number": 2,
+    "clue": "Frida, to a friend",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Buckingham Palace barker, once",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Genealogists' diagrams",
+    "enumeration": "5"
+   },
+   {
+    "number": 5,
+    "clue": "Was on the bench",
+    "enumeration": "3"
+   },
+   {
+    "number": 6,
+    "clue": "Smart bulb setting",
+    "enumeration": "3"
+   },
+   {
+    "number": 7,
+    "clue": "Put up, as a monument",
+    "enumeration": "5"
+   },
+   {
+    "number": 8,
+    "clue": "Island mostly bought by Larry Ellison in 2012",
+    "enumeration": "5"
+   },
+   {
+    "number": 9,
+    "clue": "Gillian who wrote \"Gone Girl\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Take to the hills",
+    "enumeration": "4"
+   },
+   {
+    "number": 11,
+    "clue": "\"Love the gift,\" perhaps",
+    "enumeration": "3"
+   },
+   {
+    "number": 12,
+    "clue": "Source of church-social refills",
+    "enumeration": "3"
+   },
+   {
+    "number": 13,
+    "clue": "Ambulance's spot",
+    "enumeration": "3"
+   },
+   {
+    "number": 19,
+    "clue": "Pans whose \"breath\" flavors fried rice",
+    "enumeration": "4"
+   },
+   {
+    "number": 21,
+    "clue": "Prepare for a January takeoff",
+    "enumeration": "5"
+   },
+   {
+    "number": 24,
+    "clue": "What Egyptian gods carry by the loop",
+    "enumeration": "4"
+   },
+   {
+    "number": 25,
+    "clue": "\"Go on, spill!\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 26,
+    "clue": "Buttoned sweater, for short",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "Stampless birthday greeting",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Hasty phone farewell",
+    "enumeration": "5"
+   },
+   {
+    "number": 31,
+    "clue": "Fellows in Fife",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "\"My Girl\" or \"Respect,\" e.g.",
+    "enumeration": "5"
+   },
+   {
+    "number": 33,
+    "clue": "Artichoke's best part",
+    "enumeration": "5"
+   },
+   {
+    "number": 34,
+    "clue": "Gave zero stars, maybe",
+    "enumeration": "5"
+   },
+   {
+    "number": 35,
+    "clue": "All settled up",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "It's easily stroked or bruised",
+    "enumeration": "3"
+   },
+   {
+    "number": 37,
+    "clue": "Winter doorknob surprise",
+    "enumeration": "5"
+   },
+   {
+    "number": 40,
+    "clue": "Taylor-Joy of \"The Queen's Gambit\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 41,
+    "clue": "Gets warmer, in a way",
+    "enumeration": "5"
+   },
+   {
+    "number": 45,
+    "clue": "Stretches, with \"out\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 49,
+    "clue": "Like an unhittable curveball",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Doc who sets things straight?",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "One working for justice?",
+    "enumeration": "5"
+   },
+   {
+    "number": 52,
+    "clue": "Caravan route rest stops",
+    "enumeration": "5"
+   },
+   {
+    "number": 53,
+    "clue": "Dangler in a cartoon scream",
+    "enumeration": "5"
+   },
+   {
+    "number": 54,
+    "clue": "Unwritten rules",
+    "enumeration": "5"
+   },
+   {
+    "number": 55,
+    "clue": "Garment that split the internet in 2015",
+    "enumeration": "5"
+   },
+   {
+    "number": 56,
+    "clue": "Indulges, as a nudging cat",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Yard goods?",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "Overshare reply, briefly",
+    "enumeration": "3"
+   },
+   {
+    "number": 60,
+    "clue": "Part of a rack",
+    "enumeration": "3"
+   },
+   {
+    "number": 61,
+    "clue": "Get the picture",
+    "enumeration": "3"
+   },
+   {
+    "number": 62,
+    "clue": "Red-carpet talk org.",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "TEENYWEENY",
+   "RAISEASTINK",
+   "LEAVEHIGHANDDRY",
+   "KNOCKAROUND"
+  ],
+  "revealer": "STRESSTEST",
+  "mechanism": "Tricks in the clues: symbols and heteronyms",
+  "tier": 4
+ }
+}
