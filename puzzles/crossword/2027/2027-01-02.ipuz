@@ -1,0 +1,1029 @@
+{
+ "version": "http://ipuz.org/v2",
+ "kind": [
+  "http://ipuz.org/crossword#1"
+ ],
+ "title": "Edge Cases",
+ "author": "Crossbot",
+ "date": "01/02/2027",
+ "difficulty": "Saturday",
+ "origin": "crossword-constructor (Claude Code skill); word list: spread the word(list), CC BY-NC-SA 4.0",
+ "block": "#",
+ "empty": 0,
+ "dimensions": {
+  "width": 15,
+  "height": 15
+ },
+ "showenumerations": false,
+ "puzzle": [
+  [
+   1,
+   2,
+   3,
+   4,
+   "#",
+   5,
+   6,
+   7,
+   8,
+   "#",
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  [
+   14,
+   0,
+   0,
+   0,
+   "#",
+   15,
+   0,
+   0,
+   0,
+   "#",
+   16,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   17,
+   0,
+   0,
+   0,
+   18,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   19,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   20,
+   0,
+   0,
+   "#",
+   21,
+   0,
+   0,
+   0,
+   0,
+   22,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "#",
+   23,
+   0,
+   24,
+   0,
+   0,
+   0,
+   "#",
+   "#",
+   25,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   26,
+   0,
+   0,
+   "#",
+   27,
+   28,
+   0,
+   "#",
+   "#",
+   29,
+   30,
+   31
+  ],
+  [
+   32,
+   33,
+   34,
+   0,
+   0,
+   "#",
+   35,
+   0,
+   0,
+   0,
+   36,
+   37,
+   0,
+   0,
+   0
+  ],
+  [
+   38,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   39,
+   0,
+   0,
+   "#",
+   40,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   41,
+   0,
+   0,
+   0,
+   0,
+   42,
+   0,
+   0,
+   0,
+   "#",
+   43,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   44,
+   0,
+   0,
+   "#",
+   "#",
+   45,
+   0,
+   0,
+   "#",
+   46,
+   0,
+   0,
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   47,
+   48,
+   0,
+   "#",
+   "#",
+   49,
+   0,
+   0,
+   0,
+   50,
+   51,
+   "#"
+  ],
+  [
+   52,
+   53,
+   54,
+   0,
+   0,
+   0,
+   55,
+   56,
+   0,
+   0,
+   0,
+   "#",
+   57,
+   0,
+   58
+  ],
+  [
+   59,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   60,
+   0,
+   0,
+   0,
+   0,
+   61,
+   0,
+   0,
+   0
+  ],
+  [
+   62,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   63,
+   0,
+   0,
+   0,
+   "#",
+   64,
+   0,
+   0,
+   0
+  ],
+  [
+   65,
+   0,
+   0,
+   0,
+   0,
+   "#",
+   66,
+   0,
+   0,
+   0,
+   "#",
+   67,
+   0,
+   0,
+   0
+  ]
+ ],
+ "solution": [
+  [
+   "B",
+   "R",
+   "I",
+   "M",
+   "#",
+   "S",
+   "T",
+   "I",
+   "R",
+   "#",
+   "A",
+   "G",
+   "A",
+   "T",
+   "E"
+  ],
+  [
+   "L",
+   "I",
+   "N",
+   "E",
+   "#",
+   "O",
+   "H",
+   "S",
+   "O",
+   "#",
+   "N",
+   "A",
+   "S",
+   "A",
+   "L"
+  ],
+  [
+   "I",
+   "C",
+   "A",
+   "N",
+   "T",
+   "D",
+   "O",
+   "I",
+   "T",
+   "#",
+   "T",
+   "R",
+   "I",
+   "L",
+   "L"
+  ],
+  [
+   "P",
+   "E",
+   "P",
+   "#",
+   "H",
+   "O",
+   "S",
+   "T",
+   "I",
+   "L",
+   "E",
+   "T",
+   "A",
+   "K",
+   "E"
+  ],
+  [
+   "#",
+   "S",
+   "T",
+   "R",
+   "I",
+   "P",
+   "E",
+   "#",
+   "#",
+   "A",
+   "S",
+   "H",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "A",
+   "C",
+   "E",
+   "#",
+   "A",
+   "R",
+   "M",
+   "#",
+   "#",
+   "S",
+   "H",
+   "E"
+  ],
+  [
+   "B",
+   "R",
+   "I",
+   "N",
+   "K",
+   "#",
+   "T",
+   "H",
+   "E",
+   "P",
+   "A",
+   "R",
+   "T",
+   "Y",
+   "S"
+  ],
+  [
+   "O",
+   "U",
+   "N",
+   "C",
+   "E",
+   "#",
+   "E",
+   "E",
+   "L",
+   "#",
+   "T",
+   "H",
+   "U",
+   "M",
+   "P"
+  ],
+  [
+   "N",
+   "I",
+   "G",
+   "H",
+   "T",
+   "S",
+   "T",
+   "A",
+   "Y",
+   "#",
+   "T",
+   "I",
+   "N",
+   "N",
+   "Y"
+  ],
+  [
+   "D",
+   "N",
+   "A",
+   "#",
+   "#",
+   "W",
+   "E",
+   "D",
+   "#",
+   "W",
+   "A",
+   "N",
+   "#",
+   "#",
+   "#"
+  ],
+  [
+   "#",
+   "#",
+   "#",
+   "A",
+   "H",
+   "A",
+   "#",
+   "#",
+   "B",
+   "E",
+   "C",
+   "O",
+   "O",
+   "L",
+   "#"
+  ],
+  [
+   "A",
+   "N",
+   "D",
+   "D",
+   "O",
+   "N",
+   "E",
+   "W",
+   "I",
+   "T",
+   "H",
+   "#",
+   "M",
+   "O",
+   "M"
+  ],
+  [
+   "L",
+   "O",
+   "O",
+   "M",
+   "S",
+   "#",
+   "G",
+   "O",
+   "L",
+   "D",
+   "E",
+   "N",
+   "E",
+   "R",
+   "A"
+  ],
+  [
+   "U",
+   "N",
+   "L",
+   "I",
+   "T",
+   "#",
+   "G",
+   "O",
+   "G",
+   "O",
+   "#",
+   "A",
+   "G",
+   "E",
+   "R"
+  ],
+  [
+   "M",
+   "E",
+   "L",
+   "T",
+   "S",
+   "#",
+   "O",
+   "L",
+   "E",
+   "G",
+   "#",
+   "H",
+   "A",
+   "N",
+   "G"
+  ]
+ ],
+ "clues": {
+  "Across": [
+   {
+    "number": 1,
+    "clue": "Be ready to spill",
+    "enumeration": "4"
+   },
+   {
+    "number": 5,
+    "clue": "What a scandal causes",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "It might get knocked out of the ring",
+    "enumeration": "5"
+   },
+   {
+    "number": 14,
+    "clue": "Part of a part",
+    "enumeration": "4"
+   },
+   {
+    "number": 15,
+    "clue": "How pretty Maria feels, in song",
+    "enumeration": "4"
+   },
+   {
+    "number": 16,
+    "clue": "Like M and N",
+    "enumeration": "5"
+   },
+   {
+    "number": 17,
+    "clue": "Defeatist's declaration",
+    "enumeration": "1 4 2 2"
+   },
+   {
+    "number": 19,
+    "clue": "The \"rr\" in \"perro,\" for one",
+    "enumeration": "5"
+   },
+   {
+    "number": 20,
+    "clue": "Bounce",
+    "enumeration": "3"
+   },
+   {
+    "number": 21,
+    "clue": "Raider's goal",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 35
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 23,
+    "clue": "Zebra crossing?",
+    "enumeration": "6"
+   },
+   {
+    "number": 25,
+    "clue": "Fire proof?",
+    "enumeration": "3"
+   },
+   {
+    "number": 26,
+    "clue": "One in a suit",
+    "enumeration": "3"
+   },
+   {
+    "number": 27,
+    "clue": "Place for a shot",
+    "enumeration": "3"
+   },
+   {
+    "number": 29,
+    "clue": "Seashell seller, in a tongue twister",
+    "enumeration": "3"
+   },
+   {
+    "number": 32,
+    "clue": "Where falls begin",
+    "enumeration": "5"
+   },
+   {
+    "number": 35,
+    "clue": "News to guests at 2 a.m., maybe",
+    "enumeration": "9",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 38,
+    "clue": "What five quarters weigh",
+    "enumeration": "5"
+   },
+   {
+    "number": 39,
+    "clue": "Fish jellied in London's East End",
+    "enumeration": "3"
+   },
+   {
+    "number": 40,
+    "clue": "Rabbit's alarm",
+    "enumeration": "5"
+   },
+   {
+    "number": 41,
+    "clue": "It may follow a missed connection",
+    "enumeration": "9",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 43,
+    "clue": "Short on bass",
+    "enumeration": "5"
+   },
+   {
+    "number": 44,
+    "clue": "It unzips to copy itself",
+    "enumeration": "3"
+   },
+   {
+    "number": 45,
+    "clue": "Joined a union?",
+    "enumeration": "3"
+   },
+   {
+    "number": 46,
+    "clue": "Hardly flushed",
+    "enumeration": "3"
+   },
+   {
+    "number": 47,
+    "clue": "Sound of a breakthrough",
+    "enumeration": "3"
+   },
+   {
+    "number": 49,
+    "clue": "\"Act natural!\"",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 52,
+    "clue": "Like ancient history",
+    "enumeration": "11",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 67
+     }
+    ]
+   },
+   {
+    "number": 57,
+    "clue": "Delivery person?",
+    "enumeration": "3"
+   },
+   {
+    "number": 59,
+    "clue": "They're warped",
+    "enumeration": "5"
+   },
+   {
+    "number": 60,
+    "clue": "The 1990s, for the Bulls",
+    "enumeration": "6 3"
+   },
+   {
+    "number": 62,
+    "clue": "Waiting for a match?",
+    "enumeration": "5"
+   },
+   {
+    "number": 63,
+    "clue": "Funk style born in D.C.",
+    "enumeration": "4"
+   },
+   {
+    "number": 64,
+    "clue": "Oak barrel, to whiskey",
+    "enumeration": "4"
+   },
+   {
+    "number": 65,
+    "clue": "Goes from cone to puddle",
+    "enumeration": "5"
+   },
+   {
+    "number": 66,
+    "clue": "Cassini who dressed Jackie Kennedy",
+    "enumeration": "4"
+   },
+   {
+    "number": 67,
+    "clue": "January 1 woe, as this answer and four others show at the grid's edge",
+    "enumeration": "4",
+    "references": [
+     {
+      "direction": "Across",
+      "number": 21
+     },
+     {
+      "direction": "Across",
+      "number": 35
+     },
+     {
+      "direction": "Across",
+      "number": 41
+     },
+     {
+      "direction": "Across",
+      "number": 52
+     }
+    ]
+   }
+  ],
+  "Down": [
+   {
+    "number": 1,
+    "clue": "Brief break in a trend",
+    "enumeration": "4"
+   },
+   {
+    "number": 2,
+    "clue": "Preps potatoes for gnocchi",
+    "enumeration": "5"
+   },
+   {
+    "number": 3,
+    "clue": "Off, as an analogy",
+    "enumeration": "5"
+   },
+   {
+    "number": 4,
+    "clue": "Board members?",
+    "enumeration": "3"
+   },
+   {
+    "number": 5,
+    "clue": "Super fresh, to a sneakerhead",
+    "enumeration": "2 4"
+   },
+   {
+    "number": 6,
+    "clue": "The ones across the room",
+    "enumeration": "5"
+   },
+   {
+    "number": 7,
+    "clue": "Doubter's comeback to \"That's a fact\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 8,
+    "clue": "Wrap for a Trinidadian curry",
+    "enumeration": "4"
+   },
+   {
+    "number": 9,
+    "clue": "Stud fees?",
+    "enumeration": "5"
+   },
+   {
+    "number": 10,
+    "clue": "Dana Carvey's \"Wayne's World\" role",
+    "enumeration": "5"
+   },
+   {
+    "number": 11,
+    "clue": "Home to every 8,000-meter peak",
+    "enumeration": "4"
+   },
+   {
+    "number": 12,
+    "clue": "Sing",
+    "enumeration": "4"
+   },
+   {
+    "number": 13,
+    "clue": "Fanning of \"A Complete Unknown\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 18,
+    "clue": "Where Abraham spotted a ram",
+    "enumeration": "7"
+   },
+   {
+    "number": 22,
+    "clue": "Hopper in Pixar's logo",
+    "enumeration": "4"
+   },
+   {
+    "number": 24,
+    "clue": "Spread out West",
+    "enumeration": "5"
+   },
+   {
+    "number": 27,
+    "clue": "When it's wise to quit",
+    "enumeration": "5"
+   },
+   {
+    "number": 28,
+    "clue": "Bank (on)",
+    "enumeration": "4"
+   },
+   {
+    "number": 29,
+    "clue": "Floor",
+    "enumeration": "4"
+   },
+   {
+    "number": 30,
+    "clue": "Service number",
+    "enumeration": "4"
+   },
+   {
+    "number": 31,
+    "clue": "Make out",
+    "enumeration": "4"
+   },
+   {
+    "number": 32,
+    "clue": "Covalent or ionic link",
+    "enumeration": "4"
+   },
+   {
+    "number": 33,
+    "clue": "The Colosseum, for one",
+    "enumeration": "4"
+   },
+   {
+    "number": 34,
+    "clue": "Teri Garr in \"Young Frankenstein\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 35,
+    "clue": "Head for Paris?",
+    "enumeration": "4"
+   },
+   {
+    "number": 36,
+    "clue": "Lawyer's case, perhaps",
+    "enumeration": "7"
+   },
+   {
+    "number": 37,
+    "clue": "Two-ton charger",
+    "enumeration": "5"
+   },
+   {
+    "number": 42,
+    "clue": "Graceful sort of dive",
+    "enumeration": "4"
+   },
+   {
+    "number": 46,
+    "clue": "Back seat smell after a lake trip",
+    "enumeration": "3 3"
+   },
+   {
+    "number": 47,
+    "clue": "Own",
+    "enumeration": "5"
+   },
+   {
+    "number": 48,
+    "clue": "Ticks depend on them",
+    "enumeration": "5"
+   },
+   {
+    "number": 49,
+    "clue": "Ship's low point?",
+    "enumeration": "5"
+   },
+   {
+    "number": 50,
+    "clue": "Resistance symbol",
+    "enumeration": "5"
+   },
+   {
+    "number": 51,
+    "clue": "Oscar winner for \"Two Women\"",
+    "enumeration": "5"
+   },
+   {
+    "number": 52,
+    "clue": "Homecoming figure",
+    "enumeration": "4"
+   },
+   {
+    "number": 53,
+    "clue": "How many state names contain a Q",
+    "enumeration": "4"
+   },
+   {
+    "number": 54,
+    "clue": "Tiny house resident",
+    "enumeration": "4"
+   },
+   {
+    "number": 55,
+    "clue": "Eleven's waffle brand on \"Stranger Things\"",
+    "enumeration": "4"
+   },
+   {
+    "number": 56,
+    "clue": "Mothballs protect it",
+    "enumeration": "4"
+   },
+   {
+    "number": 58,
+    "clue": "Salty-rimmed drink, for short",
+    "enumeration": "4"
+   },
+   {
+    "number": 61,
+    "clue": "Lead-in to \"I'm good\"",
+    "enumeration": "3"
+   }
+  ]
+ },
+ "dev.dfrancour.crossbot:theme": {
+  "entries": [
+   "HOSTILETAKEOVER",
+   "THEPARTYSOVER",
+   "OVERNIGHTSTAY",
+   "OVERANDDONEWITH"
+  ],
+  "revealer": "HANGOVER",
+  "mechanism": "Grid structure: letters off the grid",
+  "tier": 4
+ }
+}
